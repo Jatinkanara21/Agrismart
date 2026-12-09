@@ -153,7 +153,7 @@ async function callGeminiChat(
   messages: AgriBotMessage[],
   jsonMode = false
 ): Promise<{ modelUsed: string; content: string }> {
-  const model = 'gemini-2.5-flash';
+  const model = 'gemini-3.5-flash-lite';
   const contents = messages.map((m) => {
     const parts: Array<Record<string, unknown>> = [{ text: m.content }];
     if (m.imageBase64) {
