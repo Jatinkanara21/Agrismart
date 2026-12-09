@@ -10,7 +10,17 @@ function initFirebaseAdmin(): admin.app.App | null {
 
   try {
     if (env.firebaseServiceAccountJson) {
-      const parsed = JSON.parse(env.firebaseServiceAccountJson) as admin.ServiceAccount;
+      let rawJson = env.firebaseServiceAccountJson.trim();
+      if (
+        (rawJson.startsWith("'") && rawJson.endsWith("'")) ||
+        (rawJson.startsWith('"') && rawJson.endsWith('"'))
+      ) {
+        rawJson = rawJson.slice(1, -1).trim();
+      }
+      const parsed = JSON.parse(rawJson) as admin.ServiceAccount & { private_key?: string };
+      if (typeof parsed.private_key === 'string') {
+        parsed.private_key = parsed.private_key.replace(/\\n/g, '\n');
+      }
       firebaseApp = admin.initializeApp({
         credential: admin.credential.cert(parsed),
         projectId: env.firebaseProjectId || parsed.projectId,
