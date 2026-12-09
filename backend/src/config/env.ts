@@ -26,4 +26,6 @@ export const env = {
   ollamaBaseUrl: (process.env.OLLAMA_BASE_URL || 'https://ollama.com/api').replace(/\/+$/, ''),
   ollamaTextModel: process.env.OLLAMA_TEXT_MODEL || 'llama3.2',
   ollamaVisionModel: process.env.OLLAMA_VISION_MODEL || 'llama3.2-vision',
+  geminiApiKey: process.env.GEMINI_API_KEY || '',
+  groqApiKey: process.env.GROQ_API_KEY || '',
 } as const;

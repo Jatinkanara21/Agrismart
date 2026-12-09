@@ -149,52 +149,145 @@ async function callOllamaChat(
   return { modelUsed: usedModel, content };
 }
 
+async function callGeminiChat(
+  messages: AgriBotMessage[],
+  jsonMode = false
+): Promise<{ modelUsed: string; content: string }> {
+  const model = 'gemini-2.5-flash';
+  const contents = messages.map((m) => {
+    const parts: Array<Record<string, unknown>> = [{ text: m.content }];
+    if (m.imageBase64) {
+      const mimeMatch = m.imageBase64.match(/^data:(image\/\w+);base64,/);
+      const mimeType = mimeMatch ? mimeMatch[1] : 'image/jpeg';
+      const data = m.imageBase64.replace(/^data:image\/\w+;base64,/, '');
+      parts.push({ inline_data: { mime_type: mimeType, data } });
+    }
+    return { role: m.role === 'assistant' ? 'model' : 'user', parts };
+  });
+
+  const resp = await fetch(
+    `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(env.geminiApiKey)}`,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: AGRIBOT_SYSTEM_PROMPT }] },
+        contents,
+        ...(jsonMode ? { generationConfig: { responseMimeType: 'application/json' } } : {}),
+      }),
+      signal: AbortSignal.timeout(25000),
+    }
+  );
+  if (!resp.ok) {
+    throw new Error(`Gemini API HTTP ${resp.status}`);
+  }
+  const data = (await resp.json()) as {
+    candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
+  };
+  const text = data.candidates?.[0]?.content?.parts?.[0]?.text || '';
+  if (!text) throw new Error('Empty response from Gemini');
+  return { modelUsed: `${model} (Gemini)`, content: text };
+}
+
+async function callGroqChat(
+  messages: AgriBotMessage[],
+  hasImage: boolean,
+  jsonMode = false
+): Promise<{ modelUsed: string; content: string }> {
+  const model = hasImage ? 'llama-3.2-11b-vision-preview' : 'llama-3.3-70b-versatile';
+  const formatted = [
+    { role: 'system', content: AGRIBOT_SYSTEM_PROMPT },
+    ...messages.map((m) =>
+      m.imageBase64
+        ? {
+            role: m.role,
+            content: [
+              { type: 'text', text: m.content },
+              { type: 'image_url', image_url: { url: m.imageBase64.startsWith('data:') ? m.imageBase64 : `data:image/jpeg;base64,${m.imageBase64}` } },
+            ],
+          }
+        : { role: m.role, content: m.content }
+    ),
+  ];
+
+  const resp = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${env.groqApiKey}`,
+    },
+    body: JSON.stringify({
+      model,
+      messages: formatted,
+      ...(jsonMode ? { response_format: { type: 'json_object' } } : {}),
+    }),
+    signal: AbortSignal.timeout(25000),
+  });
+  if (!resp.ok) {
+    throw new Error(`Groq API HTTP ${resp.status}`);
+  }
+  const data = (await resp.json()) as {
+    choices?: Array<{ message?: { content?: string } }>;
+  };
+  const text = data.choices?.[0]?.message?.content || '';
+  if (!text) throw new Error('Empty response from Groq');
+  return { modelUsed: `${model} (Groq)`, content: text };
+}
+
 export async function chatWithAgriBot(messages: AgriBotMessage[]) {
   const lastUser = [...messages].reverse().find((m) => m.role === 'user');
   const hasImage = messages.some((m) => Boolean(m.imageBase64));
   const model = hasImage ? env.ollamaVisionModel : env.ollamaTextModel;
+  let lastError = '';
 
-  if (!env.ollamaApiKey) {
-    return {
-      reply: buildFallbackChatReply(lastUser?.content || '', hasImage),
-      modelUsed: `${model} (unavailable — fallback)`,
-      isLiveAI: false,
-      notice: 'OLLAMA_API_KEY is not configured on the backend. Returning structured agronomic fallback.',
-    };
+  if (env.ollamaApiKey) {
+    try {
+      const formattedMessages = [
+        { role: 'system', content: AGRIBOT_SYSTEM_PROMPT },
+        ...messages.map((m) => {
+          const cleanBase64 = m.imageBase64
+            ? m.imageBase64.replace(/^data:image\/\w+;base64,/, '')
+            : undefined;
+          return {
+            role: m.role,
+            content: m.content,
+            ...(cleanBase64 ? { images: [cleanBase64] } : {}),
+          };
+        }),
+      ];
+
+      const result = await callOllamaChat(model, { messages: formattedMessages }, hasImage);
+      return { reply: result.content, modelUsed: result.modelUsed, isLiveAI: true };
+    } catch (err) {
+      lastError = err instanceof Error ? err.message : 'Ollama Cloud request failed.';
+      console.warn('[Ollama] Chat error, checking fallback providers:', lastError);
+    }
   }
 
-  try {
-    const formattedMessages = [
-      { role: 'system', content: AGRIBOT_SYSTEM_PROMPT },
-      ...messages.map((m) => {
-        const cleanBase64 = m.imageBase64
-          ? m.imageBase64.replace(/^data:image\/\w+;base64,/, '')
-          : undefined;
-        return {
-          role: m.role,
-          content: m.content,
-          ...(cleanBase64 ? { images: [cleanBase64] } : {}),
-        };
-      }),
-    ];
-
-    const result = await callOllamaChat(model, { messages: formattedMessages }, hasImage);
-
-    return {
-      reply: result.content,
-      modelUsed: result.modelUsed,
-      isLiveAI: true,
-    };
-  } catch (err) {
-    const errMsg = err instanceof Error ? err.message : 'Ollama Cloud request failed.';
-    console.warn('[Ollama] Chat error, returning honest fallback:', err);
-    return {
-      reply: buildFallbackChatReply(lastUser?.content || '', hasImage, errMsg),
-      modelUsed: `${model} (error — fallback)`,
-      isLiveAI: false,
-      notice: errMsg,
-    };
+  if (env.geminiApiKey) {
+    try {
+      const res = await callGeminiChat(messages);
+      return { reply: res.content, modelUsed: res.modelUsed, isLiveAI: true };
+    } catch (err) {
+      lastError = err instanceof Error ? err.message : 'Gemini request failed.';
+    }
   }
+
+  if (env.groqApiKey) {
+    try {
+      const res = await callGroqChat(messages, hasImage);
+      return { reply: res.content, modelUsed: res.modelUsed, isLiveAI: true };
+    } catch (err) {
+      lastError = err instanceof Error ? err.message : 'Groq request failed.';
+    }
+  }
+
+  return {
+    reply: buildFallbackChatReply(lastUser?.content || '', hasImage, lastError || undefined),
+    modelUsed: `${model} (${lastError ? 'error' : 'unavailable'} — fallback)`,
+    isLiveAI: false,
+    notice: lastError || 'No funded AI provider key configured on backend.',
+  };
 }
 
 export async function analyzePlantDisease(params: {
@@ -203,39 +296,7 @@ export async function analyzePlantDisease(params: {
   symptomsNotes?: string;
 }) {
   const cleanBase64 = params.imageBase64.replace(/^data:image\/\w+;base64,/, '');
-
-  if (!env.ollamaApiKey) {
-    return {
-      isLiveVisionModel: false,
-      modelUsed: `${env.ollamaVisionModel} (not configured)`,
-      status: 'fallback_guidance',
-      diagnosis: {
-        diseaseName: 'Vision Analysis Unavailable (API Key Not Configured)',
-        confidenceLabel: 'Unverified — Fallback Agronomic Checklist',
-        severity: 'Unknown (Manual Inspection Required)',
-        symptomsExplained: [
-          params.symptomsNotes
-            ? `Reported symptoms: "${params.symptomsNotes}".`
-            : 'No live vision model API key (`OLLAMA_API_KEY`) is configured on the backend, so automated visual lesion classification was not executed.',
-          `Crop context: ${params.cropName || 'Not specified'}.`,
-        ],
-        recommendedTreatments: [
-          'Inspect both upper and lower leaf surfaces for spores, water-soaked lesions, or insect eggs.',
-          'Isolate heavily infected leaves and avoid overhead irrigation during late afternoon.',
-          'Configure OLLAMA_API_KEY on the backend to enable live llama3.2-vision image diagnosis.',
-        ],
-        preventiveMeasures: [
-          'Use certified disease-free seeds and maintain recommended plant spacing for airflow.',
-          'Consult your local Krishi Vigyan Kendra (KVK) before applying systemic fungicides.',
-        ],
-      },
-      notice:
-        'Live plant disease image analysis requires OLLAMA_API_KEY (llama3.2-vision) on the backend. This response is an honest fallback rather than a fabricated vision prediction.',
-    };
-  }
-
-  try {
-    const prompt = `Analyze this plant/crop leaf image carefully.
+  const prompt = `Analyze this plant/crop leaf image carefully.
 Crop hint: ${params.cropName || 'Unknown'}
 Farmer notes: ${params.symptomsNotes || 'None'}
 
@@ -249,57 +310,80 @@ Respond ONLY with valid JSON matching this exact schema:
   "preventiveMeasures": ["prevention 1", "prevention 2"]
 }`;
 
-    const { modelUsed, content: rawContent } = await callOllamaChat(
-      env.ollamaVisionModel,
-      {
-        messages: [
-          {
-            role: 'user',
-            content: prompt,
-            images: [cleanBase64],
-          },
-        ],
-        format: 'json',
-      },
-      true
-    );
-    const parsed = JSON.parse(rawContent) as {
-      diseaseName: string;
-      confidenceLabel: string;
-      severity: string;
-      symptomsExplained: string[];
-      recommendedTreatments: string[];
-      preventiveMeasures: string[];
-    };
+  let lastError = '';
 
-    return {
-      isLiveVisionModel: true,
-      modelUsed,
-      status: 'analyzed',
-      diagnosis: parsed,
-    };
-  } catch (err) {
-    console.warn('[Ollama Vision] Failed:', err);
-    return {
-      isLiveVisionModel: false,
-      modelUsed: `${env.ollamaVisionModel} (error fallback)`,
-      status: 'fallback_guidance',
-      diagnosis: {
-        diseaseName: 'Vision Analysis Temporarily Unavailable',
-        confidenceLabel: 'Low (API Error)',
-        severity: 'Unknown',
-        symptomsExplained: [
-          'The vision model request failed or returned an unparseable response.',
-          params.symptomsNotes ? `Farmer notes: ${params.symptomsNotes}` : 'Please retry with a clear, well-lit leaf photo.',
-        ],
-        recommendedTreatments: [
-          'Retry image upload or consult local KVK agricultural officer.',
-        ],
-        preventiveMeasures: [
-          'Remove visibly necrotic foliage and avoid excess nitrogen irrigation.',
-        ],
-      },
-      notice: err instanceof Error ? err.message : 'Vision model call failed.',
-    };
+  if (env.ollamaApiKey) {
+    try {
+      const { modelUsed, content: rawContent } = await callOllamaChat(
+        env.ollamaVisionModel,
+        {
+          messages: [{ role: 'user', content: prompt, images: [cleanBase64] }],
+          format: 'json',
+        },
+        true
+      );
+      const parsed = JSON.parse(rawContent);
+      return { isLiveVisionModel: true, modelUsed, status: 'analyzed', diagnosis: parsed };
+    } catch (err) {
+      lastError = err instanceof Error ? err.message : 'Ollama Vision failed.';
+    }
   }
+
+  if (env.geminiApiKey) {
+    try {
+      const { modelUsed, content } = await callGeminiChat(
+        [{ role: 'user', content: prompt, imageBase64: params.imageBase64 }],
+        true
+      );
+      const parsed = JSON.parse(content);
+      return { isLiveVisionModel: true, modelUsed, status: 'analyzed', diagnosis: parsed };
+    } catch (err) {
+      lastError = err instanceof Error ? err.message : 'Gemini Vision failed.';
+    }
+  }
+
+  if (env.groqApiKey) {
+    try {
+      const { modelUsed, content } = await callGroqChat(
+        [{ role: 'user', content: prompt, imageBase64: params.imageBase64 }],
+        true,
+        true
+      );
+      const parsed = JSON.parse(content);
+      return { isLiveVisionModel: true, modelUsed, status: 'analyzed', diagnosis: parsed };
+    } catch (err) {
+      lastError = err instanceof Error ? err.message : 'Groq Vision failed.';
+    }
+  }
+
+  return {
+    isLiveVisionModel: false,
+    modelUsed: `${env.ollamaVisionModel} (fallback)`,
+    status: 'fallback_guidance',
+    diagnosis: {
+      diseaseName: lastError
+        ? 'Vision Analysis Unavailable (Provider Error)'
+        : 'Vision Analysis Unavailable (API Key Not Configured)',
+      confidenceLabel: 'Unverified — Fallback Agronomic Checklist',
+      severity: 'Unknown (Manual Inspection Required)',
+      symptomsExplained: [
+        params.symptomsNotes
+          ? `Reported symptoms: "${params.symptomsNotes}".`
+          : 'No funded vision model API returned a prediction, so automated visual lesion classification was not executed.',
+        `Crop context: ${params.cropName || 'Not specified'}.`,
+      ],
+      recommendedTreatments: [
+        'Inspect both upper and lower leaf surfaces for spores, water-soaked lesions, or insect eggs.',
+        'Isolate heavily infected leaves and avoid overhead irrigation during late afternoon.',
+        'Ensure OLLAMA_API_KEY has credits, or configure GEMINI_API_KEY / GROQ_API_KEY on the backend.',
+      ],
+      preventiveMeasures: [
+        'Use certified disease-free seeds and maintain recommended plant spacing for airflow.',
+        'Consult your local Krishi Vigyan Kendra (KVK) before applying systemic fungicides.',
+      ],
+    },
+    notice:
+      lastError ||
+      'Live plant disease image analysis requires a funded OLLAMA_API_KEY, GEMINI_API_KEY, or GROQ_API_KEY on the backend.',
+  };
 }

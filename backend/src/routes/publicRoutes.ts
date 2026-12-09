@@ -21,6 +21,8 @@ publicRouter.get('/health', (_req, res) => {
       openMeteoWeather: true,
       dataGovInMandi: Boolean(env.dataGovInApiKey),
       ollamaCloudAI: Boolean(env.ollamaApiKey),
+      geminiAI: Boolean(env.geminiApiKey),
+      groqAI: Boolean(env.groqApiKey),
       ollamaTextModel: env.ollamaTextModel,
       ollamaVisionModel: env.ollamaVisionModel,
     },
