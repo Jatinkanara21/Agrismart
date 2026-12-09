@@ -44,7 +44,7 @@ mlAndAiRouter.post('/ml/crop-recommend', async (req, res, next) => {
           top3: result.recommendations.slice(0, 3).map((r) => r.crop),
         },
         createdAt: new Date().toISOString(),
-      });
+      }).catch((e) => console.warn('[History] save skipped:', e));
     }
 
     res.json(result);
@@ -82,7 +82,7 @@ mlAndAiRouter.post('/ml/yield-predict', async (req, res, next) => {
           predictedYieldPerHaTonnes: result.predictedYieldPerHaTonnes,
         },
         createdAt: new Date().toISOString(),
-      });
+      }).catch((e) => console.warn('[History] save skipped:', e));
     }
 
     res.json(result);
@@ -123,7 +123,7 @@ mlAndAiRouter.post('/ml/price-forecast', async (req, res, next) => {
           trendDirection: result.trendDirection,
         },
         createdAt: new Date().toISOString(),
-      });
+      }).catch((e) => console.warn('[History] save skipped:', e));
     }
 
     res.json(result);
@@ -149,14 +149,17 @@ mlAndAiRouter.post('/disease/analyze', async (req, res, next) => {
         type: 'disease',
         title: `Disease Scan: ${result.diagnosis.diseaseName}`,
         summary: `Crop: ${input.cropName || 'Unspecified'} | Severity: ${result.diagnosis.severity}`,
-        input: { cropName: input.cropName, symptomsNotes: input.symptomsNotes },
+        input: {
+          cropName: input.cropName || 'Unspecified',
+          symptomsNotes: input.symptomsNotes || '',
+        },
         output: {
           diseaseName: result.diagnosis.diseaseName,
           severity: result.diagnosis.severity,
           isLiveVisionModel: result.isLiveVisionModel,
         },
         createdAt: new Date().toISOString(),
-      });
+      }).catch((e) => console.warn('[History] save skipped:', e));
     }
 
     res.json(result);

@@ -290,6 +290,11 @@ export async function chatWithAgriBot(messages: AgriBotMessage[]) {
   };
 }
 
+function parseJsonLoose(raw: string): Record<string, unknown> {
+  const cleaned = raw.trim().replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '').trim();
+  return JSON.parse(cleaned) as Record<string, unknown>;
+}
+
 export async function analyzePlantDisease(params: {
   imageBase64: string;
   cropName?: string;
@@ -322,7 +327,7 @@ Respond ONLY with valid JSON matching this exact schema:
         },
         true
       );
-      const parsed = JSON.parse(rawContent);
+      const parsed = parseJsonLoose(rawContent);
       return { isLiveVisionModel: true, modelUsed, status: 'analyzed', diagnosis: parsed };
     } catch (err) {
       lastError = err instanceof Error ? err.message : 'Ollama Vision failed.';
@@ -335,7 +340,7 @@ Respond ONLY with valid JSON matching this exact schema:
         [{ role: 'user', content: prompt, imageBase64: params.imageBase64 }],
         true
       );
-      const parsed = JSON.parse(content);
+      const parsed = parseJsonLoose(content);
       return { isLiveVisionModel: true, modelUsed, status: 'analyzed', diagnosis: parsed };
     } catch (err) {
       lastError = err instanceof Error ? err.message : 'Gemini Vision failed.';
@@ -349,7 +354,7 @@ Respond ONLY with valid JSON matching this exact schema:
         true,
         true
       );
-      const parsed = JSON.parse(content);
+      const parsed = parseJsonLoose(content);
       return { isLiveVisionModel: true, modelUsed, status: 'analyzed', diagnosis: parsed };
     } catch (err) {
       lastError = err instanceof Error ? err.message : 'Groq Vision failed.';

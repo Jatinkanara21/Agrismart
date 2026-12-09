@@ -98,4 +98,15 @@ describe('AgriSmart Backend API', () => {
     expect(res.status).toBe(400);
     expect(res.body.error).toBe('Validation Error');
   });
+
+  it('POST /api/disease/analyze handles missing optional cropName/symptomsNotes', async () => {
+    const res = await request(app)
+      .post('/api/disease/analyze')
+      .set('x-demo-user-id', 'demo-farmer-001')
+      .send({
+        imageBase64: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==',
+      });
+    expect(res.status).toBe(200);
+    expect(res.body.diagnosis).toHaveProperty('diseaseName');
+  });
 });

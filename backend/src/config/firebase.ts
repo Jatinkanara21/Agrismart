@@ -47,3 +47,6 @@ const app = initFirebaseAdmin();
 export const isFirebaseConfigured = Boolean(app);
 export const firebaseAuth = app ? app.auth() : null;
 export const firestoreDb = app ? app.firestore() : null;
+if (firestoreDb) {
+  firestoreDb.settings({ ignoreUndefinedProperties: true });
+}
