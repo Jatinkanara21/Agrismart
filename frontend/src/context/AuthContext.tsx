@@ -54,6 +54,28 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       const res = await apiRequest<{ profile: UserProfile }>('/profile');
       setUser(res.profile);
     } catch {
+      if (isFirebaseClientConfigured && auth?.currentUser) {
+        const fbUser = auth.currentUser;
+        setUser({
+          uid: fbUser.uid,
+          email: fbUser.email || '',
+          name: fbUser.displayName || fbUser.email?.split('@')[0] || 'Farmer',
+          role: 'farmer',
+          status: 'active',
+        });
+        return;
+      }
+      const demo = getDemoSession();
+      if (demo) {
+        setUser({
+          uid: demo.uid,
+          email: demo.email,
+          name: demo.name,
+          role: demo.role,
+          status: 'active',
+        });
+        return;
+      }
       setUser(null);
     }
   }, []);
