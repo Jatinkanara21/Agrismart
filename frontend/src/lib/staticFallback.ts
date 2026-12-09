@@ -146,18 +146,27 @@ export async function handleStaticHostFallback(
   if (cleanPath === '/weather') {
     const urlObj = new URL(path, 'http://localhost');
     const city = urlObj.searchParams.get('city') || 'Ahmedabad';
-    const geoResp = await fetch(
-      `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(city)}&count=1&language=en&format=json`
-    );
-    const geoJson = (await geoResp.json()) as {
-      results?: Array<{ name: string; admin1?: string; latitude: number; longitude: number }>;
+    const presets: Record<string, { name: string; admin1: string; latitude: number; longitude: number }> = {
+      ahmedabad: { name: 'Ahmedabad', admin1: 'Gujarat', latitude: 23.0225, longitude: 72.5714 },
+      nashik: { name: 'Nashik', admin1: 'Maharashtra', latitude: 19.9975, longitude: 73.7898 },
+      indore: { name: 'Indore', admin1: 'Madhya Pradesh', latitude: 22.7196, longitude: 75.8577 },
+      karnal: { name: 'Karnal', admin1: 'Haryana', latitude: 29.6857, longitude: 76.9905 },
+      ludhiana: { name: 'Ludhiana', admin1: 'Punjab', latitude: 30.901, longitude: 75.8573 },
+      bengaluru: { name: 'Bengaluru', admin1: 'Karnataka', latitude: 12.9716, longitude: 77.5946 },
     };
-    const loc = geoJson.results?.[0] || {
-      name: 'Ahmedabad',
-      admin1: 'Gujarat',
-      latitude: 23.0225,
-      longitude: 72.5714,
-    };
+    let loc = presets[city.trim().toLowerCase()];
+    if (!loc) {
+      const geoResp = await fetch(
+        `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(city)}&count=1&language=en&format=json`
+      );
+      const geoJson = (await geoResp.json()) as {
+        results?: Array<{ name: string; admin1?: string; latitude: number; longitude: number }>;
+      };
+      const found = geoJson.results?.[0];
+      loc = found
+        ? { name: found.name, admin1: found.admin1 || '', latitude: found.latitude, longitude: found.longitude }
+        : presets.ahmedabad;
+    }
     const wResp = await fetch(
       `https://api.open-meteo.com/v1/forecast?latitude=${loc.latitude}&longitude=${loc.longitude}&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,precipitation_probability,precipitation&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max,et0_fao_evapotranspiration&forecast_days=7&timezone=auto`
     );

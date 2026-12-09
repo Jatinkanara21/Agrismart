@@ -67,6 +67,10 @@ export async function apiRequest<T>(
 
   const data = await resp.json().catch(() => ({}));
   if (!resp.ok) {
+    if (normalizedPath.startsWith('/weather')) {
+      const directWeather = await handleStaticHostFallback(normalizedPath, options);
+      if (directWeather !== null) return directWeather as T;
+    }
     const msg =
       (data as { message?: string; error?: string }).message ||
       (data as { error?: string }).error ||
