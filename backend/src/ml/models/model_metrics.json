@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-12-09T05:12:53.946389+00:00",
+  "cropRecommendation": {
+    "model": "RandomForestClassifier (35 trees, max_depth=12)",
+    "datasetRows": 2520,
+    "trainRows": 2016,
+    "testRows": 504,
+    "testAccuracy": 0.9524,
+    "macroF1": 0.9523,
+    "cv5MeanAccuracy": 0.9472,
+    "cv5Std": 0.0053,
+    "cropsSupported": [
+      "Banana",
+      "Chickpea",
+      "Cotton",
+      "Groundnut",
+      "Maize",
+      "Mustard",
+      "Onion",
+      "Pigeonpea",
+      "Potato",
+      "Rice",
+      "Soybean",
+      "Sugarcane",
+      "Tomato",
+      "Wheat"
+    ]
+  },
+  "yieldPrediction": {
+    "model": "RandomForestRegressor (40 trees, max_depth=14)",
+    "datasetRows": 2520,
+    "trainRows": 2016,
+    "testRows": 504,
+    "MAE": 1.032,
+    "RMSE": 2.0002,
+    "R2": 0.9909,
+    "productionMAE": 10.3569,
+    "productionRMSE": 23.9681,
+    "productionR2": 0.99,
+    "cv5MeanR2": 0.9884
+  },
+  "priceForecasting": {
+    "model": "Harmonic Seasonal + Arrival-Elasticity Ridge Backtest (15-day holdout)",
+    "seriesCount": 14,
+    "totalHistoricalRecords": 1260,
+    "meanHoldoutMAE_INR": 44.44,
+    "meanHoldoutRMSE_INR": 55.51,
+    "meanHoldoutR2": 0.3061
+  }
+}

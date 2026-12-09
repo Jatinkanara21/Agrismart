@@ -1,0 +1,1261 @@
+date,state,district,market,commodity,variety,min_price,max_price,modal_price,arrivals_tonnes,unit
+2026-09-10,Delhi,North Delhi,Azadpur,Onion,FAQ,2306,2684,2495,1519.8,INR/Quintal
+2026-09-11,Delhi,North Delhi,Azadpur,Onion,FAQ,2396,2844,2620,1509.6,INR/Quintal
+2026-09-12,Delhi,North Delhi,Azadpur,Onion,FAQ,2344,2872,2608,1336.6,INR/Quintal
+2026-09-13,Delhi,North Delhi,Azadpur,Onion,FAQ,2383,2913,2648,1299.4,INR/Quintal
+2026-09-14,Delhi,North Delhi,Azadpur,Onion,FAQ,2343,2801,2572,1422.0,INR/Quintal
+2026-09-15,Delhi,North Delhi,Azadpur,Onion,FAQ,2346,2888,2617,1265.1,INR/Quintal
+2026-09-16,Delhi,North Delhi,Azadpur,Onion,FAQ,2439,2887,2663,1231.6,INR/Quintal
+2026-09-17,Delhi,North Delhi,Azadpur,Onion,FAQ,2353,2801,2577,1289.0,INR/Quintal
+2026-09-18,Delhi,North Delhi,Azadpur,Onion,FAQ,2469,2803,2636,1240.6,INR/Quintal
+2026-09-19,Delhi,North Delhi,Azadpur,Onion,FAQ,2431,2971,2701,1299.4,INR/Quintal
+2026-09-20,Delhi,North Delhi,Azadpur,Onion,FAQ,2395,2925,2660,1328.7,INR/Quintal
+2026-09-21,Delhi,North Delhi,Azadpur,Onion,FAQ,2515,2853,2684,1302.4,INR/Quintal
+2026-09-22,Delhi,North Delhi,Azadpur,Onion,FAQ,2340,2940,2640,1304.3,INR/Quintal
+2026-09-23,Delhi,North Delhi,Azadpur,Onion,FAQ,2475,2947,2711,1349.9,INR/Quintal
+2026-09-24,Delhi,North Delhi,Azadpur,Onion,FAQ,2291,2855,2573,1402.2,INR/Quintal
+2026-09-25,Delhi,North Delhi,Azadpur,Onion,FAQ,2264,2786,2525,1619.0,INR/Quintal
+2026-09-26,Delhi,North Delhi,Azadpur,Onion,FAQ,2205,2679,2442,1561.3,INR/Quintal
+2026-09-27,Delhi,North Delhi,Azadpur,Onion,FAQ,2094,2520,2307,1499.2,INR/Quintal
+2026-09-28,Delhi,North Delhi,Azadpur,Onion,FAQ,2029,2301,2165,1485.8,INR/Quintal
+2026-09-29,Delhi,North Delhi,Azadpur,Onion,FAQ,1850,2266,2058,1445.1,INR/Quintal
+2026-09-30,Delhi,North Delhi,Azadpur,Onion,FAQ,1890,2244,2067,1644.0,INR/Quintal
+2026-10-01,Delhi,North Delhi,Azadpur,Onion,FAQ,1799,2269,2034,1616.4,INR/Quintal
+2026-10-02,Delhi,North Delhi,Azadpur,Onion,FAQ,1844,2126,1985,1594.0,INR/Quintal
+2026-10-03,Delhi,North Delhi,Azadpur,Onion,FAQ,1826,2100,1963,1617.3,INR/Quintal
+2026-10-04,Delhi,North Delhi,Azadpur,Onion,FAQ,1914,2252,2083,1612.7,INR/Quintal
+2026-10-05,Delhi,North Delhi,Azadpur,Onion,FAQ,1853,2337,2095,1644.7,INR/Quintal
+2026-10-06,Delhi,North Delhi,Azadpur,Onion,FAQ,1994,2426,2210,1735.3,INR/Quintal
+2026-10-07,Delhi,North Delhi,Azadpur,Onion,FAQ,2048,2598,2323,1530.8,INR/Quintal
+2026-10-08,Delhi,North Delhi,Azadpur,Onion,FAQ,2164,2642,2403,1694.0,INR/Quintal
+2026-10-09,Delhi,North Delhi,Azadpur,Onion,FAQ,2229,2705,2467,1417.9,INR/Quintal
+2026-10-10,Delhi,North Delhi,Azadpur,Onion,FAQ,2297,2649,2473,1541.6,INR/Quintal
+2026-10-11,Delhi,North Delhi,Azadpur,Onion,FAQ,2299,2815,2557,1451.7,INR/Quintal
+2026-10-12,Delhi,North Delhi,Azadpur,Onion,FAQ,2396,2754,2575,1443.9,INR/Quintal
+2026-10-13,Delhi,North Delhi,Azadpur,Onion,FAQ,2270,2846,2558,1534.9,INR/Quintal
+2026-10-14,Delhi,North Delhi,Azadpur,Onion,FAQ,2374,2786,2580,1247.5,INR/Quintal
+2026-10-15,Delhi,North Delhi,Azadpur,Onion,FAQ,2375,2985,2680,1307.6,INR/Quintal
+2026-10-16,Delhi,North Delhi,Azadpur,Onion,FAQ,2415,2801,2608,1343.6,INR/Quintal
+2026-10-17,Delhi,North Delhi,Azadpur,Onion,FAQ,2530,3042,2786,1173.1,INR/Quintal
+2026-10-18,Delhi,North Delhi,Azadpur,Onion,FAQ,2558,3068,2813,1082.5,INR/Quintal
+2026-10-19,Delhi,North Delhi,Azadpur,Onion,FAQ,2586,3036,2811,1245.1,INR/Quintal
+2026-10-20,Delhi,North Delhi,Azadpur,Onion,FAQ,2624,3058,2841,1335.4,INR/Quintal
+2026-10-21,Delhi,North Delhi,Azadpur,Onion,FAQ,2466,3074,2770,1377.2,INR/Quintal
+2026-10-22,Delhi,North Delhi,Azadpur,Onion,FAQ,2507,2925,2716,1302.7,INR/Quintal
+2026-10-23,Delhi,North Delhi,Azadpur,Onion,FAQ,2459,2981,2720,1355.2,INR/Quintal
+2026-10-24,Delhi,North Delhi,Azadpur,Onion,FAQ,2252,2862,2557,1509.0,INR/Quintal
+2026-10-25,Delhi,North Delhi,Azadpur,Onion,FAQ,2205,2739,2472,1345.0,INR/Quintal
+2026-10-26,Delhi,North Delhi,Azadpur,Onion,FAQ,2124,2504,2314,1474.6,INR/Quintal
+2026-10-27,Delhi,North Delhi,Azadpur,Onion,FAQ,2043,2487,2265,1417.0,INR/Quintal
+2026-10-28,Delhi,North Delhi,Azadpur,Onion,FAQ,1908,2268,2088,1605.7,INR/Quintal
+2026-10-29,Delhi,North Delhi,Azadpur,Onion,FAQ,1866,2344,2105,1755.8,INR/Quintal
+2026-10-30,Delhi,North Delhi,Azadpur,Onion,FAQ,1863,2365,2114,1514.8,INR/Quintal
+2026-10-31,Delhi,North Delhi,Azadpur,Onion,FAQ,1839,2241,2040,1515.5,INR/Quintal
+2026-11-01,Delhi,North Delhi,Azadpur,Onion,FAQ,1870,2366,2118,1655.4,INR/Quintal
+2026-11-02,Delhi,North Delhi,Azadpur,Onion,FAQ,2029,2295,2162,1538.5,INR/Quintal
+2026-11-03,Delhi,North Delhi,Azadpur,Onion,FAQ,2011,2361,2186,1677.3,INR/Quintal
+2026-11-04,Delhi,North Delhi,Azadpur,Onion,FAQ,2140,2544,2342,1560.7,INR/Quintal
+2026-11-05,Delhi,North Delhi,Azadpur,Onion,FAQ,2086,2634,2360,1551.1,INR/Quintal
+2026-11-06,Delhi,North Delhi,Azadpur,Onion,FAQ,2057,2543,2300,1574.7,INR/Quintal
+2026-11-07,Delhi,North Delhi,Azadpur,Onion,FAQ,2145,2671,2408,1525.3,INR/Quintal
+2026-11-08,Delhi,North Delhi,Azadpur,Onion,FAQ,2241,2603,2422,1506.0,INR/Quintal
+2026-11-09,Delhi,North Delhi,Azadpur,Onion,FAQ,2186,2590,2388,1505.5,INR/Quintal
+2026-11-10,Delhi,North Delhi,Azadpur,Onion,FAQ,2290,2676,2483,1360.2,INR/Quintal
+2026-11-11,Delhi,North Delhi,Azadpur,Onion,FAQ,2352,2874,2613,1364.2,INR/Quintal
+2026-11-12,Delhi,North Delhi,Azadpur,Onion,FAQ,2242,2846,2544,1468.7,INR/Quintal
+2026-11-13,Delhi,North Delhi,Azadpur,Onion,FAQ,2376,2952,2664,1337.3,INR/Quintal
+2026-11-14,Delhi,North Delhi,Azadpur,Onion,FAQ,2517,2875,2696,1321.6,INR/Quintal
+2026-11-15,Delhi,North Delhi,Azadpur,Onion,FAQ,2580,2920,2750,1362.5,INR/Quintal
+2026-11-16,Delhi,North Delhi,Azadpur,Onion,FAQ,2549,3099,2824,1312.7,INR/Quintal
+2026-11-17,Delhi,North Delhi,Azadpur,Onion,FAQ,2516,3188,2852,1317.6,INR/Quintal
+2026-11-18,Delhi,North Delhi,Azadpur,Onion,FAQ,2650,3334,2992,1234.6,INR/Quintal
+2026-11-19,Delhi,North Delhi,Azadpur,Onion,FAQ,2569,3097,2833,1365.3,INR/Quintal
+2026-11-20,Delhi,North Delhi,Azadpur,Onion,FAQ,2598,3200,2899,1304.3,INR/Quintal
+2026-11-21,Delhi,North Delhi,Azadpur,Onion,FAQ,2543,3039,2791,1292.9,INR/Quintal
+2026-11-22,Delhi,North Delhi,Azadpur,Onion,FAQ,2479,2865,2672,1417.3,INR/Quintal
+2026-11-23,Delhi,North Delhi,Azadpur,Onion,FAQ,2316,2688,2502,1298.7,INR/Quintal
+2026-11-24,Delhi,North Delhi,Azadpur,Onion,FAQ,2122,2630,2376,1469.6,INR/Quintal
+2026-11-25,Delhi,North Delhi,Azadpur,Onion,FAQ,2122,2488,2305,1458.8,INR/Quintal
+2026-11-26,Delhi,North Delhi,Azadpur,Onion,FAQ,2087,2525,2306,1437.3,INR/Quintal
+2026-11-27,Delhi,North Delhi,Azadpur,Onion,FAQ,2072,2428,2250,1466.1,INR/Quintal
+2026-11-28,Delhi,North Delhi,Azadpur,Onion,FAQ,1970,2396,2183,1691.8,INR/Quintal
+2026-11-29,Delhi,North Delhi,Azadpur,Onion,FAQ,1958,2400,2179,1488.0,INR/Quintal
+2026-11-30,Delhi,North Delhi,Azadpur,Onion,FAQ,1954,2450,2202,1600.6,INR/Quintal
+2026-12-01,Delhi,North Delhi,Azadpur,Onion,FAQ,2051,2517,2284,1449.5,INR/Quintal
+2026-12-02,Delhi,North Delhi,Azadpur,Onion,FAQ,2052,2450,2251,1691.7,INR/Quintal
+2026-12-03,Delhi,North Delhi,Azadpur,Onion,FAQ,2032,2498,2265,1521.4,INR/Quintal
+2026-12-04,Delhi,North Delhi,Azadpur,Onion,FAQ,2080,2624,2352,1593.8,INR/Quintal
+2026-12-05,Delhi,North Delhi,Azadpur,Onion,FAQ,2128,2460,2294,1591.7,INR/Quintal
+2026-12-06,Delhi,North Delhi,Azadpur,Onion,FAQ,2126,2608,2367,1458.1,INR/Quintal
+2026-12-07,Delhi,North Delhi,Azadpur,Onion,FAQ,2074,2598,2336,1482.8,INR/Quintal
+2026-12-08,Delhi,North Delhi,Azadpur,Onion,FAQ,2261,2689,2475,1274.4,INR/Quintal
+2026-09-10,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2040,2426,2233,2084.5,INR/Quintal
+2026-09-11,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2064,2508,2286,2153.9,INR/Quintal
+2026-09-12,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2116,2480,2298,2089.7,INR/Quintal
+2026-09-13,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2180,2568,2374,1878.9,INR/Quintal
+2026-09-14,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2020,2414,2217,2039.2,INR/Quintal
+2026-09-15,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2062,2586,2324,1880.8,INR/Quintal
+2026-09-16,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2138,2574,2356,2018.1,INR/Quintal
+2026-09-17,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2049,2569,2309,1657.4,INR/Quintal
+2026-09-18,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2139,2463,2301,1901.9,INR/Quintal
+2026-09-19,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2093,2491,2292,1639.5,INR/Quintal
+2026-09-20,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2130,2696,2413,2054.8,INR/Quintal
+2026-09-21,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2234,2618,2426,1721.4,INR/Quintal
+2026-09-22,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2218,2562,2390,2124.0,INR/Quintal
+2026-09-23,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2187,2565,2376,1893.9,INR/Quintal
+2026-09-24,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2123,2477,2300,2065.5,INR/Quintal
+2026-09-25,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2055,2365,2210,1898.2,INR/Quintal
+2026-09-26,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1948,2260,2104,1945.2,INR/Quintal
+2026-09-27,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1921,2213,2067,2103.9,INR/Quintal
+2026-09-28,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1807,2125,1966,2208.8,INR/Quintal
+2026-09-29,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1638,2026,1832,2573.7,INR/Quintal
+2026-09-30,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1602,2014,1808,2266.2,INR/Quintal
+2026-10-01,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1557,1941,1749,2320.4,INR/Quintal
+2026-10-02,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1582,1918,1750,2056.8,INR/Quintal
+2026-10-03,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1682,1906,1794,2528.3,INR/Quintal
+2026-10-04,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1775,2013,1894,2240.1,INR/Quintal
+2026-10-05,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1768,2154,1961,2323.2,INR/Quintal
+2026-10-06,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1814,2240,2027,2250.3,INR/Quintal
+2026-10-07,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1970,2252,2111,2272.8,INR/Quintal
+2026-10-08,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1863,2343,2103,2247.7,INR/Quintal
+2026-10-09,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1978,2344,2161,2166.6,INR/Quintal
+2026-10-10,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2007,2443,2225,2148.6,INR/Quintal
+2026-10-11,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2090,2400,2245,2032.8,INR/Quintal
+2026-10-12,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2176,2456,2316,1878.8,INR/Quintal
+2026-10-13,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2091,2507,2299,1901.1,INR/Quintal
+2026-10-14,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2128,2512,2320,2069.3,INR/Quintal
+2026-10-15,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2076,2586,2331,2000.1,INR/Quintal
+2026-10-16,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2146,2454,2300,1972.5,INR/Quintal
+2026-10-17,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2236,2606,2421,1937.3,INR/Quintal
+2026-10-18,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2272,2610,2441,2024.5,INR/Quintal
+2026-10-19,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2268,2648,2458,1960.7,INR/Quintal
+2026-10-20,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2359,2667,2513,1913.6,INR/Quintal
+2026-10-21,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2197,2733,2465,1850.9,INR/Quintal
+2026-10-22,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2176,2690,2433,2181.1,INR/Quintal
+2026-10-23,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2309,2679,2494,1809.6,INR/Quintal
+2026-10-24,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2119,2513,2316,1899.5,INR/Quintal
+2026-10-25,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1943,2355,2149,2146.0,INR/Quintal
+2026-10-26,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1946,2216,2081,2270.8,INR/Quintal
+2026-10-27,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1839,2169,2004,2100.2,INR/Quintal
+2026-10-28,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1807,2103,1955,2116.1,INR/Quintal
+2026-10-29,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1726,2014,1870,2302.8,INR/Quintal
+2026-10-30,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1714,1970,1842,2310.7,INR/Quintal
+2026-10-31,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1718,2028,1873,2402.4,INR/Quintal
+2026-11-01,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1724,2092,1908,2180.9,INR/Quintal
+2026-11-02,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1721,2057,1889,2245.1,INR/Quintal
+2026-11-03,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1765,2065,1915,2386.4,INR/Quintal
+2026-11-04,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1825,2193,2009,2554.4,INR/Quintal
+2026-11-05,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1905,2395,2150,2076.9,INR/Quintal
+2026-11-06,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1889,2359,2124,2070.7,INR/Quintal
+2026-11-07,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1973,2229,2101,2358.2,INR/Quintal
+2026-11-08,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2054,2326,2190,2152.4,INR/Quintal
+2026-11-09,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1963,2449,2206,2134.1,INR/Quintal
+2026-11-10,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2024,2390,2207,2100.6,INR/Quintal
+2026-11-11,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2023,2467,2245,1966.0,INR/Quintal
+2026-11-12,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2063,2543,2303,2295.5,INR/Quintal
+2026-11-13,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2141,2499,2320,1846.0,INR/Quintal
+2026-11-14,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2146,2584,2365,1896.1,INR/Quintal
+2026-11-15,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2212,2584,2398,1996.7,INR/Quintal
+2026-11-16,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2321,2763,2542,2004.1,INR/Quintal
+2026-11-17,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2344,2770,2557,1942.0,INR/Quintal
+2026-11-18,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2427,2797,2612,1716.8,INR/Quintal
+2026-11-19,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2356,2866,2611,1821.6,INR/Quintal
+2026-11-20,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2251,2773,2512,2048.7,INR/Quintal
+2026-11-21,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2292,2638,2465,2037.8,INR/Quintal
+2026-11-22,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,2119,2591,2355,1938.9,INR/Quintal
+2026-11-23,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1993,2517,2255,1896.6,INR/Quintal
+2026-11-24,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1950,2394,2172,2172.0,INR/Quintal
+2026-11-25,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1846,2242,2044,2110.2,INR/Quintal
+2026-11-26,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1917,2163,2040,2236.6,INR/Quintal
+2026-11-27,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1804,2100,1952,2251.5,INR/Quintal
+2026-11-28,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1864,2110,1987,2412.9,INR/Quintal
+2026-11-29,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1721,2127,1924,2389.3,INR/Quintal
+2026-11-30,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1741,2153,1947,2324.4,INR/Quintal
+2026-12-01,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1859,2105,1982,2429.4,INR/Quintal
+2026-12-02,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1814,2154,1984,2366.5,INR/Quintal
+2026-12-03,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1868,2148,2008,2287.6,INR/Quintal
+2026-12-04,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1821,2231,2026,2382.7,INR/Quintal
+2026-12-05,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1918,2338,2128,2367.1,INR/Quintal
+2026-12-06,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1871,2249,2060,2241.3,INR/Quintal
+2026-12-07,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1896,2352,2124,2201.9,INR/Quintal
+2026-12-08,Maharashtra,Nashik,Lasalgaon,Onion,FAQ,1853,2349,2101,2211.8,INR/Quintal
+2026-09-10,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1795,2157,1976,1016.9,INR/Quintal
+2026-09-11,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1962,2248,2105,947.1,INR/Quintal
+2026-09-12,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1946,2374,2160,934.4,INR/Quintal
+2026-09-13,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1908,2386,2147,1064.7,INR/Quintal
+2026-09-14,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2002,2394,2198,809.7,INR/Quintal
+2026-09-15,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1966,2302,2134,807.0,INR/Quintal
+2026-09-16,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1952,2310,2131,946.4,INR/Quintal
+2026-09-17,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1911,2411,2161,708.0,INR/Quintal
+2026-09-18,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2036,2398,2217,844.7,INR/Quintal
+2026-09-19,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2070,2382,2226,824.9,INR/Quintal
+2026-09-20,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2025,2447,2236,908.6,INR/Quintal
+2026-09-21,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2162,2472,2317,846.8,INR/Quintal
+2026-09-22,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2032,2500,2266,827.6,INR/Quintal
+2026-09-23,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2119,2435,2277,1037.5,INR/Quintal
+2026-09-24,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1944,2220,2082,973.7,INR/Quintal
+2026-09-25,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1872,2146,2009,848.4,INR/Quintal
+2026-09-26,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1731,2001,1866,1036.7,INR/Quintal
+2026-09-27,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1656,1886,1771,930.1,INR/Quintal
+2026-09-28,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1542,1770,1656,1011.7,INR/Quintal
+2026-09-29,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1377,1635,1506,1100.4,INR/Quintal
+2026-09-30,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1277,1539,1408,1079.8,INR/Quintal
+2026-10-01,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1245,1487,1366,1066.9,INR/Quintal
+2026-10-02,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1252,1464,1358,1154.2,INR/Quintal
+2026-10-03,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1297,1523,1410,1021.8,INR/Quintal
+2026-10-04,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1347,1675,1511,1091.7,INR/Quintal
+2026-10-05,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1460,1726,1593,1106.5,INR/Quintal
+2026-10-06,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1480,1820,1650,1138.0,INR/Quintal
+2026-10-07,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1678,2022,1850,1073.3,INR/Quintal
+2026-10-08,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1745,1981,1863,1012.5,INR/Quintal
+2026-10-09,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1843,2183,2013,1046.1,INR/Quintal
+2026-10-10,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1846,2202,2024,933.0,INR/Quintal
+2026-10-11,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1794,2222,2008,1028.2,INR/Quintal
+2026-10-12,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1959,2215,2087,949.7,INR/Quintal
+2026-10-13,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1936,2270,2103,911.0,INR/Quintal
+2026-10-14,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1860,2292,2076,998.2,INR/Quintal
+2026-10-15,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1864,2356,2110,787.2,INR/Quintal
+2026-10-16,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1958,2444,2201,790.2,INR/Quintal
+2026-10-17,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2038,2452,2245,899.9,INR/Quintal
+2026-10-18,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2069,2597,2333,981.3,INR/Quintal
+2026-10-19,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2186,2540,2363,875.3,INR/Quintal
+2026-10-20,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2116,2686,2401,867.0,INR/Quintal
+2026-10-21,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2182,2562,2372,855.2,INR/Quintal
+2026-10-22,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2143,2539,2341,865.3,INR/Quintal
+2026-10-23,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2047,2391,2219,867.5,INR/Quintal
+2026-10-24,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1950,2288,2119,961.6,INR/Quintal
+2026-10-25,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1788,2158,1973,971.9,INR/Quintal
+2026-10-26,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1713,2057,1885,1009.3,INR/Quintal
+2026-10-27,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1576,1910,1743,941.9,INR/Quintal
+2026-10-28,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1433,1707,1570,1133.4,INR/Quintal
+2026-10-29,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1358,1718,1538,1014.9,INR/Quintal
+2026-10-30,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1290,1500,1395,1027.7,INR/Quintal
+2026-10-31,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1365,1543,1454,1038.7,INR/Quintal
+2026-11-01,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1362,1610,1486,1121.1,INR/Quintal
+2026-11-02,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1400,1618,1509,1089.5,INR/Quintal
+2026-11-03,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1466,1770,1618,1065.3,INR/Quintal
+2026-11-04,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1538,1922,1730,1093.8,INR/Quintal
+2026-11-05,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1552,1970,1761,1093.1,INR/Quintal
+2026-11-06,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1669,2065,1867,1056.2,INR/Quintal
+2026-11-07,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1741,1969,1855,1066.7,INR/Quintal
+2026-11-08,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1730,2148,1939,950.3,INR/Quintal
+2026-11-09,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1781,2049,1915,1101.1,INR/Quintal
+2026-11-10,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1879,2145,2012,926.8,INR/Quintal
+2026-11-11,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1866,2184,2025,913.1,INR/Quintal
+2026-11-12,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1911,2189,2050,928.8,INR/Quintal
+2026-11-13,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1960,2374,2167,848.6,INR/Quintal
+2026-11-14,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2051,2345,2198,900.1,INR/Quintal
+2026-11-15,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2122,2568,2345,821.5,INR/Quintal
+2026-11-16,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2305,2609,2457,811.1,INR/Quintal
+2026-11-17,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2302,2666,2484,714.1,INR/Quintal
+2026-11-18,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2355,2689,2522,890.9,INR/Quintal
+2026-11-19,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2236,2768,2502,821.8,INR/Quintal
+2026-11-20,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2233,2597,2415,898.9,INR/Quintal
+2026-11-21,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2122,2572,2347,843.8,INR/Quintal
+2026-11-22,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,2047,2385,2216,884.2,INR/Quintal
+2026-11-23,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1877,2119,1998,927.1,INR/Quintal
+2026-11-24,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1697,2143,1920,942.9,INR/Quintal
+2026-11-25,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1544,1946,1745,901.5,INR/Quintal
+2026-11-26,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1480,1812,1646,1034.2,INR/Quintal
+2026-11-27,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1460,1838,1649,1095.7,INR/Quintal
+2026-11-28,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1478,1682,1580,1050.6,INR/Quintal
+2026-11-29,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1525,1739,1632,1063.2,INR/Quintal
+2026-11-30,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1431,1803,1617,1116.0,INR/Quintal
+2026-12-01,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1541,1819,1680,1000.3,INR/Quintal
+2026-12-02,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1625,1957,1791,1016.0,INR/Quintal
+2026-12-03,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1603,2023,1813,1042.4,INR/Quintal
+2026-12-04,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1565,1977,1771,1130.7,INR/Quintal
+2026-12-05,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1711,1947,1829,1047.6,INR/Quintal
+2026-12-06,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1538,1932,1735,1041.9,INR/Quintal
+2026-12-07,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1651,2007,1829,954.5,INR/Quintal
+2026-12-08,Maharashtra,Nashik,Lasalgaon,Tomato,FAQ,1646,1992,1819,968.6,INR/Quintal
+2026-09-10,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4256,4914,4585,1564.5,INR/Quintal
+2026-09-11,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4068,4984,4526,1698.7,INR/Quintal
+2026-09-12,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4039,5065,4552,1618.4,INR/Quintal
+2026-09-13,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4061,4887,4474,1807.1,INR/Quintal
+2026-09-14,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4281,4881,4581,1578.9,INR/Quintal
+2026-09-15,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4298,4968,4633,1383.8,INR/Quintal
+2026-09-16,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4164,4872,4518,1657.0,INR/Quintal
+2026-09-17,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4228,4896,4562,1480.7,INR/Quintal
+2026-09-18,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4257,5047,4652,1587.0,INR/Quintal
+2026-09-19,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4319,4907,4613,1612.4,INR/Quintal
+2026-09-20,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4087,5121,4604,1607.9,INR/Quintal
+2026-09-21,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4057,4985,4521,1552.9,INR/Quintal
+2026-09-22,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4187,5065,4626,1600.4,INR/Quintal
+2026-09-23,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4239,4961,4600,1720.0,INR/Quintal
+2026-09-24,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4314,5010,4662,1710.9,INR/Quintal
+2026-09-25,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4162,4802,4482,1886.5,INR/Quintal
+2026-09-26,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4031,4811,4421,1751.4,INR/Quintal
+2026-09-27,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4125,4711,4418,1924.3,INR/Quintal
+2026-09-28,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3937,4829,4383,1944.2,INR/Quintal
+2026-09-29,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3951,4727,4339,1925.0,INR/Quintal
+2026-09-30,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3789,4631,4210,1961.8,INR/Quintal
+2026-10-01,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4000,4630,4315,1851.7,INR/Quintal
+2026-10-02,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3915,4467,4191,1894.3,INR/Quintal
+2026-10-03,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3871,4793,4332,1882.9,INR/Quintal
+2026-10-04,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4008,4598,4303,1804.2,INR/Quintal
+2026-10-05,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3942,4754,4348,1783.0,INR/Quintal
+2026-10-06,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3988,4912,4450,2024.5,INR/Quintal
+2026-10-07,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3955,4991,4473,1873.5,INR/Quintal
+2026-10-08,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4053,4753,4403,2033.3,INR/Quintal
+2026-10-09,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4161,4731,4446,1973.3,INR/Quintal
+2026-10-10,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4114,4900,4507,1798.0,INR/Quintal
+2026-10-11,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4074,5048,4561,1859.7,INR/Quintal
+2026-10-12,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4196,4992,4594,1821.5,INR/Quintal
+2026-10-13,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3939,4971,4455,1704.6,INR/Quintal
+2026-10-14,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4333,4949,4641,1563.5,INR/Quintal
+2026-10-15,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4297,4877,4587,1591.0,INR/Quintal
+2026-10-16,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4158,5078,4618,1638.0,INR/Quintal
+2026-10-17,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4247,5227,4737,1641.0,INR/Quintal
+2026-10-18,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4136,5260,4698,1384.0,INR/Quintal
+2026-10-19,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4207,5099,4653,1416.2,INR/Quintal
+2026-10-20,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4398,5370,4884,1636.4,INR/Quintal
+2026-10-21,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4335,5145,4740,1733.6,INR/Quintal
+2026-10-22,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4163,5153,4658,1611.2,INR/Quintal
+2026-10-23,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4184,5058,4621,1768.2,INR/Quintal
+2026-10-24,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4133,5245,4689,1839.8,INR/Quintal
+2026-10-25,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4081,5085,4583,1744.8,INR/Quintal
+2026-10-26,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4098,4854,4476,1656.2,INR/Quintal
+2026-10-27,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3955,4791,4373,1817.3,INR/Quintal
+2026-10-28,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4117,4673,4395,1825.0,INR/Quintal
+2026-10-29,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4033,4827,4430,1728.7,INR/Quintal
+2026-10-30,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3943,4797,4370,1948.3,INR/Quintal
+2026-10-31,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3667,4667,4167,2042.3,INR/Quintal
+2026-11-01,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3919,4711,4315,2180.2,INR/Quintal
+2026-11-02,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3979,4705,4342,1870.4,INR/Quintal
+2026-11-03,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3927,4911,4419,1830.1,INR/Quintal
+2026-11-04,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4049,4883,4466,1782.6,INR/Quintal
+2026-11-05,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4059,4865,4462,1849.8,INR/Quintal
+2026-11-06,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4052,4748,4400,1892.8,INR/Quintal
+2026-11-07,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4110,4964,4537,1843.9,INR/Quintal
+2026-11-08,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4190,4954,4572,1591.9,INR/Quintal
+2026-11-09,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4065,4863,4464,1857.0,INR/Quintal
+2026-11-10,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4197,4963,4580,1595.6,INR/Quintal
+2026-11-11,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3977,5019,4498,1648.3,INR/Quintal
+2026-11-12,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4207,5175,4691,1723.5,INR/Quintal
+2026-11-13,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4164,5134,4649,1649.3,INR/Quintal
+2026-11-14,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4166,5230,4698,1770.6,INR/Quintal
+2026-11-15,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4354,5074,4714,1521.4,INR/Quintal
+2026-11-16,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4332,5116,4724,1462.2,INR/Quintal
+2026-11-17,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4372,5290,4831,1493.7,INR/Quintal
+2026-11-18,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4283,5375,4829,1577.8,INR/Quintal
+2026-11-19,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4421,5101,4761,1169.9,INR/Quintal
+2026-11-20,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4367,5281,4824,1505.9,INR/Quintal
+2026-11-21,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4219,5131,4675,1598.7,INR/Quintal
+2026-11-22,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4210,5182,4696,1660.0,INR/Quintal
+2026-11-23,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4060,4990,4525,1629.3,INR/Quintal
+2026-11-24,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4032,4818,4425,1698.0,INR/Quintal
+2026-11-25,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4017,4985,4501,1742.4,INR/Quintal
+2026-11-26,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3961,4957,4459,1657.8,INR/Quintal
+2026-11-27,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4090,4772,4431,1986.3,INR/Quintal
+2026-11-28,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3849,4847,4348,1854.5,INR/Quintal
+2026-11-29,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3934,4884,4409,1812.6,INR/Quintal
+2026-11-30,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3952,4780,4366,1769.7,INR/Quintal
+2026-12-01,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3850,4496,4173,1973.4,INR/Quintal
+2026-12-02,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4123,4689,4406,2053.7,INR/Quintal
+2026-12-03,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4164,4768,4466,1908.2,INR/Quintal
+2026-12-04,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4102,4910,4506,1864.0,INR/Quintal
+2026-12-05,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4049,4899,4474,1946.4,INR/Quintal
+2026-12-06,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4055,4815,4435,1971.9,INR/Quintal
+2026-12-07,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,4015,5079,4547,1915.4,INR/Quintal
+2026-12-08,Madhya Pradesh,Indore,Indore Mandi,Soybean,FAQ,3957,4859,4408,1895.5,INR/Quintal
+2026-09-10,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2234,2798,2516,2202.4,INR/Quintal
+2026-09-11,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2394,2704,2549,2198.1,INR/Quintal
+2026-09-12,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2523,2865,2694,2175.4,INR/Quintal
+2026-09-13,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2305,2841,2573,2294.8,INR/Quintal
+2026-09-14,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2385,2803,2594,2081.0,INR/Quintal
+2026-09-15,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2474,2804,2639,1920.2,INR/Quintal
+2026-09-16,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2450,2828,2639,1904.1,INR/Quintal
+2026-09-17,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2241,2785,2513,2286.1,INR/Quintal
+2026-09-18,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2368,2864,2616,1916.2,INR/Quintal
+2026-09-19,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2338,2906,2622,2021.4,INR/Quintal
+2026-09-20,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2259,2801,2530,2384.7,INR/Quintal
+2026-09-21,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2341,2825,2583,2061.3,INR/Quintal
+2026-09-22,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2381,2897,2639,1971.1,INR/Quintal
+2026-09-23,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2372,2760,2566,2174.7,INR/Quintal
+2026-09-24,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2338,2948,2643,2230.4,INR/Quintal
+2026-09-25,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2259,2851,2555,2680.0,INR/Quintal
+2026-09-26,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2371,2841,2606,2408.2,INR/Quintal
+2026-09-27,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2336,2698,2517,2502.4,INR/Quintal
+2026-09-28,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2227,2737,2482,2497.3,INR/Quintal
+2026-09-29,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2252,2570,2411,2700.0,INR/Quintal
+2026-09-30,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2114,2570,2342,2787.7,INR/Quintal
+2026-10-01,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2162,2726,2444,2254.7,INR/Quintal
+2026-10-02,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2126,2644,2385,2577.5,INR/Quintal
+2026-10-03,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2118,2492,2305,3030.8,INR/Quintal
+2026-10-04,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2181,2589,2385,2706.8,INR/Quintal
+2026-10-05,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2252,2712,2482,2625.3,INR/Quintal
+2026-10-06,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2143,2727,2435,2692.5,INR/Quintal
+2026-10-07,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2261,2745,2503,2324.5,INR/Quintal
+2026-10-08,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2350,2754,2552,2632.4,INR/Quintal
+2026-10-09,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2256,2796,2526,2603.5,INR/Quintal
+2026-10-10,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2396,2736,2566,2489.6,INR/Quintal
+2026-10-11,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2408,2814,2611,2319.4,INR/Quintal
+2026-10-12,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2457,2791,2624,2013.8,INR/Quintal
+2026-10-13,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2380,2718,2549,2431.2,INR/Quintal
+2026-10-14,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2410,2884,2647,2160.2,INR/Quintal
+2026-10-15,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2448,2794,2621,2106.1,INR/Quintal
+2026-10-16,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2475,2949,2712,2026.8,INR/Quintal
+2026-10-17,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2349,2933,2641,2277.6,INR/Quintal
+2026-10-18,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2398,2972,2685,2403.3,INR/Quintal
+2026-10-19,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2529,2941,2735,2002.2,INR/Quintal
+2026-10-20,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2478,2838,2658,2176.9,INR/Quintal
+2026-10-21,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2432,3020,2726,2350.7,INR/Quintal
+2026-10-22,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2352,2922,2637,2215.0,INR/Quintal
+2026-10-23,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2483,2905,2694,2233.9,INR/Quintal
+2026-10-24,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2379,2965,2672,2190.9,INR/Quintal
+2026-10-25,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2404,2856,2630,2279.2,INR/Quintal
+2026-10-26,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2237,2831,2534,2430.0,INR/Quintal
+2026-10-27,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2330,2684,2507,2594.7,INR/Quintal
+2026-10-28,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2197,2717,2457,2481.9,INR/Quintal
+2026-10-29,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2198,2638,2418,2475.6,INR/Quintal
+2026-10-30,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2130,2560,2345,2791.9,INR/Quintal
+2026-10-31,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2184,2768,2476,2713.1,INR/Quintal
+2026-11-01,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2359,2697,2528,2649.3,INR/Quintal
+2026-11-02,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2213,2621,2417,2803.7,INR/Quintal
+2026-11-03,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2215,2691,2453,2803.6,INR/Quintal
+2026-11-04,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2278,2728,2503,2670.9,INR/Quintal
+2026-11-05,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2234,2794,2514,2536.5,INR/Quintal
+2026-11-06,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2471,2857,2664,2478.6,INR/Quintal
+2026-11-07,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2314,2848,2581,2324.9,INR/Quintal
+2026-11-08,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2388,2876,2632,2566.7,INR/Quintal
+2026-11-09,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2434,2748,2591,2199.8,INR/Quintal
+2026-11-10,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2295,2901,2598,2341.7,INR/Quintal
+2026-11-11,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2332,2860,2596,2180.3,INR/Quintal
+2026-11-12,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2402,2892,2647,2260.2,INR/Quintal
+2026-11-13,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2332,2880,2606,2408.7,INR/Quintal
+2026-11-14,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2418,2866,2642,2121.0,INR/Quintal
+2026-11-15,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2406,2964,2685,2351.7,INR/Quintal
+2026-11-16,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2564,3012,2788,2106.1,INR/Quintal
+2026-11-17,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2402,2956,2679,2132.0,INR/Quintal
+2026-11-18,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2521,3093,2807,2157.9,INR/Quintal
+2026-11-19,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2507,3113,2810,2107.0,INR/Quintal
+2026-11-20,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2565,2903,2734,2193.3,INR/Quintal
+2026-11-21,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2351,2951,2651,2398.8,INR/Quintal
+2026-11-22,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2429,3001,2715,2319.1,INR/Quintal
+2026-11-23,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2442,2810,2626,2479.6,INR/Quintal
+2026-11-24,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2458,2786,2622,2411.7,INR/Quintal
+2026-11-25,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2319,2845,2582,2299.6,INR/Quintal
+2026-11-26,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2319,2633,2476,2727.6,INR/Quintal
+2026-11-27,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2363,2687,2525,2519.2,INR/Quintal
+2026-11-28,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2296,2738,2517,2612.1,INR/Quintal
+2026-11-29,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2160,2698,2429,2858.0,INR/Quintal
+2026-11-30,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2297,2765,2531,2324.2,INR/Quintal
+2026-12-01,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2297,2725,2511,2789.0,INR/Quintal
+2026-12-02,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2339,2793,2566,2768.1,INR/Quintal
+2026-12-03,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2344,2764,2554,2488.0,INR/Quintal
+2026-12-04,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2376,2712,2544,2452.5,INR/Quintal
+2026-12-05,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2324,2790,2557,2544.8,INR/Quintal
+2026-12-06,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2302,2698,2500,2472.7,INR/Quintal
+2026-12-07,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2321,2873,2597,2499.8,INR/Quintal
+2026-12-08,Madhya Pradesh,Indore,Indore Mandi,Wheat,FAQ,2412,2830,2621,2524.9,INR/Quintal
+2026-09-10,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2166,2664,2415,3132.0,INR/Quintal
+2026-09-11,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2274,2648,2461,2808.4,INR/Quintal
+2026-09-12,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2220,2742,2481,3299.8,INR/Quintal
+2026-09-13,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2176,2758,2467,3060.3,INR/Quintal
+2026-09-14,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2301,2711,2506,3003.6,INR/Quintal
+2026-09-15,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2222,2790,2506,2985.3,INR/Quintal
+2026-09-16,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2297,2755,2526,2665.9,INR/Quintal
+2026-09-17,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2265,2783,2524,2670.6,INR/Quintal
+2026-09-18,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2215,2747,2481,2624.4,INR/Quintal
+2026-09-19,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2287,2777,2532,2761.1,INR/Quintal
+2026-09-20,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2365,2691,2528,2617.2,INR/Quintal
+2026-09-21,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2381,2719,2550,3013.8,INR/Quintal
+2026-09-22,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2297,2699,2498,3175.7,INR/Quintal
+2026-09-23,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2245,2779,2512,2614.7,INR/Quintal
+2026-09-24,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2269,2723,2496,2639.3,INR/Quintal
+2026-09-25,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2269,2607,2438,3266.2,INR/Quintal
+2026-09-26,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2139,2559,2349,3524.0,INR/Quintal
+2026-09-27,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2251,2647,2449,3322.1,INR/Quintal
+2026-09-28,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2226,2536,2381,3195.3,INR/Quintal
+2026-09-29,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2077,2621,2349,3279.2,INR/Quintal
+2026-09-30,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2216,2512,2364,3569.0,INR/Quintal
+2026-10-01,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2144,2450,2297,3666.7,INR/Quintal
+2026-10-02,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2060,2560,2310,3442.0,INR/Quintal
+2026-10-03,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2130,2450,2290,3276.4,INR/Quintal
+2026-10-04,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2184,2602,2393,3293.0,INR/Quintal
+2026-10-05,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2140,2618,2379,3442.9,INR/Quintal
+2026-10-06,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2113,2651,2382,3333.3,INR/Quintal
+2026-10-07,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2282,2584,2433,3442.0,INR/Quintal
+2026-10-08,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2191,2763,2477,2971.5,INR/Quintal
+2026-10-09,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2332,2644,2488,3079.2,INR/Quintal
+2026-10-10,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2279,2879,2579,3157.0,INR/Quintal
+2026-10-11,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2239,2767,2503,3272.8,INR/Quintal
+2026-10-12,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2286,2764,2525,3046.5,INR/Quintal
+2026-10-13,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2293,2659,2476,2892.4,INR/Quintal
+2026-10-14,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2273,2703,2488,2909.3,INR/Quintal
+2026-10-15,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2283,2763,2523,3026.8,INR/Quintal
+2026-10-16,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2369,2757,2563,2794.4,INR/Quintal
+2026-10-17,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2316,2802,2559,2575.5,INR/Quintal
+2026-10-18,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2467,2909,2688,2593.7,INR/Quintal
+2026-10-19,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2332,2858,2595,2527.4,INR/Quintal
+2026-10-20,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2380,2790,2585,2827.9,INR/Quintal
+2026-10-21,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2406,2798,2602,2665.5,INR/Quintal
+2026-10-22,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2508,2828,2668,2856.3,INR/Quintal
+2026-10-23,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2272,2684,2478,2909.7,INR/Quintal
+2026-10-24,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2327,2843,2585,2655.3,INR/Quintal
+2026-10-25,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2257,2667,2462,3248.4,INR/Quintal
+2026-10-26,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2234,2592,2413,3303.0,INR/Quintal
+2026-10-27,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2198,2618,2408,3356.3,INR/Quintal
+2026-10-28,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2050,2592,2321,3414.5,INR/Quintal
+2026-10-29,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2171,2647,2409,3254.0,INR/Quintal
+2026-10-30,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2237,2605,2421,2930.8,INR/Quintal
+2026-10-31,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2086,2614,2350,3368.3,INR/Quintal
+2026-11-01,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2233,2615,2424,3298.6,INR/Quintal
+2026-11-02,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2151,2667,2409,3525.0,INR/Quintal
+2026-11-03,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2156,2632,2394,3488.0,INR/Quintal
+2026-11-04,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2249,2587,2418,3194.8,INR/Quintal
+2026-11-05,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2361,2699,2530,3167.1,INR/Quintal
+2026-11-06,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2229,2571,2400,3528.0,INR/Quintal
+2026-11-07,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2181,2723,2452,3058.1,INR/Quintal
+2026-11-08,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2233,2715,2474,3286.8,INR/Quintal
+2026-11-09,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2234,2764,2499,3149.5,INR/Quintal
+2026-11-10,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2248,2748,2498,2895.1,INR/Quintal
+2026-11-11,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2320,2766,2543,3107.1,INR/Quintal
+2026-11-12,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2382,2794,2588,2748.0,INR/Quintal
+2026-11-13,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2298,2784,2541,2904.3,INR/Quintal
+2026-11-14,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2398,2862,2630,2878.1,INR/Quintal
+2026-11-15,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2479,2853,2666,2859.5,INR/Quintal
+2026-11-16,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2413,2837,2625,2462.4,INR/Quintal
+2026-11-17,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2471,2873,2672,2647.1,INR/Quintal
+2026-11-18,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2491,2913,2702,2695.5,INR/Quintal
+2026-11-19,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2390,2976,2683,3013.1,INR/Quintal
+2026-11-20,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2400,2910,2655,2700.9,INR/Quintal
+2026-11-21,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2326,2872,2599,2844.2,INR/Quintal
+2026-11-22,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2386,2728,2557,3010.7,INR/Quintal
+2026-11-23,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2149,2719,2434,3556.5,INR/Quintal
+2026-11-24,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2212,2742,2477,3210.9,INR/Quintal
+2026-11-25,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2331,2689,2510,3250.8,INR/Quintal
+2026-11-26,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2149,2599,2374,3422.8,INR/Quintal
+2026-11-27,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2317,2681,2499,3410.7,INR/Quintal
+2026-11-28,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2251,2657,2454,3164.1,INR/Quintal
+2026-11-29,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2217,2561,2389,3288.5,INR/Quintal
+2026-11-30,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2229,2589,2409,3550.7,INR/Quintal
+2026-12-01,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2309,2617,2463,3444.7,INR/Quintal
+2026-12-02,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2231,2741,2486,3394.9,INR/Quintal
+2026-12-03,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2209,2695,2452,3350.8,INR/Quintal
+2026-12-04,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2202,2654,2428,3539.5,INR/Quintal
+2026-12-05,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2254,2580,2417,3391.1,INR/Quintal
+2026-12-06,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2374,2728,2551,2937.1,INR/Quintal
+2026-12-07,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2259,2671,2465,3033.8,INR/Quintal
+2026-12-08,Haryana,Karnal,Karnal Mandi,Wheat,FAQ,2322,2622,2472,3230.6,INR/Quintal
+2026-09-10,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3015,3639,3327,2470.5,INR/Quintal
+2026-09-11,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2932,3706,3319,2922.6,INR/Quintal
+2026-09-12,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2899,3673,3286,2583.0,INR/Quintal
+2026-09-13,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3063,3819,3441,2094.9,INR/Quintal
+2026-09-14,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3127,3639,3383,2583.1,INR/Quintal
+2026-09-15,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3113,3795,3454,2318.6,INR/Quintal
+2026-09-16,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3032,3654,3343,2357.5,INR/Quintal
+2026-09-17,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3127,3721,3424,2309.9,INR/Quintal
+2026-09-18,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3197,3633,3415,2073.8,INR/Quintal
+2026-09-19,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3055,3679,3367,2263.5,INR/Quintal
+2026-09-20,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3215,3743,3479,2200.0,INR/Quintal
+2026-09-21,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3029,3623,3326,2462.7,INR/Quintal
+2026-09-22,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3157,3871,3514,2398.1,INR/Quintal
+2026-09-23,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3268,3756,3512,2483.8,INR/Quintal
+2026-09-24,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3093,3633,3363,2547.6,INR/Quintal
+2026-09-25,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3063,3597,3330,2564.7,INR/Quintal
+2026-09-26,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2983,3557,3270,2596.0,INR/Quintal
+2026-09-27,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2918,3568,3243,2939.5,INR/Quintal
+2026-09-28,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2874,3492,3183,2749.2,INR/Quintal
+2026-09-29,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2965,3403,3184,2932.6,INR/Quintal
+2026-09-30,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2860,3408,3134,2784.6,INR/Quintal
+2026-10-01,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2813,3281,3047,3142.5,INR/Quintal
+2026-10-02,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2816,3292,3054,3095.6,INR/Quintal
+2026-10-03,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2938,3326,3132,2546.9,INR/Quintal
+2026-10-04,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2916,3440,3178,2852.8,INR/Quintal
+2026-10-05,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2837,3421,3129,3098.4,INR/Quintal
+2026-10-06,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2980,3490,3235,2652.6,INR/Quintal
+2026-10-07,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2898,3538,3218,2989.6,INR/Quintal
+2026-10-08,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3039,3577,3308,2672.0,INR/Quintal
+2026-10-09,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3073,3665,3369,2160.0,INR/Quintal
+2026-10-10,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3106,3658,3382,2568.2,INR/Quintal
+2026-10-11,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3116,3558,3337,2540.0,INR/Quintal
+2026-10-12,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2994,3744,3369,2599.4,INR/Quintal
+2026-10-13,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3143,3607,3375,2615.8,INR/Quintal
+2026-10-14,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3082,3666,3374,2496.8,INR/Quintal
+2026-10-15,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3026,3828,3427,2210.7,INR/Quintal
+2026-10-16,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3201,3795,3498,2179.6,INR/Quintal
+2026-10-17,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3212,3742,3477,2544.4,INR/Quintal
+2026-10-18,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3210,3778,3494,2370.6,INR/Quintal
+2026-10-19,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3248,3736,3492,2361.0,INR/Quintal
+2026-10-20,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3201,3695,3448,2404.6,INR/Quintal
+2026-10-21,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3228,3712,3470,2252.8,INR/Quintal
+2026-10-22,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3082,3808,3445,2467.3,INR/Quintal
+2026-10-23,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3066,3842,3454,2481.5,INR/Quintal
+2026-10-24,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3027,3663,3345,2410.4,INR/Quintal
+2026-10-25,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2949,3667,3308,2535.1,INR/Quintal
+2026-10-26,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2918,3710,3314,3008.7,INR/Quintal
+2026-10-27,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2892,3586,3239,2812.8,INR/Quintal
+2026-10-28,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2896,3678,3287,3047.5,INR/Quintal
+2026-10-29,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2818,3434,3126,3115.3,INR/Quintal
+2026-10-30,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2914,3554,3234,2970.3,INR/Quintal
+2026-10-31,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2917,3479,3198,3018.0,INR/Quintal
+2026-11-01,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2980,3458,3219,3047.5,INR/Quintal
+2026-11-02,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2951,3671,3311,2690.5,INR/Quintal
+2026-11-03,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2846,3586,3216,2867.6,INR/Quintal
+2026-11-04,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2910,3664,3287,2809.9,INR/Quintal
+2026-11-05,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2989,3613,3301,2984.9,INR/Quintal
+2026-11-06,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3131,3599,3365,2770.4,INR/Quintal
+2026-11-07,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2995,3755,3375,2693.3,INR/Quintal
+2026-11-08,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3073,3563,3318,2635.8,INR/Quintal
+2026-11-09,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3103,3605,3354,2743.2,INR/Quintal
+2026-11-10,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3132,3574,3353,2622.2,INR/Quintal
+2026-11-11,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3205,3653,3429,2425.0,INR/Quintal
+2026-11-12,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2988,3772,3380,2295.0,INR/Quintal
+2026-11-13,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3160,3796,3478,2348.6,INR/Quintal
+2026-11-14,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3085,3725,3405,2466.3,INR/Quintal
+2026-11-15,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3185,3993,3589,2013.8,INR/Quintal
+2026-11-16,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3207,3899,3553,2403.9,INR/Quintal
+2026-11-17,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3317,3817,3567,2551.1,INR/Quintal
+2026-11-18,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3368,3826,3597,2220.5,INR/Quintal
+2026-11-19,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3228,3808,3518,2398.3,INR/Quintal
+2026-11-20,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3176,3830,3503,2318.9,INR/Quintal
+2026-11-21,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3116,3836,3476,2674.7,INR/Quintal
+2026-11-22,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3101,3683,3392,2664.6,INR/Quintal
+2026-11-23,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3086,3676,3381,2738.5,INR/Quintal
+2026-11-24,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2928,3668,3298,2549.7,INR/Quintal
+2026-11-25,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3016,3642,3329,2446.4,INR/Quintal
+2026-11-26,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2994,3474,3234,3179.9,INR/Quintal
+2026-11-27,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2923,3637,3280,2832.4,INR/Quintal
+2026-11-28,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3055,3447,3251,3034.7,INR/Quintal
+2026-11-29,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2931,3401,3166,3042.5,INR/Quintal
+2026-11-30,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3011,3419,3215,3285.3,INR/Quintal
+2026-12-01,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3048,3694,3371,2520.8,INR/Quintal
+2026-12-02,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3049,3505,3277,2717.3,INR/Quintal
+2026-12-03,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2929,3725,3327,2751.5,INR/Quintal
+2026-12-04,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2909,3519,3214,2976.9,INR/Quintal
+2026-12-05,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2993,3595,3294,2866.6,INR/Quintal
+2026-12-06,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,2964,3486,3225,2794.8,INR/Quintal
+2026-12-07,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3083,3597,3340,2879.1,INR/Quintal
+2026-12-08,Punjab,Ludhiana,Khanna Mandi,Rice,FAQ,3046,3574,3310,2670.9,INR/Quintal
+2026-09-10,Gujarat,Rajkot,Gondal,Cotton,FAQ,6428,7906,7167,1332.9,INR/Quintal
+2026-09-11,Gujarat,Rajkot,Gondal,Cotton,FAQ,6472,7536,7004,1187.4,INR/Quintal
+2026-09-12,Gujarat,Rajkot,Gondal,Cotton,FAQ,6351,8045,7198,1170.9,INR/Quintal
+2026-09-13,Gujarat,Rajkot,Gondal,Cotton,FAQ,6608,7910,7259,1175.1,INR/Quintal
+2026-09-14,Gujarat,Rajkot,Gondal,Cotton,FAQ,6596,7736,7166,1199.3,INR/Quintal
+2026-09-15,Gujarat,Rajkot,Gondal,Cotton,FAQ,6755,8001,7378,1192.7,INR/Quintal
+2026-09-16,Gujarat,Rajkot,Gondal,Cotton,FAQ,6718,7646,7182,989.1,INR/Quintal
+2026-09-17,Gujarat,Rajkot,Gondal,Cotton,FAQ,6953,7863,7408,1163.4,INR/Quintal
+2026-09-18,Gujarat,Rajkot,Gondal,Cotton,FAQ,6394,8126,7260,1122.0,INR/Quintal
+2026-09-19,Gujarat,Rajkot,Gondal,Cotton,FAQ,6524,8166,7345,970.9,INR/Quintal
+2026-09-20,Gujarat,Rajkot,Gondal,Cotton,FAQ,6933,7959,7446,1055.8,INR/Quintal
+2026-09-21,Gujarat,Rajkot,Gondal,Cotton,FAQ,6511,8089,7300,1117.3,INR/Quintal
+2026-09-22,Gujarat,Rajkot,Gondal,Cotton,FAQ,6811,7811,7311,1170.0,INR/Quintal
+2026-09-23,Gujarat,Rajkot,Gondal,Cotton,FAQ,6221,7909,7065,1073.4,INR/Quintal
+2026-09-24,Gujarat,Rajkot,Gondal,Cotton,FAQ,6645,7979,7312,1175.4,INR/Quintal
+2026-09-25,Gujarat,Rajkot,Gondal,Cotton,FAQ,6127,7627,6877,1185.7,INR/Quintal
+2026-09-26,Gujarat,Rajkot,Gondal,Cotton,FAQ,6547,7845,7196,1265.9,INR/Quintal
+2026-09-27,Gujarat,Rajkot,Gondal,Cotton,FAQ,6380,7530,6955,1363.5,INR/Quintal
+2026-09-28,Gujarat,Rajkot,Gondal,Cotton,FAQ,6467,7537,7002,1323.7,INR/Quintal
+2026-09-29,Gujarat,Rajkot,Gondal,Cotton,FAQ,6124,7638,6881,1363.8,INR/Quintal
+2026-09-30,Gujarat,Rajkot,Gondal,Cotton,FAQ,6190,7036,6613,1412.8,INR/Quintal
+2026-10-01,Gujarat,Rajkot,Gondal,Cotton,FAQ,6233,7139,6686,1475.8,INR/Quintal
+2026-10-02,Gujarat,Rajkot,Gondal,Cotton,FAQ,6219,7269,6744,1467.2,INR/Quintal
+2026-10-03,Gujarat,Rajkot,Gondal,Cotton,FAQ,6340,7168,6754,1453.3,INR/Quintal
+2026-10-04,Gujarat,Rajkot,Gondal,Cotton,FAQ,6409,7271,6840,1214.3,INR/Quintal
+2026-10-05,Gujarat,Rajkot,Gondal,Cotton,FAQ,6235,7309,6772,1315.2,INR/Quintal
+2026-10-06,Gujarat,Rajkot,Gondal,Cotton,FAQ,6402,7508,6955,1283.8,INR/Quintal
+2026-10-07,Gujarat,Rajkot,Gondal,Cotton,FAQ,6381,7759,7070,1427.9,INR/Quintal
+2026-10-08,Gujarat,Rajkot,Gondal,Cotton,FAQ,6384,7820,7102,1284.8,INR/Quintal
+2026-10-09,Gujarat,Rajkot,Gondal,Cotton,FAQ,6450,7818,7134,1239.0,INR/Quintal
+2026-10-10,Gujarat,Rajkot,Gondal,Cotton,FAQ,6730,7826,7278,1141.8,INR/Quintal
+2026-10-11,Gujarat,Rajkot,Gondal,Cotton,FAQ,6296,7986,7141,1152.9,INR/Quintal
+2026-10-12,Gujarat,Rajkot,Gondal,Cotton,FAQ,6576,7992,7284,1194.5,INR/Quintal
+2026-10-13,Gujarat,Rajkot,Gondal,Cotton,FAQ,6267,7973,7120,1159.0,INR/Quintal
+2026-10-14,Gujarat,Rajkot,Gondal,Cotton,FAQ,6448,8088,7268,1223.9,INR/Quintal
+2026-10-15,Gujarat,Rajkot,Gondal,Cotton,FAQ,6412,7900,7156,1225.3,INR/Quintal
+2026-10-16,Gujarat,Rajkot,Gondal,Cotton,FAQ,6663,7871,7267,948.2,INR/Quintal
+2026-10-17,Gujarat,Rajkot,Gondal,Cotton,FAQ,6661,8209,7435,1176.3,INR/Quintal
+2026-10-18,Gujarat,Rajkot,Gondal,Cotton,FAQ,6841,7819,7330,1279.4,INR/Quintal
+2026-10-19,Gujarat,Rajkot,Gondal,Cotton,FAQ,6907,7929,7418,1120.7,INR/Quintal
+2026-10-20,Gujarat,Rajkot,Gondal,Cotton,FAQ,6860,7746,7303,1011.8,INR/Quintal
+2026-10-21,Gujarat,Rajkot,Gondal,Cotton,FAQ,6924,8302,7613,1009.6,INR/Quintal
+2026-10-22,Gujarat,Rajkot,Gondal,Cotton,FAQ,6515,8161,7338,1287.1,INR/Quintal
+2026-10-23,Gujarat,Rajkot,Gondal,Cotton,FAQ,6725,7891,7308,1203.7,INR/Quintal
+2026-10-24,Gujarat,Rajkot,Gondal,Cotton,FAQ,6826,7916,7371,1294.8,INR/Quintal
+2026-10-25,Gujarat,Rajkot,Gondal,Cotton,FAQ,6435,7779,7107,1279.8,INR/Quintal
+2026-10-26,Gujarat,Rajkot,Gondal,Cotton,FAQ,6516,7492,7004,1301.5,INR/Quintal
+2026-10-27,Gujarat,Rajkot,Gondal,Cotton,FAQ,6617,7593,7105,1272.8,INR/Quintal
+2026-10-28,Gujarat,Rajkot,Gondal,Cotton,FAQ,6305,7485,6895,1305.6,INR/Quintal
+2026-10-29,Gujarat,Rajkot,Gondal,Cotton,FAQ,6336,7574,6955,1243.6,INR/Quintal
+2026-10-30,Gujarat,Rajkot,Gondal,Cotton,FAQ,6160,7430,6795,1351.7,INR/Quintal
+2026-10-31,Gujarat,Rajkot,Gondal,Cotton,FAQ,6296,7178,6737,1334.2,INR/Quintal
+2026-11-01,Gujarat,Rajkot,Gondal,Cotton,FAQ,6383,7399,6891,1305.1,INR/Quintal
+2026-11-02,Gujarat,Rajkot,Gondal,Cotton,FAQ,6423,7385,6904,1312.2,INR/Quintal
+2026-11-03,Gujarat,Rajkot,Gondal,Cotton,FAQ,6465,7441,6953,1368.9,INR/Quintal
+2026-11-04,Gujarat,Rajkot,Gondal,Cotton,FAQ,6425,7877,7151,1301.3,INR/Quintal
+2026-11-05,Gujarat,Rajkot,Gondal,Cotton,FAQ,6496,7440,6968,1347.6,INR/Quintal
+2026-11-06,Gujarat,Rajkot,Gondal,Cotton,FAQ,6676,7884,7280,1296.9,INR/Quintal
+2026-11-07,Gujarat,Rajkot,Gondal,Cotton,FAQ,6689,7547,7118,1380.8,INR/Quintal
+2026-11-08,Gujarat,Rajkot,Gondal,Cotton,FAQ,6343,7871,7107,1224.5,INR/Quintal
+2026-11-09,Gujarat,Rajkot,Gondal,Cotton,FAQ,6620,7896,7258,1166.5,INR/Quintal
+2026-11-10,Gujarat,Rajkot,Gondal,Cotton,FAQ,6821,7789,7305,1146.2,INR/Quintal
+2026-11-11,Gujarat,Rajkot,Gondal,Cotton,FAQ,6579,7679,7129,1224.1,INR/Quintal
+2026-11-12,Gujarat,Rajkot,Gondal,Cotton,FAQ,6684,8254,7469,1125.1,INR/Quintal
+2026-11-13,Gujarat,Rajkot,Gondal,Cotton,FAQ,6318,8030,7174,1097.8,INR/Quintal
+2026-11-14,Gujarat,Rajkot,Gondal,Cotton,FAQ,6849,7949,7399,1043.1,INR/Quintal
+2026-11-15,Gujarat,Rajkot,Gondal,Cotton,FAQ,6362,8082,7222,1032.0,INR/Quintal
+2026-11-16,Gujarat,Rajkot,Gondal,Cotton,FAQ,7000,8008,7504,1082.2,INR/Quintal
+2026-11-17,Gujarat,Rajkot,Gondal,Cotton,FAQ,7087,8241,7664,1159.4,INR/Quintal
+2026-11-18,Gujarat,Rajkot,Gondal,Cotton,FAQ,6886,8286,7586,1045.7,INR/Quintal
+2026-11-19,Gujarat,Rajkot,Gondal,Cotton,FAQ,7039,8115,7577,1156.9,INR/Quintal
+2026-11-20,Gujarat,Rajkot,Gondal,Cotton,FAQ,6904,8240,7572,1060.5,INR/Quintal
+2026-11-21,Gujarat,Rajkot,Gondal,Cotton,FAQ,6898,7840,7369,950.2,INR/Quintal
+2026-11-22,Gujarat,Rajkot,Gondal,Cotton,FAQ,6899,7917,7408,1178.1,INR/Quintal
+2026-11-23,Gujarat,Rajkot,Gondal,Cotton,FAQ,6579,7739,7159,1336.6,INR/Quintal
+2026-11-24,Gujarat,Rajkot,Gondal,Cotton,FAQ,6623,7527,7075,1240.3,INR/Quintal
+2026-11-25,Gujarat,Rajkot,Gondal,Cotton,FAQ,6278,7668,6973,1228.7,INR/Quintal
+2026-11-26,Gujarat,Rajkot,Gondal,Cotton,FAQ,6356,7640,6998,1391.0,INR/Quintal
+2026-11-27,Gujarat,Rajkot,Gondal,Cotton,FAQ,6198,7628,6913,1423.0,INR/Quintal
+2026-11-28,Gujarat,Rajkot,Gondal,Cotton,FAQ,6385,7491,6938,1231.7,INR/Quintal
+2026-11-29,Gujarat,Rajkot,Gondal,Cotton,FAQ,6258,7560,6909,1261.0,INR/Quintal
+2026-11-30,Gujarat,Rajkot,Gondal,Cotton,FAQ,6603,7447,7025,1453.8,INR/Quintal
+2026-12-01,Gujarat,Rajkot,Gondal,Cotton,FAQ,6563,7503,7033,1323.8,INR/Quintal
+2026-12-02,Gujarat,Rajkot,Gondal,Cotton,FAQ,6227,7703,6965,1375.9,INR/Quintal
+2026-12-03,Gujarat,Rajkot,Gondal,Cotton,FAQ,6478,7718,7098,1339.7,INR/Quintal
+2026-12-04,Gujarat,Rajkot,Gondal,Cotton,FAQ,6518,7704,7111,1376.5,INR/Quintal
+2026-12-05,Gujarat,Rajkot,Gondal,Cotton,FAQ,6212,7894,7053,1249.3,INR/Quintal
+2026-12-06,Gujarat,Rajkot,Gondal,Cotton,FAQ,6175,7821,6998,1300.6,INR/Quintal
+2026-12-07,Gujarat,Rajkot,Gondal,Cotton,FAQ,6192,7618,6905,1293.2,INR/Quintal
+2026-12-08,Gujarat,Rajkot,Gondal,Cotton,FAQ,6407,7737,7072,1338.6,INR/Quintal
+2026-09-10,Gujarat,Mehsana,Unjha,Mustard,FAQ,5053,6279,5666,950.3,INR/Quintal
+2026-09-11,Gujarat,Mehsana,Unjha,Mustard,FAQ,5393,6163,5778,807.6,INR/Quintal
+2026-09-12,Gujarat,Mehsana,Unjha,Mustard,FAQ,5314,6098,5706,891.4,INR/Quintal
+2026-09-13,Gujarat,Mehsana,Unjha,Mustard,FAQ,5118,6042,5580,829.8,INR/Quintal
+2026-09-14,Gujarat,Mehsana,Unjha,Mustard,FAQ,5293,6515,5904,841.8,INR/Quintal
+2026-09-15,Gujarat,Mehsana,Unjha,Mustard,FAQ,5231,6547,5889,900.6,INR/Quintal
+2026-09-16,Gujarat,Mehsana,Unjha,Mustard,FAQ,5397,6171,5784,789.8,INR/Quintal
+2026-09-17,Gujarat,Mehsana,Unjha,Mustard,FAQ,5443,6167,5805,790.7,INR/Quintal
+2026-09-18,Gujarat,Mehsana,Unjha,Mustard,FAQ,5364,6450,5907,701.5,INR/Quintal
+2026-09-19,Gujarat,Mehsana,Unjha,Mustard,FAQ,5143,6523,5833,880.3,INR/Quintal
+2026-09-20,Gujarat,Mehsana,Unjha,Mustard,FAQ,5073,6377,5725,859.6,INR/Quintal
+2026-09-21,Gujarat,Mehsana,Unjha,Mustard,FAQ,5287,6141,5714,787.8,INR/Quintal
+2026-09-22,Gujarat,Mehsana,Unjha,Mustard,FAQ,5183,6479,5831,829.5,INR/Quintal
+2026-09-23,Gujarat,Mehsana,Unjha,Mustard,FAQ,5233,6241,5737,890.3,INR/Quintal
+2026-09-24,Gujarat,Mehsana,Unjha,Mustard,FAQ,5360,6362,5861,831.2,INR/Quintal
+2026-09-25,Gujarat,Mehsana,Unjha,Mustard,FAQ,5138,6504,5821,865.1,INR/Quintal
+2026-09-26,Gujarat,Mehsana,Unjha,Mustard,FAQ,4928,6178,5553,938.4,INR/Quintal
+2026-09-27,Gujarat,Mehsana,Unjha,Mustard,FAQ,4950,6206,5578,967.4,INR/Quintal
+2026-09-28,Gujarat,Mehsana,Unjha,Mustard,FAQ,4858,6158,5508,956.7,INR/Quintal
+2026-09-29,Gujarat,Mehsana,Unjha,Mustard,FAQ,4848,5780,5314,888.4,INR/Quintal
+2026-09-30,Gujarat,Mehsana,Unjha,Mustard,FAQ,4963,6007,5485,853.1,INR/Quintal
+2026-10-01,Gujarat,Mehsana,Unjha,Mustard,FAQ,4949,6011,5480,975.4,INR/Quintal
+2026-10-02,Gujarat,Mehsana,Unjha,Mustard,FAQ,5031,5819,5425,1006.0,INR/Quintal
+2026-10-03,Gujarat,Mehsana,Unjha,Mustard,FAQ,4812,5988,5400,876.5,INR/Quintal
+2026-10-04,Gujarat,Mehsana,Unjha,Mustard,FAQ,4933,5923,5428,1042.3,INR/Quintal
+2026-10-05,Gujarat,Mehsana,Unjha,Mustard,FAQ,5039,5923,5481,1024.5,INR/Quintal
+2026-10-06,Gujarat,Mehsana,Unjha,Mustard,FAQ,4930,5892,5411,909.1,INR/Quintal
+2026-10-07,Gujarat,Mehsana,Unjha,Mustard,FAQ,4916,6152,5534,994.1,INR/Quintal
+2026-10-08,Gujarat,Mehsana,Unjha,Mustard,FAQ,5254,5940,5597,878.6,INR/Quintal
+2026-10-09,Gujarat,Mehsana,Unjha,Mustard,FAQ,5132,6142,5637,876.6,INR/Quintal
+2026-10-10,Gujarat,Mehsana,Unjha,Mustard,FAQ,5274,6100,5687,934.8,INR/Quintal
+2026-10-11,Gujarat,Mehsana,Unjha,Mustard,FAQ,4982,6300,5641,965.7,INR/Quintal
+2026-10-12,Gujarat,Mehsana,Unjha,Mustard,FAQ,5268,6384,5826,795.2,INR/Quintal
+2026-10-13,Gujarat,Mehsana,Unjha,Mustard,FAQ,5389,6303,5846,898.5,INR/Quintal
+2026-10-14,Gujarat,Mehsana,Unjha,Mustard,FAQ,5350,6106,5728,899.9,INR/Quintal
+2026-10-15,Gujarat,Mehsana,Unjha,Mustard,FAQ,5225,6377,5801,774.7,INR/Quintal
+2026-10-16,Gujarat,Mehsana,Unjha,Mustard,FAQ,5432,6250,5841,796.3,INR/Quintal
+2026-10-17,Gujarat,Mehsana,Unjha,Mustard,FAQ,5309,6305,5807,818.8,INR/Quintal
+2026-10-18,Gujarat,Mehsana,Unjha,Mustard,FAQ,5429,6275,5852,705.3,INR/Quintal
+2026-10-19,Gujarat,Mehsana,Unjha,Mustard,FAQ,5066,6332,5699,782.1,INR/Quintal
+2026-10-20,Gujarat,Mehsana,Unjha,Mustard,FAQ,5394,6096,5745,824.7,INR/Quintal
+2026-10-21,Gujarat,Mehsana,Unjha,Mustard,FAQ,5283,6335,5809,766.3,INR/Quintal
+2026-10-22,Gujarat,Mehsana,Unjha,Mustard,FAQ,5524,6286,5905,828.7,INR/Quintal
+2026-10-23,Gujarat,Mehsana,Unjha,Mustard,FAQ,5538,6296,5917,799.3,INR/Quintal
+2026-10-24,Gujarat,Mehsana,Unjha,Mustard,FAQ,5223,6211,5717,887.3,INR/Quintal
+2026-10-25,Gujarat,Mehsana,Unjha,Mustard,FAQ,5266,6342,5804,757.1,INR/Quintal
+2026-10-26,Gujarat,Mehsana,Unjha,Mustard,FAQ,5112,5968,5540,845.5,INR/Quintal
+2026-10-27,Gujarat,Mehsana,Unjha,Mustard,FAQ,5000,6146,5573,927.5,INR/Quintal
+2026-10-28,Gujarat,Mehsana,Unjha,Mustard,FAQ,4872,6046,5459,999.3,INR/Quintal
+2026-10-29,Gujarat,Mehsana,Unjha,Mustard,FAQ,5027,6031,5529,957.3,INR/Quintal
+2026-10-30,Gujarat,Mehsana,Unjha,Mustard,FAQ,4863,5997,5430,953.5,INR/Quintal
+2026-10-31,Gujarat,Mehsana,Unjha,Mustard,FAQ,5111,5859,5485,1047.9,INR/Quintal
+2026-11-01,Gujarat,Mehsana,Unjha,Mustard,FAQ,4963,6051,5507,1119.8,INR/Quintal
+2026-11-02,Gujarat,Mehsana,Unjha,Mustard,FAQ,4960,6120,5540,985.4,INR/Quintal
+2026-11-03,Gujarat,Mehsana,Unjha,Mustard,FAQ,5049,5815,5432,1046.5,INR/Quintal
+2026-11-04,Gujarat,Mehsana,Unjha,Mustard,FAQ,5018,6032,5525,907.7,INR/Quintal
+2026-11-05,Gujarat,Mehsana,Unjha,Mustard,FAQ,5345,6095,5720,1016.9,INR/Quintal
+2026-11-06,Gujarat,Mehsana,Unjha,Mustard,FAQ,4977,6265,5621,958.2,INR/Quintal
+2026-11-07,Gujarat,Mehsana,Unjha,Mustard,FAQ,4973,6187,5580,887.8,INR/Quintal
+2026-11-08,Gujarat,Mehsana,Unjha,Mustard,FAQ,5008,5986,5497,910.4,INR/Quintal
+2026-11-09,Gujarat,Mehsana,Unjha,Mustard,FAQ,5284,6222,5753,902.8,INR/Quintal
+2026-11-10,Gujarat,Mehsana,Unjha,Mustard,FAQ,5003,6285,5644,832.3,INR/Quintal
+2026-11-11,Gujarat,Mehsana,Unjha,Mustard,FAQ,5142,6456,5799,844.8,INR/Quintal
+2026-11-12,Gujarat,Mehsana,Unjha,Mustard,FAQ,5381,6509,5945,787.6,INR/Quintal
+2026-11-13,Gujarat,Mehsana,Unjha,Mustard,FAQ,5285,5989,5637,762.2,INR/Quintal
+2026-11-14,Gujarat,Mehsana,Unjha,Mustard,FAQ,5069,6407,5738,834.4,INR/Quintal
+2026-11-15,Gujarat,Mehsana,Unjha,Mustard,FAQ,5316,6148,5732,792.9,INR/Quintal
+2026-11-16,Gujarat,Mehsana,Unjha,Mustard,FAQ,5147,6509,5828,769.6,INR/Quintal
+2026-11-17,Gujarat,Mehsana,Unjha,Mustard,FAQ,5399,6299,5849,833.9,INR/Quintal
+2026-11-18,Gujarat,Mehsana,Unjha,Mustard,FAQ,5448,6464,5956,799.3,INR/Quintal
+2026-11-19,Gujarat,Mehsana,Unjha,Mustard,FAQ,5422,6646,6034,789.6,INR/Quintal
+2026-11-20,Gujarat,Mehsana,Unjha,Mustard,FAQ,5194,6304,5749,707.7,INR/Quintal
+2026-11-21,Gujarat,Mehsana,Unjha,Mustard,FAQ,5189,6445,5817,754.7,INR/Quintal
+2026-11-22,Gujarat,Mehsana,Unjha,Mustard,FAQ,5287,6337,5812,843.1,INR/Quintal
+2026-11-23,Gujarat,Mehsana,Unjha,Mustard,FAQ,4999,6199,5599,928.9,INR/Quintal
+2026-11-24,Gujarat,Mehsana,Unjha,Mustard,FAQ,5210,5934,5572,907.6,INR/Quintal
+2026-11-25,Gujarat,Mehsana,Unjha,Mustard,FAQ,5240,5994,5617,932.1,INR/Quintal
+2026-11-26,Gujarat,Mehsana,Unjha,Mustard,FAQ,5073,6113,5593,984.9,INR/Quintal
+2026-11-27,Gujarat,Mehsana,Unjha,Mustard,FAQ,5029,6009,5519,771.7,INR/Quintal
+2026-11-28,Gujarat,Mehsana,Unjha,Mustard,FAQ,5085,5793,5439,1038.4,INR/Quintal
+2026-11-29,Gujarat,Mehsana,Unjha,Mustard,FAQ,5191,5923,5557,1033.4,INR/Quintal
+2026-11-30,Gujarat,Mehsana,Unjha,Mustard,FAQ,4899,6091,5495,941.1,INR/Quintal
+2026-12-01,Gujarat,Mehsana,Unjha,Mustard,FAQ,5049,5885,5467,946.0,INR/Quintal
+2026-12-02,Gujarat,Mehsana,Unjha,Mustard,FAQ,5354,6162,5758,949.1,INR/Quintal
+2026-12-03,Gujarat,Mehsana,Unjha,Mustard,FAQ,5137,5921,5529,960.8,INR/Quintal
+2026-12-04,Gujarat,Mehsana,Unjha,Mustard,FAQ,5054,6234,5644,1045.9,INR/Quintal
+2026-12-05,Gujarat,Mehsana,Unjha,Mustard,FAQ,5132,6078,5605,892.6,INR/Quintal
+2026-12-06,Gujarat,Mehsana,Unjha,Mustard,FAQ,5363,6087,5725,927.7,INR/Quintal
+2026-12-07,Gujarat,Mehsana,Unjha,Mustard,FAQ,5099,6275,5687,946.1,INR/Quintal
+2026-12-08,Gujarat,Mehsana,Unjha,Mustard,FAQ,5228,5916,5572,885.6,INR/Quintal
+2026-09-10,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1982,2414,2198,1079.3,INR/Quintal
+2026-09-11,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2064,2372,2218,1162.7,INR/Quintal
+2026-09-12,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2050,2504,2277,1020.1,INR/Quintal
+2026-09-13,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2037,2537,2287,1151.3,INR/Quintal
+2026-09-14,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2110,2524,2317,982.2,INR/Quintal
+2026-09-15,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2117,2471,2294,1057.3,INR/Quintal
+2026-09-16,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2160,2442,2301,1127.2,INR/Quintal
+2026-09-17,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2201,2493,2347,984.8,INR/Quintal
+2026-09-18,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2146,2586,2366,1072.9,INR/Quintal
+2026-09-19,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2119,2511,2315,1003.3,INR/Quintal
+2026-09-20,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2143,2575,2359,984.4,INR/Quintal
+2026-09-21,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2141,2599,2370,1080.5,INR/Quintal
+2026-09-22,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2164,2728,2446,1002.7,INR/Quintal
+2026-09-23,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2164,2636,2400,1027.8,INR/Quintal
+2026-09-24,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2091,2483,2287,1278.5,INR/Quintal
+2026-09-25,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2000,2480,2240,1207.8,INR/Quintal
+2026-09-26,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1881,2225,2053,1275.3,INR/Quintal
+2026-09-27,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1783,2179,1981,1206.7,INR/Quintal
+2026-09-28,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1703,2009,1856,1345.0,INR/Quintal
+2026-09-29,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1538,1956,1747,1185.9,INR/Quintal
+2026-09-30,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1495,1697,1596,1320.7,INR/Quintal
+2026-10-01,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1465,1671,1568,1185.6,INR/Quintal
+2026-10-02,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1460,1652,1556,1328.8,INR/Quintal
+2026-10-03,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1517,1771,1644,1353.0,INR/Quintal
+2026-10-04,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1458,1840,1649,1239.4,INR/Quintal
+2026-10-05,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1573,1993,1783,1325.6,INR/Quintal
+2026-10-06,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1648,1970,1809,1375.8,INR/Quintal
+2026-10-07,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1764,2232,1998,1246.1,INR/Quintal
+2026-10-08,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1860,2300,2080,1195.6,INR/Quintal
+2026-10-09,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2028,2372,2200,1054.9,INR/Quintal
+2026-10-10,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1942,2428,2185,1152.4,INR/Quintal
+2026-10-11,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1999,2371,2185,1070.1,INR/Quintal
+2026-10-12,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2055,2339,2197,1125.8,INR/Quintal
+2026-10-13,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1955,2485,2220,1089.2,INR/Quintal
+2026-10-14,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2008,2534,2271,1071.0,INR/Quintal
+2026-10-15,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2073,2601,2337,1073.7,INR/Quintal
+2026-10-16,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2123,2615,2369,1000.1,INR/Quintal
+2026-10-17,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2256,2546,2401,1056.2,INR/Quintal
+2026-10-18,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2275,2693,2484,1127.7,INR/Quintal
+2026-10-19,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2207,2773,2490,1097.4,INR/Quintal
+2026-10-20,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2361,2729,2545,1159.9,INR/Quintal
+2026-10-21,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2349,2671,2510,1041.7,INR/Quintal
+2026-10-22,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2253,2735,2494,942.7,INR/Quintal
+2026-10-23,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2108,2544,2326,1132.7,INR/Quintal
+2026-10-24,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2122,2476,2299,1113.4,INR/Quintal
+2026-10-25,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1920,2426,2173,1149.6,INR/Quintal
+2026-10-26,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1794,2262,2028,1169.8,INR/Quintal
+2026-10-27,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1730,1970,1850,1250.1,INR/Quintal
+2026-10-28,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1624,1900,1762,1263.1,INR/Quintal
+2026-10-29,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1537,1785,1661,1359.0,INR/Quintal
+2026-10-30,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1515,1797,1656,1344.5,INR/Quintal
+2026-10-31,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1600,1830,1715,1263.7,INR/Quintal
+2026-11-01,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1517,1819,1668,1386.9,INR/Quintal
+2026-11-02,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1710,1938,1824,1231.1,INR/Quintal
+2026-11-03,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1662,2102,1882,1243.8,INR/Quintal
+2026-11-04,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1747,2025,1886,1246.5,INR/Quintal
+2026-11-05,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1798,2170,1984,1340.5,INR/Quintal
+2026-11-06,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1798,2126,1962,1265.1,INR/Quintal
+2026-11-07,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1958,2232,2095,1185.6,INR/Quintal
+2026-11-08,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1918,2360,2139,1251.4,INR/Quintal
+2026-11-09,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1944,2310,2127,1151.1,INR/Quintal
+2026-11-10,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1950,2376,2163,972.0,INR/Quintal
+2026-11-11,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2110,2390,2250,1074.3,INR/Quintal
+2026-11-12,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2049,2423,2236,1099.9,INR/Quintal
+2026-11-13,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2103,2583,2343,1085.6,INR/Quintal
+2026-11-14,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2250,2568,2409,1041.0,INR/Quintal
+2026-11-15,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2228,2822,2525,953.0,INR/Quintal
+2026-11-16,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2420,2752,2586,1193.0,INR/Quintal
+2026-11-17,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2439,2841,2640,1117.0,INR/Quintal
+2026-11-18,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2477,2871,2674,921.2,INR/Quintal
+2026-11-19,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2328,2816,2572,989.6,INR/Quintal
+2026-11-20,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2315,2805,2560,1168.8,INR/Quintal
+2026-11-21,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2254,2656,2455,1070.2,INR/Quintal
+2026-11-22,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2155,2529,2342,1068.2,INR/Quintal
+2026-11-23,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,2063,2415,2239,1101.3,INR/Quintal
+2026-11-24,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1889,2225,2057,1183.5,INR/Quintal
+2026-11-25,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1723,2163,1943,1121.3,INR/Quintal
+2026-11-26,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1632,2030,1831,1149.9,INR/Quintal
+2026-11-27,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1650,2022,1836,1257.9,INR/Quintal
+2026-11-28,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1690,1942,1816,1224.9,INR/Quintal
+2026-11-29,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1590,1988,1789,1351.4,INR/Quintal
+2026-11-30,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1694,1930,1812,1356.2,INR/Quintal
+2026-12-01,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1746,2068,1907,1348.8,INR/Quintal
+2026-12-02,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1838,2078,1958,1217.9,INR/Quintal
+2026-12-03,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1721,2123,1922,1296.4,INR/Quintal
+2026-12-04,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1769,2081,1925,1193.0,INR/Quintal
+2026-12-05,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1783,2227,2005,1193.0,INR/Quintal
+2026-12-06,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1718,2180,1949,1245.6,INR/Quintal
+2026-12-07,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1756,2234,1995,1302.2,INR/Quintal
+2026-12-08,Karnataka,Bengaluru,Binny Mill,Tomato,FAQ,1810,2134,1972,1199.8,INR/Quintal
+2026-09-10,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1427,1649,1538,2756.5,INR/Quintal
+2026-09-11,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1468,1684,1576,2772.1,INR/Quintal
+2026-09-12,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1500,1744,1622,2300.8,INR/Quintal
+2026-09-13,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1412,1784,1598,2679.4,INR/Quintal
+2026-09-14,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1468,1744,1606,2647.3,INR/Quintal
+2026-09-15,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1441,1815,1628,2324.8,INR/Quintal
+2026-09-16,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1394,1732,1563,2542.9,INR/Quintal
+2026-09-17,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1467,1785,1626,2557.0,INR/Quintal
+2026-09-18,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1505,1829,1667,2102.9,INR/Quintal
+2026-09-19,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1469,1799,1634,2339.5,INR/Quintal
+2026-09-20,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1545,1765,1655,2649.0,INR/Quintal
+2026-09-21,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1512,1794,1653,2292.9,INR/Quintal
+2026-09-22,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1474,1822,1648,2588.0,INR/Quintal
+2026-09-23,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1489,1755,1622,2590.1,INR/Quintal
+2026-09-24,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1456,1744,1600,2608.6,INR/Quintal
+2026-09-25,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1433,1635,1534,2895.4,INR/Quintal
+2026-09-26,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1355,1579,1467,3076.5,INR/Quintal
+2026-09-27,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1307,1505,1406,3140.4,INR/Quintal
+2026-09-28,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1290,1466,1378,3215.8,INR/Quintal
+2026-09-29,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1203,1437,1320,3102.7,INR/Quintal
+2026-09-30,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1161,1477,1319,3114.0,INR/Quintal
+2026-10-01,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1144,1408,1276,3299.4,INR/Quintal
+2026-10-02,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1167,1429,1298,2873.5,INR/Quintal
+2026-10-03,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1116,1394,1255,3395.0,INR/Quintal
+2026-10-04,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1205,1467,1336,3044.1,INR/Quintal
+2026-10-05,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1218,1524,1371,3088.7,INR/Quintal
+2026-10-06,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1315,1547,1431,3031.3,INR/Quintal
+2026-10-07,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1327,1683,1505,2927.4,INR/Quintal
+2026-10-08,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1394,1638,1516,2864.2,INR/Quintal
+2026-10-09,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1378,1674,1526,2968.9,INR/Quintal
+2026-10-10,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1395,1665,1530,2823.6,INR/Quintal
+2026-10-11,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1496,1698,1597,2564.3,INR/Quintal
+2026-10-12,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1377,1715,1546,2644.4,INR/Quintal
+2026-10-13,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1462,1774,1618,2717.5,INR/Quintal
+2026-10-14,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1400,1756,1578,2563.9,INR/Quintal
+2026-10-15,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1545,1831,1688,2482.6,INR/Quintal
+2026-10-16,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1562,1766,1664,2656.6,INR/Quintal
+2026-10-17,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1545,1811,1678,2485.8,INR/Quintal
+2026-10-18,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1567,1843,1705,2326.4,INR/Quintal
+2026-10-19,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1541,1907,1724,2396.4,INR/Quintal
+2026-10-20,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1572,1866,1719,2583.6,INR/Quintal
+2026-10-21,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1588,1884,1736,2621.8,INR/Quintal
+2026-10-22,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1511,1899,1705,2437.4,INR/Quintal
+2026-10-23,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1502,1826,1664,2855.7,INR/Quintal
+2026-10-24,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1434,1738,1586,3049.5,INR/Quintal
+2026-10-25,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1385,1741,1563,3005.2,INR/Quintal
+2026-10-26,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1362,1616,1489,2889.5,INR/Quintal
+2026-10-27,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1319,1553,1436,2804.1,INR/Quintal
+2026-10-28,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1288,1508,1398,3102.2,INR/Quintal
+2026-10-29,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1241,1487,1364,2977.1,INR/Quintal
+2026-10-30,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1248,1490,1369,2885.1,INR/Quintal
+2026-10-31,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1259,1457,1358,3071.6,INR/Quintal
+2026-11-01,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1206,1444,1325,3390.4,INR/Quintal
+2026-11-02,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1323,1535,1429,3172.8,INR/Quintal
+2026-11-03,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1298,1594,1446,3118.5,INR/Quintal
+2026-11-04,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1335,1651,1493,2771.9,INR/Quintal
+2026-11-05,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1379,1593,1486,2904.1,INR/Quintal
+2026-11-06,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1372,1638,1505,2864.1,INR/Quintal
+2026-11-07,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1399,1599,1499,3070.3,INR/Quintal
+2026-11-08,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1417,1617,1517,2794.7,INR/Quintal
+2026-11-09,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1414,1688,1551,2998.3,INR/Quintal
+2026-11-10,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1477,1685,1581,2516.9,INR/Quintal
+2026-11-11,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1433,1755,1594,2622.7,INR/Quintal
+2026-11-12,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1440,1752,1596,2659.6,INR/Quintal
+2026-11-13,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1428,1750,1589,2765.4,INR/Quintal
+2026-11-14,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1587,1899,1743,2311.1,INR/Quintal
+2026-11-15,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1516,1892,1704,2612.3,INR/Quintal
+2026-11-16,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1565,1853,1709,2528.9,INR/Quintal
+2026-11-17,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1603,1901,1752,2568.9,INR/Quintal
+2026-11-18,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1663,2001,1832,2497.2,INR/Quintal
+2026-11-19,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1624,1972,1798,2538.9,INR/Quintal
+2026-11-20,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1560,1984,1772,2490.7,INR/Quintal
+2026-11-21,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1574,1856,1715,2715.8,INR/Quintal
+2026-11-22,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1566,1782,1674,2613.2,INR/Quintal
+2026-11-23,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1423,1805,1614,2661.1,INR/Quintal
+2026-11-24,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1379,1629,1504,2809.3,INR/Quintal
+2026-11-25,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1368,1660,1514,2880.6,INR/Quintal
+2026-11-26,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1337,1549,1443,2772.4,INR/Quintal
+2026-11-27,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1327,1581,1454,3046.1,INR/Quintal
+2026-11-28,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1288,1522,1405,2924.8,INR/Quintal
+2026-11-29,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1228,1520,1374,3194.2,INR/Quintal
+2026-11-30,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1306,1482,1394,3187.5,INR/Quintal
+2026-12-01,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1319,1647,1483,3208.8,INR/Quintal
+2026-12-02,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1350,1528,1439,3189.6,INR/Quintal
+2026-12-03,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1365,1585,1475,3014.5,INR/Quintal
+2026-12-04,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1298,1596,1447,3109.0,INR/Quintal
+2026-12-05,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1381,1607,1494,3239.4,INR/Quintal
+2026-12-06,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1378,1608,1493,2843.4,INR/Quintal
+2026-12-07,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1361,1647,1504,2875.0,INR/Quintal
+2026-12-08,Uttar Pradesh,Agra,Agra Mandi,Potato,FAQ,1437,1653,1545,3024.6,INR/Quintal
+2026-09-10,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5492,6330,5911,888.1,INR/Quintal
+2026-09-11,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5446,6494,5970,920.6,INR/Quintal
+2026-09-12,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5615,6459,6037,881.8,INR/Quintal
+2026-09-13,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5340,6746,6043,879.1,INR/Quintal
+2026-09-14,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5446,6598,6022,801.5,INR/Quintal
+2026-09-15,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5497,6255,5876,871.2,INR/Quintal
+2026-09-16,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5642,6574,6108,810.4,INR/Quintal
+2026-09-17,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5419,6699,6059,813.5,INR/Quintal
+2026-09-18,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5534,6374,5954,824.1,INR/Quintal
+2026-09-19,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5333,6353,5843,965.7,INR/Quintal
+2026-09-20,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5664,6548,6106,908.7,INR/Quintal
+2026-09-21,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5606,6678,6142,757.3,INR/Quintal
+2026-09-22,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5403,6655,6029,846.0,INR/Quintal
+2026-09-23,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5327,6669,5998,946.3,INR/Quintal
+2026-09-24,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5439,6729,6084,871.8,INR/Quintal
+2026-09-25,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5432,6390,5911,974.7,INR/Quintal
+2026-09-26,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5412,6470,5941,1005.6,INR/Quintal
+2026-09-27,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,4978,6038,5508,878.7,INR/Quintal
+2026-09-28,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5077,6089,5583,972.5,INR/Quintal
+2026-09-29,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5033,6035,5534,998.5,INR/Quintal
+2026-09-30,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5267,5957,5612,1069.6,INR/Quintal
+2026-10-01,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5055,5791,5423,1072.3,INR/Quintal
+2026-10-02,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,4971,6107,5539,1065.7,INR/Quintal
+2026-10-03,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,4932,6214,5573,1010.1,INR/Quintal
+2026-10-04,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5121,6371,5746,1133.4,INR/Quintal
+2026-10-05,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5075,6427,5751,984.7,INR/Quintal
+2026-10-06,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5212,6322,5767,969.3,INR/Quintal
+2026-10-07,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5298,6190,5744,1021.9,INR/Quintal
+2026-10-08,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5114,6310,5712,917.5,INR/Quintal
+2026-10-09,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5488,6666,6077,967.4,INR/Quintal
+2026-10-10,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5349,6559,5954,847.8,INR/Quintal
+2026-10-11,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5301,6233,5767,899.8,INR/Quintal
+2026-10-12,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5322,6478,5900,845.9,INR/Quintal
+2026-10-13,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5462,6486,5974,815.3,INR/Quintal
+2026-10-14,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5599,6329,5964,871.6,INR/Quintal
+2026-10-15,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5466,6700,6083,761.4,INR/Quintal
+2026-10-16,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5473,6689,6081,920.2,INR/Quintal
+2026-10-17,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5617,6479,6048,861.7,INR/Quintal
+2026-10-18,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5620,6862,6241,774.7,INR/Quintal
+2026-10-19,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5668,6646,6157,769.8,INR/Quintal
+2026-10-20,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5348,6734,6041,823.7,INR/Quintal
+2026-10-21,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5445,6831,6138,909.5,INR/Quintal
+2026-10-22,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5423,6845,6134,829.6,INR/Quintal
+2026-10-23,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5428,6868,6148,822.4,INR/Quintal
+2026-10-24,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5555,6653,6104,809.6,INR/Quintal
+2026-10-25,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5437,6185,5811,918.0,INR/Quintal
+2026-10-26,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5403,6217,5810,1088.9,INR/Quintal
+2026-10-27,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5284,6110,5697,1030.5,INR/Quintal
+2026-10-28,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5140,6388,5764,1027.5,INR/Quintal
+2026-10-29,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5171,6143,5657,1048.9,INR/Quintal
+2026-10-30,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5283,6363,5823,1007.2,INR/Quintal
+2026-10-31,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5117,6129,5623,1040.2,INR/Quintal
+2026-11-01,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5168,6286,5727,1016.7,INR/Quintal
+2026-11-02,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5310,5996,5653,1161.8,INR/Quintal
+2026-11-03,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5337,6477,5907,1022.8,INR/Quintal
+2026-11-04,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5344,6272,5808,1043.0,INR/Quintal
+2026-11-05,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5335,6109,5722,1172.9,INR/Quintal
+2026-11-06,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5278,6330,5804,1101.3,INR/Quintal
+2026-11-07,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5467,6257,5862,966.4,INR/Quintal
+2026-11-08,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5364,6320,5842,980.8,INR/Quintal
+2026-11-09,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5409,6391,5900,938.1,INR/Quintal
+2026-11-10,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5219,6455,5837,906.2,INR/Quintal
+2026-11-11,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5500,6350,5925,993.7,INR/Quintal
+2026-11-12,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5235,6663,5949,815.4,INR/Quintal
+2026-11-13,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5464,6392,5928,821.0,INR/Quintal
+2026-11-14,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5682,6522,6102,754.6,INR/Quintal
+2026-11-15,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5379,6427,5903,848.3,INR/Quintal
+2026-11-16,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5462,6684,6073,834.4,INR/Quintal
+2026-11-17,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5440,6750,6095,803.9,INR/Quintal
+2026-11-18,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5377,6683,6030,832.7,INR/Quintal
+2026-11-19,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5680,6698,6189,804.7,INR/Quintal
+2026-11-20,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5463,6929,6196,800.8,INR/Quintal
+2026-11-21,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5627,6669,6148,917.4,INR/Quintal
+2026-11-22,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5659,6519,6089,975.4,INR/Quintal
+2026-11-23,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5592,6358,5975,836.8,INR/Quintal
+2026-11-24,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5220,6450,5835,891.4,INR/Quintal
+2026-11-25,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5474,6338,5906,989.2,INR/Quintal
+2026-11-26,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5364,6188,5776,1002.4,INR/Quintal
+2026-11-27,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5277,6069,5673,992.3,INR/Quintal
+2026-11-28,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5200,6528,5864,1043.8,INR/Quintal
+2026-11-29,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5306,6338,5822,992.1,INR/Quintal
+2026-11-30,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5095,6139,5617,1106.1,INR/Quintal
+2026-12-01,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5279,6321,5800,1025.3,INR/Quintal
+2026-12-02,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5147,6267,5707,1004.9,INR/Quintal
+2026-12-03,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5469,6169,5819,1133.3,INR/Quintal
+2026-12-04,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5125,6341,5733,1047.2,INR/Quintal
+2026-12-05,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5564,6334,5949,1001.7,INR/Quintal
+2026-12-06,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5404,6230,5817,931.6,INR/Quintal
+2026-12-07,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5337,6171,5754,930.5,INR/Quintal
+2026-12-08,Rajasthan,Jaipur,Muhana,Chickpea,FAQ,5448,6452,5950,982.9,INR/Quintal
+2026-09-10,Bihar,Patna,Musallahpur,Maize,FAQ,1895,2361,2128,1515.0,INR/Quintal
+2026-09-11,Bihar,Patna,Musallahpur,Maize,FAQ,2020,2478,2249,1199.2,INR/Quintal
+2026-09-12,Bihar,Patna,Musallahpur,Maize,FAQ,2007,2277,2142,1311.9,INR/Quintal
+2026-09-13,Bihar,Patna,Musallahpur,Maize,FAQ,2018,2446,2232,1162.0,INR/Quintal
+2026-09-14,Bihar,Patna,Musallahpur,Maize,FAQ,1940,2464,2202,1223.7,INR/Quintal
+2026-09-15,Bihar,Patna,Musallahpur,Maize,FAQ,2060,2362,2211,1229.8,INR/Quintal
+2026-09-16,Bihar,Patna,Musallahpur,Maize,FAQ,2015,2535,2275,1227.7,INR/Quintal
+2026-09-17,Bihar,Patna,Musallahpur,Maize,FAQ,2050,2312,2181,1019.4,INR/Quintal
+2026-09-18,Bihar,Patna,Musallahpur,Maize,FAQ,2063,2383,2223,1243.8,INR/Quintal
+2026-09-19,Bihar,Patna,Musallahpur,Maize,FAQ,2049,2479,2264,1164.7,INR/Quintal
+2026-09-20,Bihar,Patna,Musallahpur,Maize,FAQ,2111,2409,2260,1102.1,INR/Quintal
+2026-09-21,Bihar,Patna,Musallahpur,Maize,FAQ,1977,2483,2230,1237.8,INR/Quintal
+2026-09-22,Bihar,Patna,Musallahpur,Maize,FAQ,2033,2461,2247,1252.6,INR/Quintal
+2026-09-23,Bihar,Patna,Musallahpur,Maize,FAQ,1990,2482,2236,1258.3,INR/Quintal
+2026-09-24,Bihar,Patna,Musallahpur,Maize,FAQ,2042,2354,2198,1437.3,INR/Quintal
+2026-09-25,Bihar,Patna,Musallahpur,Maize,FAQ,1983,2417,2200,1283.4,INR/Quintal
+2026-09-26,Bihar,Patna,Musallahpur,Maize,FAQ,1988,2404,2196,1214.4,INR/Quintal
+2026-09-27,Bihar,Patna,Musallahpur,Maize,FAQ,1984,2308,2146,1475.2,INR/Quintal
+2026-09-28,Bihar,Patna,Musallahpur,Maize,FAQ,1948,2258,2103,1433.7,INR/Quintal
+2026-09-29,Bihar,Patna,Musallahpur,Maize,FAQ,1802,2276,2039,1409.8,INR/Quintal
+2026-09-30,Bihar,Patna,Musallahpur,Maize,FAQ,1780,2208,1994,1414.5,INR/Quintal
+2026-10-01,Bihar,Patna,Musallahpur,Maize,FAQ,1762,2230,1996,1507.8,INR/Quintal
+2026-10-02,Bihar,Patna,Musallahpur,Maize,FAQ,1782,2246,2014,1378.2,INR/Quintal
+2026-10-03,Bihar,Patna,Musallahpur,Maize,FAQ,1812,2184,1998,1479.7,INR/Quintal
+2026-10-04,Bihar,Patna,Musallahpur,Maize,FAQ,1826,2262,2044,1499.9,INR/Quintal
+2026-10-05,Bihar,Patna,Musallahpur,Maize,FAQ,1826,2216,2021,1583.7,INR/Quintal
+2026-10-06,Bihar,Patna,Musallahpur,Maize,FAQ,1992,2288,2140,1411.1,INR/Quintal
+2026-10-07,Bihar,Patna,Musallahpur,Maize,FAQ,1902,2356,2129,1350.3,INR/Quintal
+2026-10-08,Bihar,Patna,Musallahpur,Maize,FAQ,1932,2338,2135,1479.2,INR/Quintal
+2026-10-09,Bihar,Patna,Musallahpur,Maize,FAQ,1930,2412,2171,1280.9,INR/Quintal
+2026-10-10,Bihar,Patna,Musallahpur,Maize,FAQ,1961,2459,2210,1350.3,INR/Quintal
+2026-10-11,Bihar,Patna,Musallahpur,Maize,FAQ,2040,2418,2229,1297.9,INR/Quintal
+2026-10-12,Bihar,Patna,Musallahpur,Maize,FAQ,1993,2429,2211,1283.2,INR/Quintal
+2026-10-13,Bihar,Patna,Musallahpur,Maize,FAQ,2072,2370,2221,1260.5,INR/Quintal
+2026-10-14,Bihar,Patna,Musallahpur,Maize,FAQ,2042,2362,2202,1285.5,INR/Quintal
+2026-10-15,Bihar,Patna,Musallahpur,Maize,FAQ,2018,2404,2211,1151.3,INR/Quintal
+2026-10-16,Bihar,Patna,Musallahpur,Maize,FAQ,2065,2445,2255,1092.6,INR/Quintal
+2026-10-17,Bihar,Patna,Musallahpur,Maize,FAQ,2087,2451,2269,1174.1,INR/Quintal
+2026-10-18,Bihar,Patna,Musallahpur,Maize,FAQ,2103,2495,2299,1258.7,INR/Quintal
+2026-10-19,Bihar,Patna,Musallahpur,Maize,FAQ,2112,2416,2264,1099.2,INR/Quintal
+2026-10-20,Bihar,Patna,Musallahpur,Maize,FAQ,2087,2589,2338,1265.8,INR/Quintal
+2026-10-21,Bihar,Patna,Musallahpur,Maize,FAQ,2106,2538,2322,1310.5,INR/Quintal
+2026-10-22,Bihar,Patna,Musallahpur,Maize,FAQ,2154,2468,2311,1295.2,INR/Quintal
+2026-10-23,Bihar,Patna,Musallahpur,Maize,FAQ,1999,2541,2270,1236.6,INR/Quintal
+2026-10-24,Bihar,Patna,Musallahpur,Maize,FAQ,2138,2466,2302,1223.6,INR/Quintal
+2026-10-25,Bihar,Patna,Musallahpur,Maize,FAQ,2052,2428,2240,1173.4,INR/Quintal
+2026-10-26,Bihar,Patna,Musallahpur,Maize,FAQ,1927,2373,2150,1377.1,INR/Quintal
+2026-10-27,Bihar,Patna,Musallahpur,Maize,FAQ,1876,2308,2092,1505.6,INR/Quintal
+2026-10-28,Bihar,Patna,Musallahpur,Maize,FAQ,1908,2214,2061,1501.7,INR/Quintal
+2026-10-29,Bihar,Patna,Musallahpur,Maize,FAQ,1825,2211,2018,1526.0,INR/Quintal
+2026-10-30,Bihar,Patna,Musallahpur,Maize,FAQ,1912,2170,2041,1363.0,INR/Quintal
+2026-10-31,Bihar,Patna,Musallahpur,Maize,FAQ,1917,2191,2054,1553.1,INR/Quintal
+2026-11-01,Bihar,Patna,Musallahpur,Maize,FAQ,1921,2195,2058,1456.9,INR/Quintal
+2026-11-02,Bihar,Patna,Musallahpur,Maize,FAQ,1852,2286,2069,1445.4,INR/Quintal
+2026-11-03,Bihar,Patna,Musallahpur,Maize,FAQ,1945,2275,2110,1423.6,INR/Quintal
+2026-11-04,Bihar,Patna,Musallahpur,Maize,FAQ,1966,2386,2176,1319.0,INR/Quintal
+2026-11-05,Bihar,Patna,Musallahpur,Maize,FAQ,1967,2459,2213,1334.0,INR/Quintal
+2026-11-06,Bihar,Patna,Musallahpur,Maize,FAQ,1986,2372,2179,1494.3,INR/Quintal
+2026-11-07,Bihar,Patna,Musallahpur,Maize,FAQ,2020,2310,2165,1454.4,INR/Quintal
+2026-11-08,Bihar,Patna,Musallahpur,Maize,FAQ,1967,2425,2196,1251.3,INR/Quintal
+2026-11-09,Bihar,Patna,Musallahpur,Maize,FAQ,2055,2349,2202,1256.8,INR/Quintal
+2026-11-10,Bihar,Patna,Musallahpur,Maize,FAQ,2012,2436,2224,1167.4,INR/Quintal
+2026-11-11,Bihar,Patna,Musallahpur,Maize,FAQ,2015,2511,2263,1211.5,INR/Quintal
+2026-11-12,Bihar,Patna,Musallahpur,Maize,FAQ,2112,2398,2255,1206.0,INR/Quintal
+2026-11-13,Bihar,Patna,Musallahpur,Maize,FAQ,2159,2477,2318,1158.9,INR/Quintal
+2026-11-14,Bihar,Patna,Musallahpur,Maize,FAQ,2025,2557,2291,1221.2,INR/Quintal
+2026-11-15,Bihar,Patna,Musallahpur,Maize,FAQ,2064,2548,2306,1329.9,INR/Quintal
+2026-11-16,Bihar,Patna,Musallahpur,Maize,FAQ,2090,2580,2335,1128.3,INR/Quintal
+2026-11-17,Bihar,Patna,Musallahpur,Maize,FAQ,2188,2498,2343,1161.0,INR/Quintal
+2026-11-18,Bihar,Patna,Musallahpur,Maize,FAQ,2188,2694,2441,918.6,INR/Quintal
+2026-11-19,Bihar,Patna,Musallahpur,Maize,FAQ,2097,2577,2337,1234.2,INR/Quintal
+2026-11-20,Bihar,Patna,Musallahpur,Maize,FAQ,2103,2663,2383,1078.4,INR/Quintal
+2026-11-21,Bihar,Patna,Musallahpur,Maize,FAQ,2159,2543,2351,1240.0,INR/Quintal
+2026-11-22,Bihar,Patna,Musallahpur,Maize,FAQ,2090,2562,2326,1194.5,INR/Quintal
+2026-11-23,Bihar,Patna,Musallahpur,Maize,FAQ,2107,2453,2280,1208.6,INR/Quintal
+2026-11-24,Bihar,Patna,Musallahpur,Maize,FAQ,1966,2478,2222,1299.3,INR/Quintal
+2026-11-25,Bihar,Patna,Musallahpur,Maize,FAQ,1972,2308,2140,1423.3,INR/Quintal
+2026-11-26,Bihar,Patna,Musallahpur,Maize,FAQ,1969,2327,2148,1292.6,INR/Quintal
+2026-11-27,Bihar,Patna,Musallahpur,Maize,FAQ,1975,2273,2124,1489.9,INR/Quintal
+2026-11-28,Bihar,Patna,Musallahpur,Maize,FAQ,1890,2308,2099,1550.6,INR/Quintal
+2026-11-29,Bihar,Patna,Musallahpur,Maize,FAQ,1954,2304,2129,1308.6,INR/Quintal
+2026-11-30,Bihar,Patna,Musallahpur,Maize,FAQ,1937,2347,2142,1450.8,INR/Quintal
+2026-12-01,Bihar,Patna,Musallahpur,Maize,FAQ,1870,2322,2096,1412.4,INR/Quintal
+2026-12-02,Bihar,Patna,Musallahpur,Maize,FAQ,1969,2495,2232,1402.7,INR/Quintal
+2026-12-03,Bihar,Patna,Musallahpur,Maize,FAQ,1955,2275,2115,1576.9,INR/Quintal
+2026-12-04,Bihar,Patna,Musallahpur,Maize,FAQ,1995,2491,2243,1361.9,INR/Quintal
+2026-12-05,Bihar,Patna,Musallahpur,Maize,FAQ,2007,2391,2199,1354.3,INR/Quintal
+2026-12-06,Bihar,Patna,Musallahpur,Maize,FAQ,2012,2348,2180,1402.3,INR/Quintal
+2026-12-07,Bihar,Patna,Musallahpur,Maize,FAQ,1938,2434,2186,1462.7,INR/Quintal
+2026-12-08,Bihar,Patna,Musallahpur,Maize,FAQ,2048,2500,2274,1096.7,INR/Quintal
+2026-09-10,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6698,7858,7278,1489.1,INR/Quintal
+2026-09-11,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6347,7931,7139,1445.0,INR/Quintal
+2026-09-12,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6681,7797,7239,1407.9,INR/Quintal
+2026-09-13,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6737,7601,7169,1423.9,INR/Quintal
+2026-09-14,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6390,7686,7038,1376.7,INR/Quintal
+2026-09-15,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6534,7654,7094,1211.9,INR/Quintal
+2026-09-16,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6638,7684,7161,1348.4,INR/Quintal
+2026-09-17,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6629,7625,7127,1331.8,INR/Quintal
+2026-09-18,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6274,7910,7092,1426.2,INR/Quintal
+2026-09-19,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6549,7629,7089,1392.6,INR/Quintal
+2026-09-20,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6304,8004,7154,1148.9,INR/Quintal
+2026-09-21,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6436,8108,7272,1377.8,INR/Quintal
+2026-09-22,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6602,7656,7129,1495.4,INR/Quintal
+2026-09-23,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6572,7700,7136,1607.4,INR/Quintal
+2026-09-24,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6480,7854,7167,1390.2,INR/Quintal
+2026-09-25,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6435,7613,7024,1412.3,INR/Quintal
+2026-09-26,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6262,7816,7039,1676.5,INR/Quintal
+2026-09-27,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6310,7424,6867,1895.7,INR/Quintal
+2026-09-28,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,5931,7495,6713,1492.2,INR/Quintal
+2026-09-29,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,5790,7126,6458,1657.5,INR/Quintal
+2026-09-30,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6057,7213,6635,1706.1,INR/Quintal
+2026-10-01,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,5969,7191,6580,1551.9,INR/Quintal
+2026-10-02,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,5988,7202,6595,1638.0,INR/Quintal
+2026-10-03,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6170,7448,6809,1773.7,INR/Quintal
+2026-10-04,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6235,7341,6788,1617.3,INR/Quintal
+2026-10-05,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6268,7496,6882,1737.6,INR/Quintal
+2026-10-06,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6342,7188,6765,1540.7,INR/Quintal
+2026-10-07,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6190,7866,7028,1560.1,INR/Quintal
+2026-10-08,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6522,7420,6971,1703.4,INR/Quintal
+2026-10-09,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6252,7842,7047,1471.0,INR/Quintal
+2026-10-10,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6649,7839,7244,1470.5,INR/Quintal
+2026-10-11,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6560,7596,7078,1442.6,INR/Quintal
+2026-10-12,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6414,7712,7063,1310.3,INR/Quintal
+2026-10-13,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6442,8036,7239,1175.6,INR/Quintal
+2026-10-14,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6764,7694,7229,1205.7,INR/Quintal
+2026-10-15,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6500,7730,7115,1299.5,INR/Quintal
+2026-10-16,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6563,7917,7240,1262.1,INR/Quintal
+2026-10-17,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6764,7840,7302,1332.7,INR/Quintal
+2026-10-18,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6486,7962,7224,1165.8,INR/Quintal
+2026-10-19,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6701,7789,7245,1393.0,INR/Quintal
+2026-10-20,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6757,7877,7317,1324.2,INR/Quintal
+2026-10-21,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6683,7971,7327,1396.6,INR/Quintal
+2026-10-22,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6606,7804,7205,1332.1,INR/Quintal
+2026-10-23,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6624,7802,7213,1431.7,INR/Quintal
+2026-10-24,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6323,7907,7115,1562.1,INR/Quintal
+2026-10-25,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6477,7357,6917,1607.9,INR/Quintal
+2026-10-26,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6495,7477,6986,1479.9,INR/Quintal
+2026-10-27,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6196,7420,6808,1565.3,INR/Quintal
+2026-10-28,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6259,7501,6880,1545.5,INR/Quintal
+2026-10-29,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6162,7486,6824,1606.2,INR/Quintal
+2026-10-30,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6192,7164,6678,1660.9,INR/Quintal
+2026-10-31,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6068,7430,6749,1692.8,INR/Quintal
+2026-11-01,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6226,7804,7015,1685.2,INR/Quintal
+2026-11-02,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6190,7480,6835,1758.7,INR/Quintal
+2026-11-03,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6268,7348,6808,1616.8,INR/Quintal
+2026-11-04,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6117,7553,6835,1556.7,INR/Quintal
+2026-11-05,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6148,7712,6930,1722.1,INR/Quintal
+2026-11-06,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6511,7787,7149,1490.4,INR/Quintal
+2026-11-07,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6401,7251,6826,1660.5,INR/Quintal
+2026-11-08,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6552,7634,7093,1433.6,INR/Quintal
+2026-11-09,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6282,7604,6943,1526.1,INR/Quintal
+2026-11-10,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6436,7724,7080,1386.2,INR/Quintal
+2026-11-11,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6439,7485,6962,1430.2,INR/Quintal
+2026-11-12,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6692,7580,7136,1499.5,INR/Quintal
+2026-11-13,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6525,7681,7103,1383.8,INR/Quintal
+2026-11-14,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6666,7798,7232,1357.9,INR/Quintal
+2026-11-15,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6598,7672,7135,1394.6,INR/Quintal
+2026-11-16,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6910,8052,7481,1501.9,INR/Quintal
+2026-11-17,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6752,7884,7318,1368.0,INR/Quintal
+2026-11-18,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6867,7781,7324,1270.4,INR/Quintal
+2026-11-19,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6478,8116,7297,1475.6,INR/Quintal
+2026-11-20,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6543,7991,7267,1309.7,INR/Quintal
+2026-11-21,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6566,8112,7339,1260.3,INR/Quintal
+2026-11-22,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6429,7781,7105,1358.9,INR/Quintal
+2026-11-23,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6462,7712,7087,1440.0,INR/Quintal
+2026-11-24,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6385,7885,7135,1405.3,INR/Quintal
+2026-11-25,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6220,7558,6889,1394.0,INR/Quintal
+2026-11-26,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6213,7373,6793,1559.4,INR/Quintal
+2026-11-27,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6144,7544,6844,1610.3,INR/Quintal
+2026-11-28,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6187,7463,6825,1715.4,INR/Quintal
+2026-11-29,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6309,7517,6913,1508.8,INR/Quintal
+2026-11-30,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6237,7379,6808,1733.6,INR/Quintal
+2026-12-01,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6437,7611,7024,1630.8,INR/Quintal
+2026-12-02,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6484,7466,6975,1523.8,INR/Quintal
+2026-12-03,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6409,7523,6966,1745.2,INR/Quintal
+2026-12-04,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6459,7587,7023,1726.1,INR/Quintal
+2026-12-05,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6168,7556,6862,1684.4,INR/Quintal
+2026-12-06,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6295,7767,7031,1510.7,INR/Quintal
+2026-12-07,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6491,7369,6930,1550.9,INR/Quintal
+2026-12-08,Andhra Pradesh,Guntur,Guntur Mandi,Cotton,FAQ,6381,7495,6938,1506.5,INR/Quintal

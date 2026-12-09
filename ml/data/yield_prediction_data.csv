@@ -1,0 +1,2521 @@
+crop,area_ha,soil_type,season,irrigation,rainfall_mm,temperature_c,fertilizer_kg_ha,historical_yield_t_ha,yield_t_ha,production_tonnes
+Chickpea,1.56,Loamy,Rabi,Canal,49.54,18.86,43.35,1.48,1.466,2.287
+Mustard,17.42,Black,Rabi,Drip,50.64,12.89,167.86,1.75,1.694,29.509
+Onion,14.32,Clay,Kharif,Rainfed,64.4,14.74,156.03,18.07,14.918,213.626
+Cotton,4.41,Sandy,Kharif,Drip,30.29,27.78,160.21,1.9,1.701,7.501
+Tomato,1.99,Alluvial,Kharif,Tubewell,74.19,17.83,117.34,28.0,27.529,54.783
+Banana,15.15,Clay,Whole Year,Rainfed,147.91,27.39,113.91,32.76,30.991,469.514
+Pigeonpea,10.2,Red,Kharif,Tubewell,72.54,21.23,42.68,1.37,1.166,11.893
+Wheat,14.74,Loamy,Rabi,Sprinkler,74.21,10.61,108.76,3.33,3.227,47.566
+Groundnut,7.83,Black,Kharif,Canal,31.52,32.41,196.69,2.11,1.595,12.489
+Sugarcane,10.61,Black,Whole Year,Tubewell,105.21,31.79,129.3,77.56,75.447,800.493
+Soybean,11.3,Red,Kharif,Canal,122.24,31.4,102.6,1.52,1.471,16.622
+Pigeonpea,10.81,Clay,Kharif,Canal,88.79,27.62,228.75,1.28,1.319,14.258
+Cotton,16.6,Red,Kharif,Sprinkler,92.68,28.52,70.51,1.9,1.976,32.802
+Sugarcane,10.56,Clay,Whole Year,Rainfed,264.18,25.98,80.55,83.65,57.538,607.601
+Wheat,7.29,Laterite,Rabi,Sprinkler,58.76,21.34,147.63,3.44,3.026,22.06
+Potato,14.39,Alluvial,Rabi,Drip,63.18,27.41,220.29,22.29,23.491,338.035
+Maize,15.69,Laterite,Kharif,Tubewell,70.12,19.33,142.92,3.19,2.857,44.826
+Chickpea,5.05,Clay,Rabi,Sprinkler,63.89,15.21,249.51,1.3,1.241,6.267
+Potato,1.02,Sandy,Rabi,Drip,58.79,18.93,86.56,21.1,26.08,26.602
+Groundnut,2.82,Loamy,Zaid,Rainfed,99.35,25.92,213.82,1.82,1.779,5.017
+Mustard,14.69,Loamy,Rabi,Tubewell,67.5,21.11,178.58,1.31,1.545,22.696
+Pigeonpea,5.73,Laterite,Kharif,Sprinkler,111.68,25.58,83.13,1.44,1.198,6.865
+Pigeonpea,13.06,Laterite,Kharif,Tubewell,114.6,26.24,251.16,1.19,1.07,13.974
+Onion,10.17,Clay,Rabi,Canal,71.02,17.94,217.75,21.48,19.273,196.006
+Sugarcane,14.28,Loamy,Whole Year,Tubewell,174.09,30.65,133.35,65.91,79.021,1128.42
+Onion,7.04,Loamy,Kharif,Drip,86.61,24.07,237.46,24.16,23.03,162.131
+Mustard,11.75,Laterite,Rabi,Canal,44.19,15.64,86.04,1.61,1.444,16.967
+Banana,7.2,Laterite,Whole Year,Rainfed,147.84,28.49,52.44,38.8,38.533,277.438
+Mustard,13.85,Loamy,Kharif,Rainfed,63.96,15.82,236.76,1.67,1.45,20.082
+Mustard,12.75,Loamy,Rabi,Sprinkler,62.26,23.13,133.92,1.65,1.548,19.737
+Groundnut,14.89,Laterite,Zaid,Tubewell,58.41,28.58,64.9,2.2,1.695,25.239
+Wheat,2.75,Alluvial,Rabi,Sprinkler,75.13,19.81,258.1,3.67,4.684,12.881
+Banana,4.75,Laterite,Whole Year,Sprinkler,271.33,29.55,158.61,43.66,37.965,180.334
+Potato,14.73,Red,Rabi,Sprinkler,40.3,18.0,79.42,24.79,22.639,333.472
+Onion,14.07,Loamy,Rabi,Canal,66.3,21.2,75.54,19.16,21.224,298.622
+Rice,8.54,Loamy,Rabi,Canal,240.74,28.2,194.32,3.91,3.953,33.759
+Chickpea,12.93,Alluvial,Rabi,Rainfed,46.35,22.71,113.65,1.48,1.348,17.43
+Soybean,17.82,Red,Kharif,Drip,75.67,23.3,57.43,1.89,1.678,29.902
+Cotton,3.82,Red,Kharif,Rainfed,63.65,32.16,214.61,1.92,1.664,6.356
+Banana,12.37,Loamy,Whole Year,Sprinkler,171.31,23.0,215.44,40.3,42.846,530.005
+Maize,4.48,Laterite,Rabi,Rainfed,68.52,26.02,219.03,3.64,3.381,15.147
+Sugarcane,14.26,Sandy,Rabi,Sprinkler,122.88,26.52,78.25,79.16,62.968,897.924
+Cotton,3.84,Sandy,Kharif,Canal,62.96,26.12,71.43,2.42,1.914,7.35
+Potato,2.98,Loamy,Rabi,Rainfed,96.88,18.0,186.92,26.37,24.914,74.244
+Pigeonpea,1.69,Loamy,Kharif,Sprinkler,62.0,28.19,179.99,1.26,1.418,2.396
+Rice,3.62,Loamy,Whole Year,Sprinkler,164.29,27.15,72.69,4.36,3.987,14.433
+Tomato,9.9,Red,Rabi,Rainfed,107.45,26.42,97.71,26.89,26.005,257.45
+Maize,4.32,Alluvial,Kharif,Tubewell,123.89,27.06,51.87,3.07,3.38,14.602
+Potato,8.81,Alluvial,Whole Year,Tubewell,71.44,16.64,44.5,20.74,18.659,164.386
+Banana,10.01,Alluvial,Kharif,Drip,171.28,30.97,179.18,40.16,38.629,386.676
+Cotton,9.21,Sandy,Kharif,Drip,76.75,24.69,187.94,2.31,2.038,18.77
+Maize,12.12,Laterite,Zaid,Tubewell,95.58,27.52,139.95,4.16,3.582,43.414
+Chickpea,0.55,Red,Rabi,Sprinkler,62.97,29.34,225.76,1.46,1.132,0.623
+Maize,7.87,Red,Rabi,Tubewell,69.56,23.21,74.17,3.85,3.838,30.205
+Maize,9.01,Black,Zaid,Canal,113.41,24.96,119.72,3.09,3.154,28.418
+Mustard,5.72,Alluvial,Rabi,Drip,68.99,10.0,163.72,1.7,1.676,9.587
+Tomato,15.11,Red,Kharif,Drip,109.46,21.98,243.3,28.2,29.819,450.565
+Cotton,17.05,Clay,Kharif,Rainfed,107.79,29.89,157.97,2.09,1.66,28.303
+Groundnut,10.21,Alluvial,Rabi,Tubewell,107.61,25.43,203.44,2.29,1.66,16.949
+Groundnut,17.65,Clay,Kharif,Rainfed,93.56,31.07,84.31,2.01,1.703,30.058
+Sugarcane,4.89,Clay,Whole Year,Canal,148.12,32.99,185.98,66.04,70.371,344.114
+Sugarcane,2.77,Clay,Whole Year,Rainfed,224.65,26.8,89.96,73.46,58.811,162.906
+Pigeonpea,3.2,Black,Kharif,Drip,80.38,30.62,136.85,1.41,1.418,4.538
+Groundnut,10.43,Sandy,Zaid,Rainfed,81.66,27.02,237.45,2.12,2.134,22.258
+Pigeonpea,5.08,Red,Rabi,Tubewell,81.16,28.79,171.24,1.32,1.27,6.452
+Onion,7.48,Clay,Rabi,Rainfed,71.9,23.56,149.72,20.28,17.306,129.449
+Wheat,1.49,Red,Rabi,Canal,57.44,21.51,172.71,3.29,3.312,4.935
+Sugarcane,15.7,Black,Whole Year,Sprinkler,165.38,33.34,84.72,67.6,71.681,1125.392
+Maize,13.42,Clay,Kharif,Drip,124.52,25.39,104.47,3.21,3.388,45.467
+Cotton,2.18,Clay,Zaid,Rainfed,85.16,31.19,116.39,1.95,1.692,3.689
+Wheat,16.22,Loamy,Zaid,Tubewell,48.04,16.57,118.01,3.84,3.198,51.872
+Cotton,2.15,Black,Kharif,Sprinkler,109.41,32.2,94.3,2.18,2.16,4.644
+Onion,3.79,Sandy,Kharif,Sprinkler,66.97,15.17,44.63,23.79,18.521,70.195
+Wheat,14.26,Red,Rabi,Tubewell,62.48,17.82,258.11,4.3,3.886,55.414
+Mustard,9.76,Red,Rabi,Canal,61.33,10.4,194.11,1.75,1.386,13.527
+Sugarcane,11.34,Loamy,Kharif,Rainfed,113.54,31.57,230.01,86.16,68.012,771.256
+Pigeonpea,2.16,Sandy,Zaid,Drip,67.82,23.85,200.88,1.07,0.903,1.95
+Maize,9.89,Laterite,Kharif,Canal,112.09,30.51,104.47,3.82,3.385,33.478
+Chickpea,3.02,Alluvial,Rabi,Sprinkler,57.57,18.67,160.37,1.17,1.435,4.334
+Soybean,12.52,Clay,Kharif,Rainfed,106.91,22.89,44.61,1.62,1.288,16.126
+Sugarcane,11.95,Laterite,Whole Year,Rainfed,122.46,27.09,60.02,75.52,64.41,769.699
+Tomato,10.67,Black,Rabi,Canal,106.96,24.36,236.15,23.98,23.092,246.392
+Soybean,6.11,Black,Kharif,Sprinkler,162.02,24.65,228.37,1.86,1.635,9.99
+Chickpea,11.82,Laterite,Rabi,Canal,48.5,16.8,126.7,1.18,1.243,14.692
+Chickpea,11.67,Sandy,Rabi,Rainfed,70.14,15.56,94.35,1.49,1.189,13.876
+Pigeonpea,12.5,Laterite,Kharif,Canal,96.6,26.5,177.71,1.22,1.175,14.688
+Rice,13.23,Alluvial,Kharif,Canal,121.69,30.51,72.53,4.34,3.804,50.327
+Rice,6.79,Alluvial,Kharif,Canal,167.71,28.42,67.7,4.93,5.052,34.303
+Sugarcane,6.51,Alluvial,Whole Year,Tubewell,123.87,26.05,126.64,86.38,84.758,551.775
+Cotton,15.13,Sandy,Kharif,Drip,63.9,27.95,207.46,2.43,2.247,33.997
+Potato,0.81,Sandy,Rabi,Sprinkler,86.39,22.38,183.86,26.42,26.21,21.23
+Chickpea,10.34,Clay,Rabi,Canal,52.52,27.09,254.3,1.17,1.1,11.374
+Mustard,16.65,Laterite,Rabi,Canal,56.35,21.38,45.33,1.43,1.309,21.795
+Onion,4.25,Clay,Rabi,Sprinkler,60.82,23.15,157.39,23.51,23.823,101.248
+Rice,1.12,Black,Whole Year,Canal,103.31,25.09,204.37,3.71,3.18,3.562
+Chickpea,7.59,Sandy,Rabi,Sprinkler,68.51,18.79,143.2,1.25,1.221,9.267
+Wheat,16.73,Red,Rabi,Sprinkler,80.01,22.33,215.55,4.06,3.669,61.382
+Pigeonpea,9.66,Black,Kharif,Rainfed,82.24,33.54,118.31,1.26,1.171,11.312
+Mustard,16.82,Sandy,Rabi,Rainfed,82.43,18.36,252.58,1.69,1.486,24.995
+Rice,8.93,Laterite,Kharif,Tubewell,239.58,29.43,60.43,4.64,3.744,33.434
+Sugarcane,16.54,Alluvial,Whole Year,Canal,179.91,29.39,163.27,84.96,97.605,1614.387
+Mustard,5.07,Sandy,Rabi,Sprinkler,49.35,16.17,213.86,1.75,1.774,8.994
+Banana,13.32,Black,Whole Year,Canal,143.93,31.18,75.43,41.18,35.874,477.842
+Sugarcane,3.66,Alluvial,Whole Year,Canal,144.73,32.25,149.98,84.2,85.297,312.187
+Rice,14.99,Loamy,Kharif,Sprinkler,227.34,25.01,244.51,4.63,4.87,73.001
+Sugarcane,2.13,Clay,Whole Year,Canal,169.5,26.04,149.28,82.78,73.336,156.206
+Wheat,15.01,Loamy,Rabi,Sprinkler,100.59,22.0,117.67,3.29,3.284,49.293
+Sugarcane,1.87,Sandy,Whole Year,Sprinkler,123.17,28.56,43.01,78.45,74.825,139.923
+Pigeonpea,10.45,Black,Kharif,Canal,61.15,27.34,146.85,1.06,1.207,12.613
+Rice,4.29,Black,Kharif,Rainfed,159.49,23.36,233.14,4.29,3.587,15.388
+Soybean,6.72,Clay,Kharif,Tubewell,69.53,23.41,53.99,1.76,1.543,10.369
+Sugarcane,2.15,Sandy,Whole Year,Canal,185.69,25.81,245.63,66.94,62.828,135.08
+Banana,5.57,Loamy,Whole Year,Sprinkler,206.19,28.11,55.92,39.52,42.866,238.764
+Groundnut,13.23,Red,Zaid,Sprinkler,77.08,22.45,107.25,1.9,2.02,26.725
+Pigeonpea,3.31,Loamy,Kharif,Rainfed,122.52,23.7,75.09,1.1,0.966,3.197
+Wheat,8.87,Black,Rabi,Canal,65.98,13.69,202.3,3.54,3.476,30.832
+Cotton,3.13,Sandy,Kharif,Tubewell,89.9,39.49,97.37,2.09,1.595,4.992
+Chickpea,9.6,Loamy,Rabi,Sprinkler,56.43,14.9,135.68,1.16,1.176,11.29
+Potato,6.21,Loamy,Rabi,Drip,76.89,19.53,254.78,26.03,30.478,189.268
+Potato,4.24,Black,Rabi,Canal,66.47,15.39,191.95,25.82,22.345,94.743
+Rice,9.44,Red,Rabi,Drip,148.86,28.56,143.01,4.63,3.784,35.721
+Rice,1.86,Alluvial,Kharif,Drip,254.35,27.9,40.61,3.79,4.572,8.504
+Chickpea,12.85,Black,Rabi,Rainfed,32.44,19.48,236.3,1.19,1.193,15.33
+Mustard,9.67,Laterite,Rabi,Drip,40.15,17.1,189.95,1.38,1.504,14.544
+Sugarcane,16.03,Black,Whole Year,Canal,177.61,23.23,199.15,67.85,73.408,1176.73
+Mustard,5.89,Red,Rabi,Rainfed,61.89,13.61,190.71,1.61,1.421,8.37
+Onion,13.53,Red,Rabi,Canal,74.99,21.02,183.06,22.83,21.03,284.536
+Cotton,15.49,Alluvial,Kharif,Tubewell,90.79,36.65,156.49,2.13,2.155,33.381
+Chickpea,2.55,Clay,Rabi,Drip,35.21,23.93,249.23,1.29,1.139,2.904
+Wheat,17.87,Alluvial,Rabi,Drip,45.41,13.53,185.54,3.33,3.622,64.725
+Banana,6.94,Sandy,Whole Year,Canal,137.04,29.22,119.31,42.49,39.184,271.937
+Soybean,5.54,Sandy,Kharif,Tubewell,105.86,25.5,174.55,1.77,1.704,9.44
+Potato,10.39,Laterite,Rabi,Canal,59.35,19.88,106.35,22.36,21.952,228.081
+Wheat,12.29,Laterite,Rabi,Rainfed,39.68,21.37,239.27,4.23,3.713,45.633
+Wheat,10.95,Laterite,Rabi,Drip,64.31,24.23,59.06,3.47,3.075,33.671
+Soybean,13.22,Loamy,Kharif,Rainfed,72.14,24.47,134.04,1.68,1.608,21.258
+Maize,12.51,Black,Rabi,Drip,64.21,28.19,234.09,3.78,3.407,42.622
+Rice,7.46,Loamy,Kharif,Tubewell,184.81,28.6,211.5,4.97,5.244,39.12
+Sugarcane,13.22,Sandy,Whole Year,Rainfed,128.04,26.59,204.56,80.59,69.168,914.401
+Rice,5.84,Loamy,Kharif,Tubewell,162.17,29.4,41.61,4.37,4.288,25.042
+Rice,15.17,Clay,Kharif,Drip,192.63,30.75,41.25,3.94,4.413,66.945
+Soybean,13.51,Loamy,Kharif,Sprinkler,107.99,19.45,101.88,1.45,1.567,21.17
+Potato,9.96,Sandy,Whole Year,Rainfed,94.78,15.26,126.2,21.18,19.443,193.652
+Chickpea,11.57,Loamy,Rabi,Drip,50.04,21.42,250.53,1.47,1.732,20.039
+Chickpea,1.86,Loamy,Rabi,Drip,55.28,13.47,51.11,1.35,1.295,2.409
+Chickpea,14.61,Laterite,Rabi,Canal,56.06,15.13,205.18,1.16,1.114,16.276
+Pigeonpea,15.15,Black,Kharif,Rainfed,85.59,28.4,228.75,1.28,1.255,19.013
+Rice,2.1,Loamy,Rabi,Tubewell,257.13,30.17,212.34,4.44,4.001,8.402
+Wheat,15.17,Red,Rabi,Drip,68.44,18.18,160.07,4.02,4.253,64.518
+Soybean,15.73,Loamy,Kharif,Rainfed,140.68,22.84,105.54,1.59,1.326,20.858
+Tomato,14.07,Black,Zaid,Drip,88.03,25.48,83.96,23.57,23.935,336.765
+Soybean,12.25,Laterite,Kharif,Drip,63.6,21.92,96.68,1.56,1.559,19.098
+Banana,8.75,Laterite,Zaid,Canal,155.84,28.15,58.86,42.0,36.658,320.757
+Potato,13.59,Red,Rabi,Tubewell,57.7,26.76,176.8,28.32,24.415,331.8
+Soybean,7.53,Laterite,Kharif,Drip,103.43,22.85,223.62,1.66,1.633,12.296
+Wheat,14.35,Laterite,Rabi,Canal,67.77,14.85,204.55,3.52,3.75,53.812
+Maize,13.0,Clay,Rabi,Tubewell,127.27,20.87,68.29,3.94,3.314,43.082
+Cotton,17.79,Black,Zaid,Rainfed,42.52,30.53,88.46,2.11,1.565,27.841
+Cotton,8.66,Sandy,Kharif,Sprinkler,68.76,29.68,65.99,2.14,2.145,18.576
+Pigeonpea,13.87,Alluvial,Kharif,Sprinkler,125.47,23.15,40.2,1.06,0.929,12.885
+Soybean,9.15,Clay,Kharif,Tubewell,134.45,27.53,207.73,1.44,1.463,13.386
+Banana,1.72,Clay,Whole Year,Tubewell,65.51,31.63,242.61,42.5,32.632,56.127
+Banana,17.8,Laterite,Whole Year,Drip,85.35,28.54,45.37,33.47,31.929,568.336
+Rice,17.73,Red,Kharif,Drip,234.22,28.88,178.98,4.65,4.661,82.64
+Potato,8.97,Sandy,Rabi,Rainfed,84.24,15.57,71.91,26.4,23.717,212.741
+Pigeonpea,6.28,Black,Kharif,Drip,107.57,29.16,97.59,1.33,1.388,8.717
+Tomato,11.81,Loamy,Whole Year,Drip,89.21,23.14,73.0,25.01,25.295,298.734
+Tomato,3.86,Alluvial,Zaid,Canal,28.9,26.96,222.16,25.85,24.504,94.585
+Potato,12.01,Laterite,Rabi,Canal,79.91,13.11,66.81,25.63,21.561,258.948
+Potato,4.16,Alluvial,Rabi,Canal,65.66,17.37,167.19,24.44,26.27,109.283
+Mustard,11.13,Sandy,Rabi,Canal,35.37,14.58,92.99,1.55,1.407,15.66
+Onion,4.15,Black,Zaid,Sprinkler,25.3,21.59,104.36,23.22,17.68,73.372
+Chickpea,1.9,Sandy,Rabi,Tubewell,59.98,20.13,120.17,1.36,1.237,2.35
+Cotton,7.0,Laterite,Kharif,Drip,57.58,30.08,149.15,1.93,1.903,13.321
+Soybean,9.01,Red,Kharif,Drip,98.91,19.6,138.01,1.76,1.596,14.38
+Potato,3.31,Laterite,Rabi,Canal,70.09,14.26,253.43,26.43,23.691,78.417
+Onion,10.37,Black,Rabi,Drip,20.09,15.32,257.28,21.41,17.892,185.54
+Tomato,5.56,Alluvial,Kharif,Tubewell,47.89,27.06,147.73,23.92,24.067,133.813
+Wheat,16.27,Laterite,Rabi,Tubewell,77.61,23.25,178.91,4.29,3.699,60.183
+Maize,17.2,Laterite,Rabi,Canal,158.44,31.11,127.11,3.51,2.842,48.882
+Maize,9.71,Clay,Zaid,Rainfed,72.58,27.73,206.09,3.37,2.849,27.664
+Groundnut,7.89,Red,Kharif,Tubewell,116.34,19.66,213.38,2.18,1.959,15.457
+Onion,12.19,Alluvial,Kharif,Canal,66.11,19.13,205.41,23.7,25.053,305.396
+Rice,16.18,Red,Kharif,Rainfed,279.67,26.34,170.79,3.64,3.6,58.248
+Maize,11.62,Alluvial,Rabi,Drip,97.34,15.87,253.39,3.61,3.601,41.844
+Soybean,5.25,Alluvial,Kharif,Drip,134.93,19.83,210.08,1.58,1.544,8.106
+Tomato,11.73,Black,Zaid,Sprinkler,85.45,15.59,70.07,23.12,19.928,233.755
+Pigeonpea,17.44,Clay,Kharif,Tubewell,97.19,26.26,215.3,1.23,1.278,22.288
+Maize,7.18,Sandy,Zaid,Sprinkler,112.58,21.35,220.87,3.21,3.399,24.405
+Cotton,6.96,Red,Rabi,Rainfed,82.05,29.17,68.51,2.5,1.79,12.458
+Chickpea,0.59,Laterite,Rabi,Drip,78.47,18.88,47.55,1.25,1.004,0.592
+Tomato,6.6,Clay,Rabi,Drip,96.02,24.14,82.78,25.09,25.153,166.01
+Mustard,14.3,Alluvial,Zaid,Sprinkler,55.42,12.78,64.12,1.56,1.419,20.292
+Onion,16.45,Black,Rabi,Sprinkler,57.2,18.08,79.0,23.06,21.856,359.531
+Chickpea,12.61,Alluvial,Rabi,Sprinkler,67.61,21.7,55.06,1.43,1.274,16.065
+Rice,17.57,Black,Kharif,Drip,187.06,30.69,73.93,4.3,3.854,67.715
+Sugarcane,15.48,Sandy,Whole Year,Canal,276.72,29.32,110.14,83.1,61.031,944.76
+Cotton,9.22,Black,Rabi,Sprinkler,102.66,28.99,142.44,2.07,1.991,18.357
+Sugarcane,4.68,Black,Whole Year,Tubewell,204.58,21.03,98.41,89.25,75.84,354.931
+Tomato,14.6,Black,Zaid,Drip,112.16,22.68,199.74,22.72,23.795,347.407
+Maize,11.58,Sandy,Rabi,Tubewell,111.69,27.16,43.33,3.99,3.409,39.476
+Soybean,9.97,Red,Kharif,Canal,66.31,25.69,93.15,1.77,1.508,15.035
+Sugarcane,14.98,Loamy,Whole Year,Canal,126.75,25.99,84.03,88.67,84.605,1267.383
+Soybean,12.77,Red,Kharif,Canal,95.86,26.61,52.33,1.57,1.485,18.963
+Pigeonpea,9.53,Alluvial,Whole Year,Tubewell,85.63,29.69,210.71,1.41,1.188,11.322
+Cotton,17.57,Sandy,Kharif,Canal,106.37,32.31,162.17,2.53,2.043,35.896
+Pigeonpea,9.81,Laterite,Kharif,Tubewell,40.12,28.05,211.98,1.38,1.187,11.644
+Mustard,13.08,Black,Rabi,Rainfed,24.6,22.96,63.22,1.63,0.994,13.002
+Maize,10.35,Clay,Kharif,Drip,83.81,21.65,131.22,3.34,3.313,34.29
+Rice,11.0,Clay,Kharif,Drip,139.18,32.49,154.57,4.46,4.551,50.061
+Wheat,6.57,Alluvial,Kharif,Sprinkler,91.89,21.73,241.7,4.39,3.798,24.953
+Banana,9.34,Laterite,Whole Year,Tubewell,204.42,31.88,93.23,32.06,33.681,314.581
+Sugarcane,14.67,Clay,Whole Year,Canal,140.81,33.83,229.41,77.55,64.47,945.775
+Soybean,2.51,Loamy,Kharif,Tubewell,118.03,28.12,184.49,1.51,1.733,4.35
+Wheat,1.77,Red,Rabi,Tubewell,60.96,16.61,53.57,4.5,3.848,6.811
+Chickpea,5.62,Loamy,Rabi,Sprinkler,35.95,22.27,70.43,1.43,1.274,7.16
+Sugarcane,11.49,Clay,Whole Year,Drip,153.22,28.26,181.42,86.94,84.164,967.044
+Sugarcane,10.47,Clay,Zaid,Tubewell,77.35,24.45,152.27,86.4,65.91,690.078
+Mustard,12.7,Loamy,Rabi,Drip,56.4,17.83,192.85,1.63,1.996,25.349
+Tomato,11.82,Sandy,Rabi,Canal,72.06,22.88,70.83,25.07,24.185,285.867
+Wheat,2.31,Sandy,Rabi,Canal,74.94,13.99,56.87,4.34,3.803,8.785
+Onion,17.38,Sandy,Kharif,Tubewell,48.85,24.35,178.45,21.08,19.778,343.742
+Soybean,7.99,Laterite,Kharif,Sprinkler,70.55,31.54,184.4,1.5,1.41,11.266
+Cotton,15.14,Sandy,Kharif,Tubewell,112.33,27.81,223.64,2.36,2.159,32.687
+Onion,12.63,Clay,Kharif,Tubewell,73.29,26.37,203.06,20.14,19.508,246.386
+Pigeonpea,6.06,Laterite,Kharif,Canal,100.83,32.23,62.28,1.14,0.964,5.842
+Rice,12.7,Laterite,Kharif,Tubewell,201.97,29.7,207.8,4.04,4.101,52.083
+Mustard,3.53,Laterite,Rabi,Drip,34.6,15.67,91.1,1.5,1.248,4.405
+Groundnut,17.46,Red,Zaid,Canal,74.59,24.52,150.94,1.69,1.999,34.903
+Cotton,15.33,Red,Kharif,Tubewell,118.17,25.11,180.12,2.22,1.992,30.537
+Groundnut,1.28,Black,Zaid,Rainfed,95.26,28.96,62.62,1.76,1.461,1.87
+Cotton,16.13,Alluvial,Kharif,Tubewell,93.22,29.93,173.09,2.24,2.631,42.438
+Groundnut,1.62,Alluvial,Kharif,Sprinkler,82.96,27.39,158.22,1.88,2.029,3.287
+Cotton,1.56,Alluvial,Whole Year,Rainfed,31.71,33.36,73.01,2.11,1.332,2.078
+Pigeonpea,14.53,Black,Zaid,Sprinkler,107.19,28.06,222.79,1.32,1.208,17.552
+Groundnut,5.06,Sandy,Kharif,Sprinkler,100.04,31.41,129.16,1.83,1.911,9.67
+Chickpea,0.91,Loamy,Rabi,Sprinkler,74.67,20.9,89.76,1.36,1.347,1.226
+Potato,3.01,Black,Rabi,Tubewell,58.18,16.53,127.51,25.21,23.22,69.892
+Chickpea,7.55,Black,Rabi,Sprinkler,29.25,19.48,98.13,1.23,1.285,9.702
+Groundnut,14.16,Laterite,Kharif,Sprinkler,56.72,21.18,179.66,1.74,1.662,23.534
+Potato,15.45,Black,Rabi,Sprinkler,58.83,19.02,100.83,23.99,24.755,382.465
+Pigeonpea,11.42,Loamy,Zaid,Drip,62.42,24.69,164.23,1.11,1.06,12.105
+Cotton,6.08,Sandy,Kharif,Rainfed,71.96,21.06,91.53,1.96,1.611,9.795
+Potato,16.1,Loamy,Kharif,Sprinkler,111.32,16.22,157.2,22.92,18.653,300.313
+Maize,6.43,Loamy,Kharif,Rainfed,39.66,26.59,140.56,3.7,3.192,20.525
+Sugarcane,4.5,Clay,Whole Year,Tubewell,250.41,25.71,93.33,81.79,64.617,290.776
+Mustard,17.14,Laterite,Whole Year,Sprinkler,59.67,16.15,185.05,1.77,1.376,23.585
+Groundnut,11.6,Loamy,Kharif,Tubewell,109.88,25.44,106.6,1.88,1.943,22.539
+Mustard,14.92,Red,Rabi,Rainfed,44.48,17.25,43.11,1.78,1.388,20.709
+Tomato,11.05,Loamy,Kharif,Drip,79.08,30.31,111.66,29.44,31.476,347.81
+Tomato,4.91,Clay,Kharif,Rainfed,60.46,25.01,216.22,24.96,21.772,106.901
+Maize,16.76,Alluvial,Rabi,Rainfed,55.79,27.81,237.02,3.85,3.368,56.448
+Wheat,12.79,Clay,Rabi,Canal,88.6,21.83,138.12,3.45,3.521,45.034
+Rice,13.51,Loamy,Kharif,Canal,229.71,25.4,119.94,4.71,4.807,64.943
+Maize,5.39,Red,Kharif,Rainfed,117.17,24.03,181.41,3.04,3.236,17.442
+Pigeonpea,7.79,Alluvial,Kharif,Drip,81.29,25.9,141.91,1.37,1.404,10.937
+Soybean,14.49,Loamy,Kharif,Canal,132.69,22.11,200.6,1.46,1.733,25.111
+Rice,8.78,Clay,Kharif,Rainfed,111.94,28.38,102.98,4.92,4.227,37.113
+Onion,6.61,Sandy,Rabi,Tubewell,56.55,19.68,242.58,19.72,21.81,144.164
+Wheat,17.78,Laterite,Whole Year,Canal,69.82,16.79,56.47,4.27,3.568,63.439
+Wheat,5.99,Sandy,Rabi,Drip,72.75,20.84,160.73,4.43,4.304,25.781
+Sugarcane,3.33,Loamy,Kharif,Tubewell,276.41,29.01,257.19,84.86,68.88,229.37
+Cotton,6.86,Loamy,Kharif,Tubewell,63.77,28.36,84.36,2.17,1.83,12.554
+Tomato,4.92,Red,Kharif,Sprinkler,98.81,25.44,215.13,28.9,31.122,153.12
+Cotton,14.02,Loamy,Kharif,Tubewell,102.4,25.41,72.55,2.54,1.875,26.287
+Chickpea,6.41,Black,Whole Year,Sprinkler,53.53,16.28,140.61,1.44,1.32,8.461
+Banana,3.89,Clay,Whole Year,Canal,257.63,31.3,50.03,43.34,34.427,133.921
+Potato,5.61,Alluvial,Rabi,Drip,42.42,14.32,57.39,21.82,23.638,132.609
+Soybean,15.15,Laterite,Kharif,Sprinkler,107.9,23.63,204.87,1.84,1.779,26.952
+Chickpea,16.53,Clay,Rabi,Canal,72.42,20.45,237.1,1.16,1.179,19.489
+Onion,3.67,Black,Kharif,Drip,88.56,22.3,138.18,18.54,21.387,78.49
+Rice,5.43,Red,Kharif,Rainfed,215.9,25.54,78.36,4.13,3.605,19.575
+Soybean,8.45,Red,Kharif,Drip,150.92,20.56,112.5,1.91,1.468,12.405
+Groundnut,4.13,Red,Zaid,Sprinkler,75.71,34.28,208.52,2.09,2.193,9.057
+Sugarcane,16.71,Clay,Whole Year,Tubewell,186.18,33.3,152.69,88.0,78.44,1310.732
+Pigeonpea,3.33,Alluvial,Kharif,Rainfed,53.69,32.52,62.23,1.44,1.036,3.45
+Potato,12.72,Loamy,Rabi,Canal,57.33,19.91,131.85,26.66,26.395,335.744
+Mustard,1.96,Sandy,Rabi,Tubewell,42.31,10.0,210.74,1.33,1.431,2.805
+Soybean,12.1,Black,Kharif,Sprinkler,115.48,17.51,222.24,1.84,1.784,21.586
+Onion,14.69,Black,Kharif,Drip,56.55,20.97,237.76,19.36,25.611,376.226
+Potato,3.34,Red,Rabi,Rainfed,69.26,18.87,217.01,27.21,24.083,80.437
+Sugarcane,11.39,Laterite,Whole Year,Tubewell,146.1,33.01,142.87,71.95,66.393,756.216
+Mustard,16.06,Alluvial,Rabi,Drip,41.28,15.72,183.85,1.73,1.871,30.048
+Groundnut,5.81,Red,Kharif,Sprinkler,80.46,31.2,165.92,1.78,2.233,12.974
+Onion,6.38,Black,Kharif,Drip,29.87,26.04,202.04,18.38,19.422,123.912
+Pigeonpea,17.65,Laterite,Kharif,Rainfed,97.38,27.46,73.17,1.13,1.053,18.585
+Maize,13.7,Alluvial,Rabi,Drip,86.5,22.67,231.67,3.48,4.514,61.842
+Maize,16.17,Black,Kharif,Sprinkler,125.03,26.03,156.45,3.14,3.329,53.83
+Cotton,9.34,Black,Kharif,Tubewell,44.65,29.59,238.56,2.44,2.444,22.827
+Maize,11.2,Red,Rabi,Canal,68.25,26.53,196.84,3.55,3.898,43.658
+Rice,7.05,Sandy,Kharif,Drip,206.81,21.31,80.97,3.69,3.658,25.789
+Pigeonpea,3.66,Red,Rabi,Rainfed,42.03,34.52,218.38,1.41,0.993,3.634
+Banana,16.12,Laterite,Whole Year,Rainfed,133.41,27.6,146.71,37.66,36.849,594.006
+Maize,8.05,Red,Kharif,Rainfed,120.08,19.96,96.66,3.13,2.974,23.941
+Chickpea,7.62,Red,Rabi,Sprinkler,40.08,18.92,225.27,1.3,1.425,10.859
+Rice,10.77,Red,Kharif,Rainfed,78.41,26.26,170.17,3.66,3.349,36.069
+Cotton,8.38,Laterite,Kharif,Rainfed,111.78,34.27,162.93,2.3,1.75,14.665
+Sugarcane,10.38,Alluvial,Whole Year,Drip,169.2,25.57,221.73,84.6,93.667,972.263
+Banana,15.81,Alluvial,Whole Year,Tubewell,117.69,30.41,198.48,41.75,39.348,622.092
+Tomato,15.23,Alluvial,Zaid,Drip,91.3,19.07,155.57,23.09,27.777,423.044
+Maize,7.2,Black,Rabi,Rainfed,121.34,26.41,65.31,3.28,2.671,19.231
+Mustard,10.14,Clay,Rabi,Drip,42.53,16.41,100.52,1.47,1.471,14.916
+Rice,6.92,Red,Whole Year,Canal,176.68,26.41,71.0,4.2,3.497,24.199
+Wheat,13.07,Laterite,Rabi,Tubewell,51.6,22.3,248.11,3.3,2.978,38.922
+Groundnut,15.96,Sandy,Zaid,Rainfed,51.87,24.08,238.12,2.12,1.941,30.978
+Chickpea,17.47,Loamy,Rabi,Rainfed,66.56,17.77,210.23,1.37,1.38,24.109
+Banana,15.07,Sandy,Whole Year,Canal,119.11,32.15,63.86,34.34,28.643,431.65
+Pigeonpea,15.99,Loamy,Kharif,Canal,56.71,27.51,239.71,1.3,1.356,21.682
+Mustard,8.12,Black,Rabi,Canal,60.88,11.66,186.95,1.44,1.316,10.686
+Onion,8.99,Loamy,Kharif,Rainfed,65.64,25.76,157.19,21.35,19.224,172.824
+Cotton,11.75,Laterite,Kharif,Tubewell,64.29,31.04,57.54,2.09,1.904,22.372
+Soybean,3.01,Alluvial,Kharif,Tubewell,181.56,25.1,219.56,1.88,1.406,4.232
+Maize,6.56,Clay,Rabi,Rainfed,59.94,24.82,65.84,3.06,2.759,18.099
+Soybean,5.36,Black,Kharif,Drip,125.56,30.05,249.13,1.53,1.818,9.744
+Potato,14.14,Laterite,Zaid,Tubewell,75.69,14.87,163.92,27.38,22.261,314.771
+Maize,16.27,Sandy,Zaid,Canal,106.4,25.04,259.11,3.73,3.58,58.247
+Groundnut,6.5,Sandy,Zaid,Rainfed,106.32,25.62,56.37,1.83,1.729,11.239
+Chickpea,0.52,Laterite,Rabi,Sprinkler,43.28,21.88,132.56,1.31,1.362,0.708
+Maize,4.2,Black,Rabi,Sprinkler,98.13,34.24,136.61,3.2,2.641,11.092
+Maize,0.55,Red,Kharif,Canal,73.89,23.69,207.25,4.09,4.283,2.356
+Wheat,17.64,Laterite,Rabi,Rainfed,57.61,14.29,212.65,4.49,3.5,61.74
+Mustard,11.3,Alluvial,Rabi,Sprinkler,54.48,16.99,107.2,1.63,1.807,20.419
+Groundnut,5.96,Red,Kharif,Sprinkler,95.36,23.54,118.92,2.03,2.013,11.997
+Wheat,12.22,Sandy,Rabi,Sprinkler,76.43,17.47,187.24,3.47,3.747,45.788
+Banana,2.93,Black,Whole Year,Tubewell,215.21,24.61,44.19,41.33,31.894,93.449
+Soybean,6.72,Clay,Kharif,Drip,122.19,28.84,43.39,1.84,1.538,10.335
+Soybean,16.07,Sandy,Kharif,Tubewell,95.03,26.44,193.32,1.79,1.825,29.328
+Maize,4.97,Black,Kharif,Tubewell,93.24,22.3,185.0,3.06,3.161,15.71
+Pigeonpea,17.8,Laterite,Kharif,Rainfed,81.9,30.42,141.66,1.27,1.161,20.666
+Cotton,5.98,Alluvial,Kharif,Rainfed,88.5,26.52,114.05,1.89,1.906,11.398
+Rice,16.97,Laterite,Kharif,Sprinkler,242.82,27.99,249.12,4.37,4.412,74.872
+Soybean,9.72,Sandy,Kharif,Tubewell,130.4,28.54,80.35,1.89,1.58,15.358
+Maize,9.6,Sandy,Rabi,Drip,154.95,27.48,255.11,3.44,3.389,32.534
+Tomato,4.04,Laterite,Zaid,Canal,58.47,30.56,235.4,24.1,22.84,92.274
+Soybean,15.83,Laterite,Kharif,Rainfed,100.13,25.14,247.82,1.52,1.496,23.682
+Onion,2.45,Loamy,Rabi,Canal,48.68,26.12,204.69,20.8,19.921,48.806
+Onion,13.19,Clay,Kharif,Rainfed,60.44,22.22,59.88,21.25,19.399,255.873
+Groundnut,15.48,Red,Zaid,Tubewell,74.42,23.71,185.54,2.24,2.34,36.223
+Chickpea,7.62,Red,Rabi,Sprinkler,56.94,19.52,209.12,1.25,1.364,10.394
+Wheat,3.15,Black,Rabi,Rainfed,80.11,24.4,149.5,4.27,3.436,10.823
+Sugarcane,15.59,Black,Whole Year,Rainfed,159.08,29.01,69.57,75.95,73.501,1145.881
+Soybean,3.98,Black,Kharif,Rainfed,95.0,26.0,163.56,1.85,1.778,7.076
+Groundnut,13.86,Loamy,Kharif,Tubewell,56.01,33.19,183.51,1.91,1.816,25.17
+Onion,3.69,Laterite,Kharif,Canal,65.86,24.19,53.9,23.12,21.598,79.697
+Pigeonpea,14.12,Clay,Kharif,Tubewell,113.3,32.7,211.47,1.2,0.996,14.064
+Maize,10.78,Loamy,Kharif,Rainfed,126.3,16.88,110.02,4.11,3.373,36.361
+Chickpea,0.57,Laterite,Rabi,Drip,33.13,23.34,155.18,1.49,1.274,0.726
+Onion,12.47,Alluvial,Kharif,Canal,55.38,25.27,241.33,19.06,21.318,265.835
+Cotton,0.67,Laterite,Kharif,Drip,76.97,25.31,250.45,2.29,2.217,1.485
+Cotton,3.34,Loamy,Kharif,Drip,73.55,33.4,201.67,2.16,2.1,7.014
+Pigeonpea,5.04,Alluvial,Kharif,Rainfed,89.3,26.25,64.79,1.37,1.059,5.337
+Soybean,4.17,Clay,Kharif,Drip,93.66,37.04,168.16,1.87,1.502,6.263
+Wheat,7.97,Clay,Rabi,Sprinkler,84.99,14.97,58.72,3.68,3.477,27.712
+Sugarcane,1.36,Alluvial,Whole Year,Rainfed,221.03,30.62,107.82,74.33,67.006,91.128
+Soybean,6.43,Clay,Kharif,Canal,161.25,24.24,86.17,1.83,1.492,9.594
+Tomato,1.24,Clay,Rabi,Canal,109.51,31.9,166.96,30.04,23.631,29.302
+Cotton,8.12,Loamy,Kharif,Canal,149.17,33.37,118.23,2.34,1.973,16.021
+Rice,14.47,Black,Kharif,Rainfed,234.1,30.96,184.23,3.82,3.383,48.952
+Onion,12.92,Alluvial,Rabi,Rainfed,21.66,21.4,148.99,20.11,18.563,239.834
+Chickpea,9.54,Loamy,Rabi,Sprinkler,59.62,18.85,247.67,1.3,1.475,14.072
+Chickpea,1.14,Loamy,Rabi,Sprinkler,63.56,17.93,89.73,1.43,1.53,1.744
+Soybean,0.74,Black,Zaid,Canal,113.85,25.86,153.34,1.63,1.488,1.101
+Sugarcane,11.04,Black,Whole Year,Tubewell,161.28,27.55,142.48,71.29,86.182,951.449
+Cotton,10.43,Black,Kharif,Drip,126.66,28.85,137.23,2.22,2.458,25.637
+Potato,5.28,Loamy,Rabi,Canal,66.15,29.3,109.54,22.78,20.34,107.395
+Potato,16.64,Clay,Rabi,Rainfed,99.61,23.16,114.63,27.35,20.827,346.561
+Mustard,8.92,Alluvial,Rabi,Canal,85.74,19.45,73.39,1.7,1.328,11.846
+Chickpea,3.23,Laterite,Rabi,Tubewell,54.02,20.94,110.24,1.32,1.169,3.776
+Groundnut,11.82,Loamy,Zaid,Sprinkler,99.52,28.14,179.01,2.17,2.512,29.692
+Tomato,8.34,Laterite,Zaid,Tubewell,53.63,22.34,189.43,26.2,25.78,215.005
+Mustard,10.19,Red,Rabi,Rainfed,66.0,16.36,122.06,1.47,1.429,14.562
+Banana,5.16,Laterite,Whole Year,Drip,166.29,22.89,63.1,36.22,37.765,194.867
+Soybean,5.21,Sandy,Kharif,Tubewell,115.9,30.81,114.59,1.73,1.703,8.873
+Potato,11.8,Clay,Rabi,Canal,98.7,16.64,62.96,23.79,18.847,222.395
+Onion,1.65,Alluvial,Rabi,Rainfed,66.78,16.88,219.09,21.65,21.149,34.896
+Wheat,16.65,Sandy,Rabi,Sprinkler,67.71,18.99,231.76,4.39,4.57,76.09
+Tomato,0.64,Sandy,Kharif,Rainfed,94.4,25.82,160.32,27.04,22.546,14.429
+Potato,2.27,Laterite,Kharif,Drip,88.11,22.77,139.28,26.61,19.247,43.691
+Chickpea,12.24,Sandy,Rabi,Sprinkler,40.65,18.6,79.99,1.34,1.31,16.034
+Potato,3.48,Laterite,Rabi,Drip,51.03,15.2,193.77,21.3,21.304,74.138
+Rice,13.73,Clay,Rabi,Rainfed,87.38,22.37,47.82,4.04,2.824,38.774
+Groundnut,14.89,Sandy,Kharif,Sprinkler,94.6,33.4,116.92,1.98,1.782,26.534
+Pigeonpea,8.89,Alluvial,Kharif,Canal,61.76,28.47,114.48,1.14,1.053,9.361
+Pigeonpea,9.46,Laterite,Kharif,Sprinkler,37.85,22.08,45.06,1.27,0.846,8.003
+Wheat,2.75,Black,Rabi,Tubewell,57.73,12.06,224.48,4.25,3.643,10.018
+Groundnut,9.12,Black,Zaid,Drip,58.6,30.14,47.21,2.06,1.776,16.197
+Potato,8.52,Laterite,Rabi,Tubewell,44.04,19.28,110.8,27.46,24.531,209.004
+Wheat,1.98,Red,Rabi,Sprinkler,26.94,20.68,180.45,4.01,3.204,6.344
+Potato,1.4,Sandy,Rabi,Sprinkler,97.83,23.61,220.24,26.51,25.832,36.165
+Soybean,8.61,Sandy,Kharif,Rainfed,135.47,24.88,178.29,1.43,1.13,9.729
+Chickpea,3.11,Loamy,Rabi,Drip,37.63,17.27,224.55,1.54,1.537,4.78
+Onion,2.26,Loamy,Rabi,Sprinkler,81.45,22.86,157.74,21.09,23.163,52.348
+Cotton,17.7,Black,Kharif,Rainfed,68.58,30.77,112.54,2.15,2.163,38.285
+Pigeonpea,2.69,Red,Kharif,Canal,107.66,29.57,170.69,1.12,1.318,3.545
+Onion,11.57,Alluvial,Kharif,Sprinkler,69.45,28.27,85.63,18.25,18.156,210.065
+Onion,9.77,Sandy,Kharif,Canal,90.9,22.68,148.06,20.51,16.424,160.462
+Chickpea,6.34,Laterite,Kharif,Sprinkler,60.37,13.92,253.8,1.42,1.078,6.835
+Soybean,1.99,Loamy,Kharif,Tubewell,89.42,28.66,96.61,1.83,1.826,3.634
+Maize,7.01,Alluvial,Zaid,Canal,101.81,22.4,191.25,3.79,4.17,29.232
+Cotton,15.03,Sandy,Kharif,Tubewell,91.75,35.48,154.8,1.91,1.74,26.152
+Cotton,6.41,Red,Kharif,Sprinkler,82.93,35.29,151.49,2.3,2.124,13.615
+Maize,8.91,Black,Rabi,Drip,40.09,24.72,223.49,3.17,3.308,29.474
+Mustard,13.13,Black,Rabi,Drip,62.93,21.72,229.26,1.37,1.457,19.13
+Tomato,16.36,Red,Zaid,Drip,91.97,28.63,69.28,27.66,27.155,444.256
+Groundnut,14.32,Sandy,Kharif,Rainfed,61.02,30.62,169.89,1.95,1.97,28.21
+Sugarcane,3.68,Black,Whole Year,Sprinkler,90.26,30.76,206.36,76.56,76.471,281.413
+Rice,8.53,Laterite,Kharif,Sprinkler,153.37,28.66,122.65,3.61,3.543,30.222
+Pigeonpea,7.09,Loamy,Kharif,Canal,104.47,29.22,42.48,1.12,1.192,8.451
+Mustard,11.88,Red,Rabi,Drip,57.46,18.35,100.02,1.77,1.704,20.244
+Rice,11.24,Red,Kharif,Drip,138.94,30.83,193.36,4.59,4.377,49.197
+Cotton,5.62,Sandy,Kharif,Tubewell,71.38,25.12,181.6,2.43,2.266,12.735
+Banana,14.58,Clay,Whole Year,Rainfed,222.03,33.49,225.05,35.55,27.775,404.959
+Onion,6.66,Laterite,Kharif,Sprinkler,54.63,27.31,188.53,22.75,18.708,124.595
+Potato,14.48,Laterite,Rabi,Rainfed,70.03,18.19,124.23,23.26,20.954,303.414
+Maize,17.74,Loamy,Kharif,Drip,80.18,27.16,118.08,3.15,3.682,65.319
+Wheat,1.29,Alluvial,Kharif,Drip,70.95,13.65,169.37,4.12,3.711,4.787
+Tomato,17.64,Red,Kharif,Tubewell,95.78,22.04,132.48,30.4,30.096,530.893
+Potato,0.94,Red,Rabi,Canal,82.46,18.43,55.52,27.32,24.874,23.382
+Tomato,9.99,Loamy,Rabi,Drip,83.91,28.77,258.04,23.98,30.502,304.715
+Wheat,11.72,Laterite,Rabi,Canal,87.88,11.96,203.11,4.06,3.236,37.926
+Tomato,16.64,Sandy,Rabi,Canal,78.95,26.19,239.08,25.5,26.339,438.281
+Banana,9.47,Loamy,Whole Year,Sprinkler,161.16,26.63,238.77,40.86,45.52,431.074
+Cotton,0.66,Sandy,Kharif,Rainfed,90.73,30.19,249.75,2.18,2.051,1.354
+Wheat,10.03,Laterite,Rabi,Sprinkler,108.38,14.99,97.07,4.13,3.743,37.542
+Cotton,14.08,Red,Whole Year,Tubewell,72.78,30.77,89.83,1.88,1.755,24.71
+Potato,3.44,Laterite,Rabi,Sprinkler,48.52,19.92,124.77,23.61,23.307,80.176
+Sugarcane,12.34,Black,Whole Year,Rainfed,170.15,25.94,89.7,68.67,67.777,836.368
+Rice,15.18,Clay,Kharif,Tubewell,309.36,33.81,43.41,4.24,3.619,54.936
+Potato,13.17,Sandy,Rabi,Drip,75.17,18.49,50.21,26.5,27.85,366.785
+Potato,7.17,Laterite,Whole Year,Tubewell,103.15,23.82,191.39,25.92,18.15,130.135
+Cotton,8.53,Sandy,Kharif,Canal,121.15,21.8,82.62,2.14,1.95,16.633
+Banana,9.21,Laterite,Whole Year,Tubewell,140.07,31.59,233.4,38.5,41.984,386.673
+Banana,10.93,Clay,Whole Year,Drip,225.7,31.5,243.31,33.95,35.624,389.37
+Rice,10.19,Black,Kharif,Rainfed,168.29,26.54,177.13,4.0,3.737,38.08
+Pigeonpea,12.14,Alluvial,Kharif,Rainfed,92.13,27.36,233.05,1.43,1.274,15.466
+Soybean,12.58,Sandy,Kharif,Tubewell,120.68,27.2,49.07,1.7,1.491,18.757
+Banana,7.15,Sandy,Whole Year,Sprinkler,210.08,30.89,233.68,42.67,38.794,277.377
+Maize,16.27,Laterite,Zaid,Drip,79.03,20.25,177.97,3.92,3.338,54.309
+Potato,0.57,Sandy,Rabi,Rainfed,88.97,21.52,40.37,27.99,22.642,12.906
+Pigeonpea,6.13,Clay,Rabi,Sprinkler,92.3,19.48,192.72,1.1,0.865,5.302
+Mustard,13.81,Red,Zaid,Sprinkler,37.06,16.26,187.76,1.67,1.285,17.746
+Banana,17.66,Laterite,Whole Year,Drip,191.56,25.64,110.57,43.35,43.288,764.466
+Groundnut,5.03,Clay,Zaid,Tubewell,91.02,23.13,235.39,2.29,2.089,10.508
+Onion,5.13,Sandy,Kharif,Drip,72.56,23.48,109.78,18.21,19.148,98.229
+Tomato,0.83,Sandy,Kharif,Tubewell,119.72,27.59,146.38,22.71,22.212,18.436
+Rice,5.86,Red,Kharif,Canal,252.5,30.18,248.83,4.45,4.4,25.784
+Wheat,14.99,Alluvial,Rabi,Rainfed,45.25,21.62,124.44,4.48,3.949,59.196
+Banana,14.5,Black,Whole Year,Rainfed,278.57,32.13,42.05,38.18,28.495,413.178
+Wheat,2.83,Laterite,Rabi,Tubewell,68.51,15.13,97.78,4.0,3.416,9.667
+Groundnut,2.82,Black,Kharif,Rainfed,107.28,34.43,52.33,1.92,1.487,4.193
+Sugarcane,1.6,Clay,Whole Year,Sprinkler,119.2,24.07,215.9,68.11,65.735,105.176
+Rice,7.98,Alluvial,Kharif,Drip,108.37,27.86,63.62,3.64,3.822,30.5
+Potato,15.78,Loamy,Rabi,Sprinkler,65.13,15.87,130.27,25.7,28.018,442.124
+Onion,12.93,Clay,Rabi,Rainfed,82.04,26.76,124.82,19.07,15.136,195.708
+Sugarcane,1.38,Alluvial,Whole Year,Tubewell,84.17,30.41,87.99,72.74,70.044,96.661
+Rice,9.64,Laterite,Kharif,Drip,191.04,23.69,91.45,4.22,3.83,36.921
+Wheat,11.57,Sandy,Rabi,Rainfed,63.03,20.42,80.4,4.35,3.318,38.389
+Onion,7.55,Loamy,Kharif,Rainfed,43.98,29.79,244.16,17.96,17.981,135.757
+Cotton,17.71,Loamy,Kharif,Sprinkler,69.67,28.19,168.44,2.22,2.177,38.555
+Potato,9.36,Laterite,Rabi,Tubewell,81.31,19.11,87.92,28.29,24.967,233.691
+Onion,5.28,Alluvial,Kharif,Sprinkler,27.9,22.86,157.31,21.72,23.361,123.346
+Wheat,6.18,Clay,Rabi,Canal,63.46,25.5,82.36,4.19,3.919,24.219
+Soybean,16.62,Laterite,Kharif,Tubewell,111.56,28.5,250.52,1.52,1.559,25.911
+Pigeonpea,8.87,Alluvial,Kharif,Tubewell,87.14,22.49,223.15,1.3,1.186,10.52
+Tomato,12.53,Sandy,Rabi,Drip,83.0,22.72,159.58,23.15,25.063,314.039
+Rice,14.37,Loamy,Whole Year,Tubewell,248.84,23.85,104.45,4.8,3.881,55.77
+Cotton,9.27,Laterite,Kharif,Rainfed,52.45,30.7,218.65,1.88,1.687,15.638
+Groundnut,7.28,Clay,Zaid,Drip,70.72,31.54,46.0,2.07,1.876,13.657
+Tomato,5.4,Loamy,Rabi,Drip,37.44,21.42,64.5,27.05,25.416,137.246
+Potato,9.6,Laterite,Rabi,Tubewell,78.69,23.64,184.93,24.52,21.825,209.52
+Tomato,14.37,Black,Kharif,Tubewell,61.21,28.39,64.97,25.81,22.455,322.678
+Tomato,13.8,Sandy,Rabi,Rainfed,74.3,20.54,115.38,28.06,23.221,320.45
+Pigeonpea,13.33,Black,Kharif,Tubewell,65.6,23.74,64.27,1.1,1.059,14.116
+Chickpea,1.86,Clay,Rabi,Sprinkler,38.81,16.8,112.29,1.38,1.231,2.29
+Soybean,5.49,Sandy,Kharif,Rainfed,121.18,23.82,69.64,1.49,1.218,6.687
+Soybean,7.47,Red,Rabi,Canal,102.92,29.79,240.16,1.58,1.345,10.047
+Banana,13.8,Laterite,Whole Year,Rainfed,179.47,27.75,163.12,38.48,40.301,556.154
+Groundnut,9.74,Red,Zaid,Drip,69.91,24.32,88.23,1.81,1.939,18.886
+Tomato,16.43,Alluvial,Kharif,Tubewell,70.48,27.98,42.99,30.77,29.544,485.408
+Pigeonpea,15.72,Black,Kharif,Rainfed,99.46,29.23,158.7,1.12,1.108,17.418
+Banana,6.12,Sandy,Whole Year,Drip,215.14,28.43,52.47,32.4,30.415,186.14
+Onion,13.35,Sandy,Kharif,Rainfed,62.95,14.04,230.22,17.72,16.012,213.76
+Chickpea,3.06,Loamy,Rabi,Sprinkler,50.35,22.38,47.0,1.22,1.388,4.247
+Tomato,2.38,Clay,Kharif,Tubewell,76.25,21.68,167.4,28.03,27.026,64.322
+Maize,8.3,Black,Rabi,Tubewell,74.76,18.03,194.31,3.91,3.393,28.162
+Rice,5.22,Sandy,Kharif,Drip,138.6,24.63,188.83,4.04,4.025,21.011
+Rice,3.84,Clay,Kharif,Drip,238.56,30.67,158.35,4.97,5.153,19.788
+Maize,3.16,Sandy,Zaid,Canal,81.45,24.27,193.78,3.93,3.643,11.512
+Potato,15.99,Loamy,Rabi,Rainfed,84.22,12.73,243.11,22.69,23.274,372.151
+Banana,2.71,Loamy,Whole Year,Tubewell,232.3,30.44,63.16,35.96,38.824,105.213
+Cotton,13.09,Sandy,Kharif,Canal,71.83,30.42,250.43,2.5,2.154,28.196
+Rice,17.96,Sandy,Kharif,Canal,160.63,29.76,48.6,4.32,3.753,67.404
+Onion,15.59,Black,Kharif,Tubewell,63.89,21.53,200.78,19.39,23.461,365.757
+Banana,15.25,Alluvial,Whole Year,Rainfed,168.69,30.48,211.44,36.62,36.691,559.538
+Potato,12.1,Clay,Rabi,Rainfed,82.17,15.93,65.2,24.0,19.269,233.155
+Potato,9.28,Sandy,Rabi,Sprinkler,77.92,14.68,232.59,25.29,28.936,268.526
+Wheat,16.62,Alluvial,Rabi,Sprinkler,53.13,16.44,120.22,3.59,4.187,69.588
+Banana,7.8,Sandy,Whole Year,Drip,182.33,30.65,244.63,36.71,37.427,291.931
+Sugarcane,11.83,Alluvial,Whole Year,Sprinkler,166.34,26.6,254.73,73.5,88.358,1045.275
+Mustard,5.19,Sandy,Rabi,Sprinkler,47.32,14.22,151.11,1.8,1.704,8.844
+Rice,11.37,Alluvial,Whole Year,Canal,251.83,26.67,107.01,4.07,3.783,43.013
+Mustard,6.63,Red,Rabi,Canal,35.17,14.43,187.15,1.68,1.363,9.037
+Tomato,12.87,Sandy,Kharif,Tubewell,113.79,29.05,241.44,30.32,23.93,307.979
+Sugarcane,10.16,Alluvial,Whole Year,Canal,159.63,21.28,201.36,73.29,84.203,855.502
+Banana,1.15,Red,Whole Year,Drip,222.26,24.8,56.42,33.89,32.489,37.362
+Soybean,12.68,Red,Kharif,Drip,144.79,23.85,194.3,1.66,1.682,21.328
+Cotton,3.32,Black,Kharif,Tubewell,90.11,26.28,125.03,2.32,2.407,7.991
+Rice,6.05,Loamy,Kharif,Tubewell,249.87,30.66,51.97,4.27,4.135,25.017
+Pigeonpea,3.94,Black,Kharif,Canal,66.68,24.96,57.86,1.32,1.189,4.685
+Onion,2.51,Laterite,Rabi,Rainfed,92.21,15.27,227.15,19.64,15.181,38.104
+Chickpea,13.67,Black,Rabi,Rainfed,57.33,17.91,92.84,1.17,1.144,15.638
+Onion,0.87,Red,Rabi,Sprinkler,77.73,22.72,243.91,18.94,19.028,16.554
+Tomato,13.37,Laterite,Rabi,Sprinkler,96.08,16.08,68.96,25.8,19.868,265.635
+Potato,14.97,Black,Rabi,Drip,64.16,18.8,230.1,24.25,23.502,351.825
+Tomato,6.51,Clay,Kharif,Drip,78.16,23.21,93.25,29.92,28.525,185.698
+Pigeonpea,12.14,Alluvial,Rabi,Tubewell,72.48,20.23,200.3,1.34,1.08,13.111
+Rice,1.04,Laterite,Kharif,Tubewell,234.14,30.84,122.92,3.72,3.662,3.808
+Banana,0.72,Loamy,Whole Year,Drip,191.8,29.82,156.39,34.28,41.935,30.193
+Potato,4.75,Sandy,Kharif,Tubewell,59.38,13.41,234.16,20.89,19.373,92.022
+Groundnut,17.72,Red,Kharif,Tubewell,84.11,28.26,235.31,2.02,2.372,42.032
+Cotton,9.36,Red,Kharif,Sprinkler,67.69,23.13,243.1,2.32,2.036,19.057
+Wheat,11.11,Sandy,Rabi,Canal,94.65,19.87,49.47,4.38,3.624,40.263
+Groundnut,12.92,Sandy,Kharif,Drip,103.18,33.4,52.5,2.3,2.022,26.124
+Rice,17.98,Sandy,Kharif,Drip,204.44,27.12,125.19,4.05,4.378,78.716
+Cotton,16.37,Alluvial,Kharif,Sprinkler,65.79,36.63,70.33,2.29,1.955,32.003
+Mustard,8.46,Alluvial,Rabi,Sprinkler,91.54,16.3,67.04,1.5,1.291,10.922
+Chickpea,11.31,Black,Rabi,Tubewell,59.83,16.95,237.44,1.26,1.481,16.75
+Rice,17.4,Clay,Kharif,Canal,292.79,24.29,110.78,4.92,4.338,75.481
+Chickpea,13.34,Laterite,Rabi,Drip,57.77,20.97,49.48,1.18,1.242,16.568
+Tomato,17.56,Black,Zaid,Tubewell,47.62,24.22,55.2,29.13,21.44,376.486
+Mustard,5.05,Laterite,Rabi,Drip,56.76,15.22,250.66,1.67,1.646,8.312
+Wheat,5.22,Black,Rabi,Rainfed,61.52,19.8,194.51,4.16,3.808,19.878
+Groundnut,17.01,Black,Kharif,Tubewell,66.65,29.56,173.77,2.24,2.125,36.146
+Pigeonpea,12.26,Loamy,Zaid,Drip,113.47,20.92,61.39,1.36,1.076,13.192
+Chickpea,3.5,Alluvial,Rabi,Drip,72.14,15.34,93.71,1.46,1.256,4.396
+Wheat,16.03,Black,Kharif,Sprinkler,83.89,23.31,46.9,4.05,2.997,48.042
+Soybean,13.68,Laterite,Rabi,Rainfed,113.23,31.3,91.34,1.77,1.176,16.088
+Mustard,12.76,Laterite,Whole Year,Canal,78.78,21.13,249.16,1.38,1.188,15.159
+Banana,2.1,Clay,Whole Year,Sprinkler,202.28,25.73,156.71,33.34,32.099,67.408
+Potato,3.26,Loamy,Rabi,Rainfed,86.58,15.7,223.52,22.54,24.54,80.0
+Chickpea,15.21,Sandy,Rabi,Rainfed,35.85,20.12,182.87,1.46,1.241,18.876
+Pigeonpea,4.3,Sandy,Kharif,Rainfed,103.36,31.28,211.88,1.38,1.257,5.405
+Chickpea,12.32,Clay,Rabi,Sprinkler,63.66,18.55,126.06,1.24,1.312,16.164
+Groundnut,2.45,Black,Kharif,Sprinkler,109.37,23.74,105.21,2.18,1.768,4.332
+Rice,6.23,Laterite,Kharif,Drip,146.35,26.05,189.37,4.74,4.412,27.487
+Cotton,9.64,Clay,Zaid,Sprinkler,69.8,24.84,95.43,2.03,1.599,15.414
+Cotton,9.76,Laterite,Kharif,Rainfed,72.24,27.21,221.79,1.96,1.801,17.578
+Tomato,15.41,Black,Whole Year,Tubewell,111.8,19.29,127.3,23.39,17.854,275.13
+Wheat,3.81,Clay,Rabi,Tubewell,59.59,16.56,194.2,3.41,4.224,16.093
+Wheat,11.39,Loamy,Rabi,Canal,68.31,19.94,213.08,4.0,4.651,52.975
+Mustard,10.8,Black,Rabi,Sprinkler,74.5,20.24,206.37,1.36,1.332,14.386
+Maize,7.27,Black,Kharif,Drip,142.44,29.65,184.01,3.37,3.078,22.377
+Wheat,12.21,Black,Rabi,Sprinkler,97.63,20.14,152.58,4.31,3.741,45.678
+Onion,6.58,Sandy,Rabi,Sprinkler,76.32,21.25,187.91,23.88,23.239,152.913
+Chickpea,6.15,Laterite,Rabi,Rainfed,62.74,21.29,91.83,1.33,1.123,6.906
+Wheat,15.92,Loamy,Rabi,Sprinkler,69.51,19.65,193.64,4.26,4.847,77.164
+Mustard,9.76,Red,Rabi,Sprinkler,89.73,15.67,177.91,1.51,1.299,12.678
+Tomato,3.86,Loamy,Kharif,Tubewell,42.54,25.87,212.98,25.72,26.737,103.205
+Banana,11.94,Sandy,Whole Year,Tubewell,174.2,27.97,237.29,43.81,42.346,505.611
+Pigeonpea,13.38,Loamy,Kharif,Tubewell,57.81,25.71,133.83,1.3,1.394,18.652
+Sugarcane,4.38,Sandy,Whole Year,Drip,120.11,26.09,248.56,72.54,83.767,366.899
+Pigeonpea,1.54,Black,Rabi,Sprinkler,86.67,33.45,75.04,1.05,0.999,1.538
+Tomato,9.57,Red,Zaid,Canal,79.32,16.43,191.28,24.26,24.235,231.929
+Mustard,13.56,Laterite,Rabi,Tubewell,40.82,22.04,118.97,1.4,1.448,19.635
+Rice,10.74,Alluvial,Kharif,Tubewell,293.41,30.13,57.21,4.43,4.0,42.96
+Rice,3.18,Black,Kharif,Drip,118.04,28.32,197.21,4.79,4.281,13.614
+Groundnut,8.29,Loamy,Kharif,Rainfed,86.54,32.84,85.2,1.85,1.832,15.187
+Chickpea,12.18,Loamy,Rabi,Drip,35.03,19.98,146.21,1.3,1.552,18.903
+Groundnut,0.77,Clay,Zaid,Canal,82.59,23.01,129.76,1.92,1.893,1.458
+Onion,4.27,Sandy,Rabi,Drip,54.67,21.11,198.68,21.97,23.211,99.111
+Chickpea,8.16,Red,Rabi,Sprinkler,47.34,26.83,235.2,1.14,1.13,9.221
+Rice,17.78,Black,Kharif,Canal,217.42,31.27,172.94,3.75,3.709,65.946
+Groundnut,4.56,Alluvial,Zaid,Rainfed,106.22,25.25,134.44,1.73,1.467,6.69
+Sugarcane,7.22,Loamy,Whole Year,Tubewell,119.88,22.61,215.14,83.34,80.72,582.798
+Tomato,11.57,Alluvial,Rabi,Rainfed,60.67,32.13,204.59,28.09,22.884,264.768
+Chickpea,5.1,Clay,Rabi,Rainfed,43.61,21.53,141.95,1.31,1.131,5.768
+Maize,10.03,Laterite,Rabi,Canal,113.68,22.16,46.74,3.91,3.267,32.768
+Tomato,6.13,Black,Kharif,Canal,69.37,22.43,106.48,26.93,24.346,149.241
+Groundnut,5.62,Clay,Whole Year,Sprinkler,63.28,28.98,76.78,2.15,1.64,9.217
+Sugarcane,6.46,Red,Whole Year,Sprinkler,157.91,29.58,234.58,87.65,87.048,562.33
+Mustard,16.51,Black,Rabi,Rainfed,68.3,21.5,183.46,1.6,1.409,23.263
+Sugarcane,10.53,Alluvial,Whole Year,Rainfed,188.23,29.46,157.43,82.34,80.879,851.656
+Onion,6.08,Clay,Rabi,Sprinkler,20.0,18.34,237.71,22.53,18.867,114.711
+Rice,4.57,Alluvial,Kharif,Rainfed,249.86,34.11,74.9,4.72,4.334,19.806
+Onion,4.59,Sandy,Kharif,Drip,89.27,21.66,129.33,22.33,20.805,95.495
+Chickpea,8.03,Sandy,Rabi,Sprinkler,29.31,21.22,84.96,1.17,0.981,7.877
+Banana,3.15,Loamy,Whole Year,Drip,183.07,23.74,109.09,40.09,44.536,140.288
+Rice,12.51,Loamy,Kharif,Sprinkler,111.76,28.36,232.34,4.36,4.433,55.457
+Groundnut,15.58,Laterite,Zaid,Tubewell,88.08,27.09,139.04,1.89,1.857,28.932
+Rice,2.79,Alluvial,Rabi,Sprinkler,70.47,27.86,182.44,4.29,3.669,10.237
+Soybean,1.75,Red,Kharif,Drip,171.81,24.89,64.96,1.42,1.442,2.523
+Maize,10.51,Sandy,Rabi,Rainfed,76.56,18.13,131.63,3.9,3.216,33.8
+Banana,0.95,Red,Whole Year,Canal,195.42,23.24,214.29,32.87,33.234,31.572
+Chickpea,10.4,Red,Rabi,Sprinkler,82.24,16.63,95.18,1.38,1.08,11.232
+Rice,6.81,Alluvial,Kharif,Drip,235.93,26.62,255.74,3.79,5.214,35.507
+Groundnut,15.6,Red,Kharif,Drip,50.12,32.94,209.96,2.19,2.106,32.854
+Mustard,4.7,Black,Rabi,Tubewell,32.64,12.17,141.91,1.55,1.334,6.27
+Chickpea,8.27,Loamy,Rabi,Tubewell,37.79,21.4,158.99,1.43,1.458,12.058
+Cotton,1.58,Black,Kharif,Rainfed,106.43,29.03,97.12,2.55,2.38,3.76
+Pigeonpea,4.91,Sandy,Kharif,Tubewell,53.82,23.12,114.73,1.22,1.001,4.915
+Tomato,6.91,Black,Rabi,Tubewell,79.41,31.76,155.54,29.43,26.057,180.054
+Soybean,10.94,Sandy,Rabi,Rainfed,94.48,25.38,47.61,1.54,1.154,12.625
+Banana,5.35,Clay,Whole Year,Sprinkler,138.69,32.16,175.36,36.76,34.447,184.291
+Cotton,9.84,Laterite,Kharif,Canal,85.24,33.31,253.96,1.86,1.917,18.863
+Potato,14.4,Laterite,Rabi,Rainfed,54.49,10.0,132.58,21.05,17.086,246.038
+Tomato,17.44,Black,Kharif,Tubewell,64.37,19.46,183.79,25.2,19.613,342.051
+Sugarcane,13.03,Red,Whole Year,Canal,157.19,26.99,55.43,87.47,74.864,975.478
+Onion,0.64,Sandy,Rabi,Canal,68.37,19.24,181.11,18.46,17.707,11.332
+Chickpea,16.18,Sandy,Rabi,Drip,56.41,25.92,69.12,1.15,1.104,17.863
+Mustard,3.27,Black,Rabi,Sprinkler,87.93,15.25,238.04,1.57,1.29,4.218
+Sugarcane,8.59,Alluvial,Kharif,Sprinkler,156.34,29.39,119.49,72.4,70.897,609.005
+Sugarcane,1.62,Red,Whole Year,Canal,136.99,26.47,225.48,80.05,72.224,117.003
+Groundnut,15.5,Loamy,Kharif,Rainfed,75.95,26.71,98.22,1.9,2.047,31.729
+Mustard,1.31,Laterite,Rabi,Rainfed,71.9,24.28,212.97,1.72,1.377,1.804
+Maize,9.68,Laterite,Zaid,Rainfed,66.06,25.17,195.22,3.12,2.859,27.675
+Groundnut,10.09,Clay,Kharif,Canal,66.01,32.27,162.76,1.89,1.661,16.759
+Cotton,9.97,Alluvial,Kharif,Drip,109.82,32.18,135.72,2.27,2.28,22.732
+Wheat,3.42,Black,Rabi,Canal,54.64,18.04,54.13,4.43,3.621,12.384
+Potato,3.7,Red,Zaid,Tubewell,67.48,17.89,116.57,24.54,21.984,81.341
+Tomato,12.46,Red,Zaid,Tubewell,74.69,26.39,82.03,23.85,28.062,349.653
+Maize,10.53,Laterite,Zaid,Tubewell,119.7,27.73,168.97,3.03,3.074,32.369
+Rice,2.24,Sandy,Kharif,Drip,210.65,31.83,254.73,3.72,3.778,8.463
+Potato,3.25,Black,Rabi,Sprinkler,92.35,17.55,189.25,23.94,22.866,74.314
+Potato,14.12,Red,Rabi,Rainfed,43.38,16.87,249.85,23.67,21.261,300.205
+Banana,16.87,Clay,Whole Year,Tubewell,118.06,28.54,241.04,34.53,38.013,641.279
+Sugarcane,14.03,Alluvial,Whole Year,Drip,118.54,29.44,113.44,86.74,91.983,1290.521
+Chickpea,17.85,Loamy,Rabi,Canal,62.53,17.26,209.72,1.15,1.267,22.616
+Tomato,11.4,Loamy,Kharif,Canal,139.42,25.98,121.84,28.56,24.378,277.909
+Groundnut,11.3,Laterite,Zaid,Sprinkler,28.87,20.37,127.31,2.26,1.621,18.317
+Soybean,6.8,Loamy,Kharif,Sprinkler,89.06,27.56,230.14,1.64,1.907,12.968
+Potato,16.46,Sandy,Kharif,Canal,63.16,23.35,69.11,28.1,20.202,332.525
+Maize,1.02,Laterite,Rabi,Rainfed,120.67,18.33,82.6,3.37,2.503,2.553
+Onion,9.53,Sandy,Rabi,Canal,68.04,25.05,177.88,20.8,20.58,196.127
+Cotton,4.53,Sandy,Kharif,Sprinkler,85.48,24.95,257.5,2.53,2.54,11.506
+Sugarcane,9.63,Sandy,Whole Year,Sprinkler,162.17,30.35,132.82,67.14,76.707,738.688
+Groundnut,15.18,Alluvial,Kharif,Canal,92.64,31.93,49.22,1.97,1.617,24.546
+Rice,17.93,Loamy,Kharif,Canal,194.02,35.17,129.12,4.89,4.456,79.896
+Onion,13.91,Black,Rabi,Rainfed,73.9,20.42,167.85,23.7,20.934,291.192
+Maize,14.38,Alluvial,Kharif,Rainfed,77.34,23.31,229.31,3.52,3.78,54.356
+Pigeonpea,10.14,Alluvial,Kharif,Tubewell,98.0,29.73,234.55,1.23,1.159,11.752
+Chickpea,0.84,Red,Rabi,Drip,54.98,14.3,143.55,1.17,1.181,0.992
+Soybean,7.83,Loamy,Whole Year,Drip,65.81,30.78,116.55,1.48,1.334,10.445
+Banana,2.86,Loamy,Whole Year,Rainfed,191.13,29.43,251.56,35.01,38.2,109.252
+Chickpea,1.04,Black,Rabi,Canal,51.06,19.99,247.09,1.3,1.449,1.507
+Groundnut,6.28,Sandy,Zaid,Sprinkler,43.21,27.8,190.44,1.82,1.956,12.284
+Pigeonpea,4.2,Loamy,Kharif,Rainfed,111.79,28.86,158.03,1.11,1.196,5.023
+Potato,14.24,Sandy,Zaid,Sprinkler,65.74,21.51,140.38,25.98,22.464,319.887
+Chickpea,6.43,Sandy,Rabi,Drip,53.07,18.12,242.39,1.15,1.464,9.414
+Mustard,16.22,Red,Rabi,Drip,49.69,14.97,203.34,1.49,1.479,23.989
+Rice,7.3,Red,Kharif,Rainfed,88.92,20.47,123.67,3.7,2.929,21.382
+Cotton,8.73,Laterite,Kharif,Drip,53.68,30.24,127.13,2.45,2.196,19.171
+Potato,3.27,Loamy,Rabi,Canal,69.07,20.06,233.52,24.05,27.128,88.709
+Potato,17.93,Loamy,Rabi,Sprinkler,72.26,21.73,195.29,24.26,26.81,480.703
+Mustard,11.02,Alluvial,Rabi,Sprinkler,22.4,14.12,90.51,1.35,1.304,14.37
+Groundnut,7.9,Alluvial,Kharif,Canal,82.81,32.67,94.42,2.28,1.941,15.334
+Potato,9.88,Clay,Rabi,Drip,35.27,15.51,79.65,22.84,19.393,191.603
+Maize,5.55,Sandy,Zaid,Drip,77.65,23.56,54.1,3.23,3.202,17.771
+Chickpea,6.94,Loamy,Rabi,Drip,54.99,22.45,86.27,1.16,1.345,9.334
+Sugarcane,5.23,Red,Rabi,Drip,158.12,23.94,136.26,66.89,62.041,324.474
+Mustard,5.78,Red,Rabi,Tubewell,46.52,16.17,236.83,1.43,1.512,8.739
+Potato,13.94,Black,Rabi,Drip,45.21,14.0,95.05,27.15,22.318,311.113
+Cotton,4.77,Black,Kharif,Canal,117.03,30.78,68.5,2.36,2.189,10.442
+Soybean,2.27,Sandy,Kharif,Sprinkler,123.3,18.41,54.84,1.88,1.517,3.444
+Pigeonpea,13.29,Laterite,Kharif,Rainfed,129.4,32.37,171.2,1.14,0.826,10.978
+Rice,8.58,Sandy,Kharif,Tubewell,218.71,23.99,218.11,3.94,3.777,32.407
+Tomato,1.65,Laterite,Kharif,Sprinkler,87.82,27.47,110.07,29.66,26.927,44.43
+Banana,15.68,Red,Whole Year,Sprinkler,156.55,25.41,92.58,39.22,35.07,549.898
+Sugarcane,2.45,Alluvial,Whole Year,Tubewell,210.04,26.85,218.58,72.23,74.391,182.258
+Potato,16.17,Alluvial,Rabi,Canal,27.75,13.7,186.19,25.3,22.439,362.839
+Mustard,16.38,Black,Rabi,Canal,59.38,18.81,177.62,1.47,1.42,23.26
+Mustard,4.75,Laterite,Rabi,Tubewell,63.49,14.87,108.39,1.39,1.404,6.669
+Chickpea,16.6,Red,Rabi,Canal,33.24,18.44,104.5,1.34,1.222,20.285
+Potato,1.68,Alluvial,Rabi,Canal,67.43,15.99,170.58,26.82,28.732,48.27
+Wheat,2.96,Black,Rabi,Tubewell,26.26,16.43,223.91,3.4,3.178,9.407
+Sugarcane,1.47,Laterite,Whole Year,Sprinkler,163.41,23.14,189.3,72.79,62.747,92.238
+Rice,1.54,Alluvial,Kharif,Drip,230.18,32.28,60.89,3.62,4.286,6.6
+Pigeonpea,8.24,Black,Kharif,Drip,118.1,27.51,98.0,1.39,1.44,11.866
+Soybean,8.58,Black,Kharif,Drip,89.99,25.05,154.18,1.54,1.809,15.521
+Wheat,3.91,Loamy,Kharif,Drip,48.86,18.98,148.06,4.23,4.037,15.785
+Potato,8.72,Clay,Rabi,Rainfed,88.97,20.06,131.5,22.99,21.305,185.78
+Cotton,16.85,Loamy,Kharif,Drip,107.18,23.85,64.99,2.47,2.021,34.054
+Soybean,5.71,Sandy,Kharif,Rainfed,144.63,26.66,51.01,1.44,1.264,7.217
+Potato,2.43,Sandy,Rabi,Rainfed,62.71,24.04,56.52,22.08,18.24,44.323
+Pigeonpea,13.41,Clay,Zaid,Sprinkler,124.53,30.04,254.58,1.21,1.025,13.745
+Chickpea,1.74,Sandy,Rabi,Rainfed,52.66,22.25,42.46,1.49,1.131,1.968
+Groundnut,8.5,Laterite,Kharif,Drip,36.01,25.28,194.49,1.95,1.682,14.297
+Potato,6.35,Red,Zaid,Rainfed,62.31,29.53,66.44,21.08,13.932,88.468
+Banana,14.38,Alluvial,Rabi,Drip,206.54,28.4,154.52,43.45,39.198,563.667
+Maize,8.39,Clay,Kharif,Rainfed,109.6,24.94,64.72,3.1,2.796,23.458
+Sugarcane,1.56,Loamy,Whole Year,Canal,195.87,32.56,82.34,85.44,77.278,120.554
+Wheat,14.6,Sandy,Rabi,Sprinkler,69.96,10.88,91.3,3.86,3.295,48.107
+Cotton,0.97,Red,Kharif,Tubewell,62.05,25.09,93.44,2.4,1.794,1.74
+Pigeonpea,17.77,Black,Kharif,Canal,104.65,35.3,60.94,1.26,1.098,19.511
+Mustard,9.62,Red,Rabi,Sprinkler,56.56,10.0,119.82,1.42,1.283,12.342
+Onion,0.68,Clay,Rabi,Canal,71.59,19.95,184.86,23.15,20.341,13.832
+Groundnut,4.08,Laterite,Zaid,Sprinkler,77.13,27.97,141.41,1.69,1.875,7.65
+Wheat,15.36,Red,Rabi,Tubewell,81.42,17.82,219.05,4.22,4.385,67.354
+Chickpea,1.25,Laterite,Rabi,Sprinkler,38.5,17.06,89.27,1.26,1.246,1.558
+Pigeonpea,3.9,Loamy,Kharif,Drip,55.89,28.45,233.19,1.25,1.345,5.245
+Wheat,1.24,Alluvial,Rabi,Sprinkler,62.85,16.54,79.59,4.02,4.214,5.225
+Pigeonpea,12.47,Loamy,Kharif,Tubewell,83.95,27.3,199.82,1.25,1.406,17.533
+Pigeonpea,13.49,Red,Kharif,Sprinkler,54.85,26.47,157.37,1.36,1.369,18.468
+Sugarcane,12.63,Black,Whole Year,Drip,101.17,27.35,160.97,65.59,72.829,919.83
+Cotton,14.29,Laterite,Kharif,Drip,46.34,28.74,152.71,1.85,1.883,26.908
+Maize,9.86,Loamy,Kharif,Drip,72.8,24.65,150.6,3.87,4.302,42.418
+Onion,13.28,Black,Kharif,Sprinkler,36.11,19.82,151.92,19.39,18.349,243.675
+Pigeonpea,7.37,Sandy,Kharif,Tubewell,112.46,27.91,95.73,1.37,1.127,8.306
+Sugarcane,3.31,Loamy,Whole Year,Rainfed,160.79,29.2,47.35,86.82,82.825,274.151
+Groundnut,5.89,Black,Kharif,Tubewell,33.6,31.97,111.42,2.27,1.623,9.559
+Pigeonpea,17.31,Black,Kharif,Rainfed,74.41,25.03,249.15,1.08,1.176,20.357
+Maize,7.47,Alluvial,Rabi,Drip,63.54,21.29,179.21,3.95,4.101,30.634
+Banana,2.71,Red,Whole Year,Sprinkler,141.69,28.28,246.57,43.98,42.855,116.137
+Potato,10.85,Laterite,Rabi,Canal,65.32,12.56,86.7,20.67,19.015,206.313
+Rice,10.99,Loamy,Kharif,Sprinkler,231.89,36.53,81.74,3.96,3.732,41.015
+Onion,3.48,Clay,Rabi,Drip,95.41,24.12,100.55,17.8,18.801,65.427
+Rice,2.21,Clay,Kharif,Drip,208.24,27.84,108.46,4.6,5.43,12.0
+Tomato,12.54,Red,Kharif,Sprinkler,75.78,22.2,235.96,23.86,26.311,329.94
+Banana,8.01,Laterite,Whole Year,Canal,212.5,25.64,173.46,41.09,40.822,326.984
+Banana,6.53,Loamy,Whole Year,Canal,148.06,25.52,103.31,35.29,38.899,254.01
+Chickpea,5.34,Black,Rabi,Drip,45.31,19.74,57.61,1.27,1.478,7.893
+Wheat,11.25,Loamy,Rabi,Tubewell,47.26,15.52,97.5,3.38,3.644,40.995
+Wheat,10.03,Red,Rabi,Rainfed,68.43,17.47,40.43,3.69,3.096,31.053
+Soybean,10.22,Red,Kharif,Rainfed,119.04,23.97,131.16,1.76,1.519,15.524
+Sugarcane,13.71,Red,Whole Year,Sprinkler,214.24,30.24,231.61,68.12,64.464,883.801
+Wheat,3.1,Loamy,Rabi,Canal,44.02,17.91,165.2,3.6,3.828,11.867
+Soybean,0.97,Clay,Kharif,Drip,88.3,27.97,64.98,1.48,1.508,1.463
+Groundnut,16.07,Red,Rabi,Sprinkler,90.59,28.77,117.76,2.3,2.013,32.349
+Sugarcane,6.59,Clay,Whole Year,Drip,159.53,29.63,40.41,81.28,80.466,530.271
+Chickpea,6.13,Black,Whole Year,Canal,29.72,19.1,224.05,1.33,1.324,8.116
+Chickpea,10.95,Laterite,Rabi,Sprinkler,77.04,20.19,54.82,1.49,1.179,12.91
+Groundnut,11.42,Clay,Zaid,Canal,33.23,25.03,69.63,1.99,1.518,17.336
+Pigeonpea,17.43,Loamy,Kharif,Sprinkler,34.65,23.54,205.89,1.4,1.281,22.328
+Wheat,5.93,Clay,Rabi,Canal,66.73,15.99,97.33,3.96,4.17,24.728
+Tomato,2.3,Sandy,Zaid,Tubewell,74.84,22.98,179.7,23.15,24.405,56.131
+Chickpea,2.27,Sandy,Rabi,Tubewell,49.81,14.24,94.45,1.19,1.155,2.622
+Chickpea,9.95,Loamy,Rabi,Drip,51.34,22.74,216.18,1.46,1.648,16.398
+Groundnut,5.65,Alluvial,Whole Year,Tubewell,106.97,25.07,211.66,1.75,1.6,9.04
+Maize,4.83,Alluvial,Kharif,Tubewell,188.92,28.4,219.77,3.9,3.285,15.867
+Groundnut,2.76,Red,Kharif,Drip,114.63,23.92,233.04,1.88,1.986,5.481
+Sugarcane,6.91,Laterite,Whole Year,Rainfed,196.83,30.46,242.88,74.86,59.727,412.714
+Soybean,11.21,Black,Kharif,Canal,64.58,29.9,60.1,1.84,1.637,18.351
+Mustard,16.21,Red,Rabi,Canal,53.01,15.96,162.82,1.78,1.565,25.369
+Pigeonpea,5.61,Sandy,Kharif,Canal,52.42,27.43,121.65,1.14,0.987,5.537
+Pigeonpea,11.4,Black,Kharif,Sprinkler,98.4,29.47,83.21,1.45,1.423,16.222
+Maize,5.69,Sandy,Rabi,Canal,94.16,20.03,128.49,3.69,3.175,18.066
+Rice,2.26,Red,Kharif,Rainfed,267.22,28.72,72.57,3.92,3.25,7.345
+Maize,1.0,Clay,Zaid,Tubewell,70.99,19.72,131.3,3.97,3.198,3.198
+Tomato,5.17,Laterite,Kharif,Rainfed,56.77,25.98,222.52,30.91,23.593,121.976
+Mustard,2.76,Black,Rabi,Rainfed,41.82,19.83,252.26,1.38,1.25,3.45
+Pigeonpea,11.18,Loamy,Kharif,Canal,138.04,25.08,227.91,1.08,1.227,13.718
+Potato,15.26,Black,Rabi,Canal,53.83,12.07,196.67,20.87,20.434,311.823
+Banana,14.0,Black,Whole Year,Sprinkler,187.11,28.88,82.93,38.39,39.191,548.674
+Mustard,3.05,Clay,Rabi,Rainfed,32.22,17.59,210.3,1.67,1.349,4.114
+Potato,13.71,Sandy,Rabi,Tubewell,54.72,16.46,244.64,21.26,24.088,330.246
+Cotton,8.43,Black,Kharif,Canal,89.09,24.02,91.97,2.04,2.296,19.355
+Cotton,5.93,Laterite,Rabi,Canal,91.22,34.85,225.31,2.3,1.772,10.508
+Potato,11.01,Alluvial,Rabi,Canal,58.58,19.14,88.3,28.38,27.321,300.804
+Chickpea,2.37,Alluvial,Rabi,Canal,33.85,16.07,234.07,1.55,1.508,3.574
+Soybean,17.46,Loamy,Kharif,Sprinkler,94.0,24.93,190.83,1.84,1.832,31.987
+Maize,15.66,Loamy,Rabi,Tubewell,79.3,26.11,92.09,3.63,3.888,60.886
+Maize,4.3,Red,Rabi,Drip,60.91,25.69,243.57,3.11,3.952,16.994
+Mustard,3.32,Red,Zaid,Tubewell,71.42,12.74,162.66,1.64,1.129,3.748
+Onion,16.89,Alluvial,Kharif,Canal,43.96,24.36,44.03,22.9,21.169,357.544
+Cotton,1.04,Alluvial,Whole Year,Tubewell,132.6,33.0,190.53,1.98,1.838,1.912
+Onion,0.65,Clay,Rabi,Canal,70.69,23.26,74.05,20.92,19.177,12.465
+Sugarcane,15.15,Laterite,Kharif,Canal,192.81,25.8,239.16,78.54,66.671,1010.066
+Pigeonpea,7.31,Sandy,Kharif,Canal,51.61,29.29,164.25,1.32,1.202,8.787
+Soybean,6.1,Black,Kharif,Rainfed,91.86,26.09,99.86,1.74,1.526,9.309
+Potato,9.97,Alluvial,Rabi,Tubewell,55.98,17.18,83.94,24.97,25.017,249.419
+Rice,2.32,Loamy,Kharif,Tubewell,126.55,32.87,207.7,4.44,3.931,9.12
+Chickpea,6.71,Black,Rabi,Sprinkler,81.3,13.34,250.67,1.35,1.159,7.777
+Mustard,6.19,Sandy,Rabi,Sprinkler,46.61,12.16,57.4,1.49,1.455,9.006
+Tomato,8.56,Black,Rabi,Drip,95.61,27.13,78.0,30.5,27.456,235.023
+Rice,12.43,Loamy,Kharif,Canal,152.49,29.15,229.12,4.82,4.939,61.392
+Cotton,2.08,Black,Kharif,Canal,91.14,28.14,167.13,2.37,2.817,5.859
+Sugarcane,6.06,Red,Whole Year,Rainfed,210.99,19.16,126.83,67.53,50.86,308.212
+Chickpea,13.83,Black,Rabi,Drip,47.57,21.67,171.87,1.26,1.559,21.561
+Rice,16.91,Black,Kharif,Canal,113.4,28.87,61.26,4.8,3.917,66.236
+Maize,4.88,Red,Whole Year,Tubewell,88.96,24.17,91.74,3.22,3.102,15.138
+Banana,14.33,Loamy,Whole Year,Sprinkler,188.38,31.42,161.85,41.09,45.64,654.021
+Mustard,9.13,Laterite,Rabi,Canal,55.47,19.53,225.51,1.57,1.502,13.713
+Chickpea,6.9,Laterite,Rabi,Drip,48.78,23.41,210.47,1.45,1.416,9.77
+Chickpea,6.77,Red,Rabi,Sprinkler,47.94,28.51,238.8,1.5,1.236,8.368
+Cotton,12.96,Loamy,Kharif,Canal,69.91,32.91,224.27,2.47,2.149,27.851
+Banana,17.85,Laterite,Whole Year,Drip,68.43,25.56,71.92,35.85,35.602,635.496
+Tomato,11.27,Black,Rabi,Rainfed,49.61,24.82,93.02,27.21,21.622,243.68
+Banana,14.69,Loamy,Whole Year,Tubewell,163.94,26.25,89.27,38.13,41.865,614.997
+Mustard,8.73,Alluvial,Rabi,Sprinkler,26.5,15.01,93.65,1.32,1.399,12.213
+Soybean,10.69,Red,Kharif,Drip,134.01,16.7,254.55,1.61,1.421,15.19
+Sugarcane,6.51,Loamy,Whole Year,Sprinkler,215.42,30.49,116.96,70.48,73.525,478.648
+Pigeonpea,9.48,Black,Kharif,Tubewell,120.33,34.18,63.96,1.33,1.224,11.604
+Tomato,2.2,Laterite,Zaid,Sprinkler,88.19,22.19,156.52,24.81,26.598,58.516
+Pigeonpea,2.49,Alluvial,Kharif,Tubewell,111.45,25.44,178.48,1.16,1.118,2.784
+Banana,3.9,Red,Zaid,Sprinkler,157.93,32.56,199.29,40.95,30.558,119.176
+Mustard,15.82,Loamy,Rabi,Tubewell,68.76,15.36,144.57,1.8,1.724,27.274
+Maize,6.6,Alluvial,Zaid,Canal,137.88,26.26,257.54,3.85,3.891,25.681
+Potato,7.44,Loamy,Rabi,Canal,90.59,19.03,189.87,23.66,27.041,201.185
+Wheat,10.59,Red,Rabi,Canal,60.16,20.67,121.84,4.13,3.982,42.169
+Wheat,11.66,Sandy,Rabi,Sprinkler,88.34,11.92,209.09,3.72,3.289,38.35
+Pigeonpea,14.78,Alluvial,Kharif,Canal,75.66,26.99,229.23,1.33,1.213,17.928
+Groundnut,12.44,Laterite,Rabi,Drip,91.45,26.04,46.01,1.95,1.683,20.937
+Wheat,5.05,Sandy,Rabi,Tubewell,90.25,18.12,107.84,4.1,3.952,19.958
+Rice,6.17,Loamy,Kharif,Drip,123.49,22.44,93.24,4.84,4.114,25.383
+Wheat,6.37,Alluvial,Rabi,Canal,65.28,10.0,225.09,3.98,3.45,21.977
+Chickpea,2.91,Laterite,Rabi,Drip,58.04,28.13,172.69,1.44,1.187,3.454
+Groundnut,12.59,Black,Zaid,Rainfed,102.05,30.3,255.97,2.09,1.696,21.353
+Cotton,14.04,Laterite,Kharif,Drip,41.72,34.73,59.83,1.9,1.594,22.38
+Sugarcane,0.54,Sandy,Whole Year,Rainfed,199.11,30.03,249.17,67.21,64.47,34.814
+Tomato,2.51,Clay,Zaid,Sprinkler,99.38,24.18,138.28,26.86,28.293,71.015
+Onion,13.66,Laterite,Kharif,Tubewell,76.77,26.33,172.37,21.29,18.694,255.36
+Sugarcane,13.83,Sandy,Whole Year,Canal,198.16,25.69,183.47,73.83,60.595,838.029
+Groundnut,6.18,Clay,Zaid,Drip,72.99,27.52,180.84,1.92,2.172,13.423
+Banana,1.41,Black,Whole Year,Drip,159.76,37.68,77.7,42.24,34.392,48.493
+Groundnut,12.53,Black,Zaid,Tubewell,72.19,22.41,190.74,2.0,1.89,23.682
+Rice,10.57,Sandy,Rabi,Canal,197.76,22.14,49.71,4.17,3.306,34.944
+Sugarcane,14.23,Alluvial,Whole Year,Canal,125.37,29.22,168.87,74.93,81.0,1152.63
+Wheat,5.2,Laterite,Rabi,Sprinkler,55.83,12.07,116.34,4.16,3.512,18.262
+Rice,2.63,Black,Kharif,Canal,112.12,28.56,63.13,3.8,3.24,8.521
+Onion,14.28,Sandy,Kharif,Tubewell,48.69,20.86,214.18,21.41,20.469,292.297
+Maize,11.16,Red,Kharif,Drip,69.6,21.15,172.67,3.03,3.647,40.701
+Sugarcane,15.42,Laterite,Zaid,Drip,127.37,26.37,116.75,89.08,77.201,1190.439
+Chickpea,8.44,Clay,Rabi,Rainfed,47.28,12.26,116.1,1.27,0.958,8.086
+Tomato,15.0,Black,Zaid,Rainfed,66.89,18.0,163.76,31.01,22.961,344.415
+Groundnut,8.97,Clay,Zaid,Rainfed,90.1,23.6,221.08,1.81,1.727,15.491
+Soybean,2.07,Sandy,Kharif,Tubewell,146.74,28.76,41.47,1.49,1.371,2.838
+Tomato,4.21,Clay,Rabi,Sprinkler,67.94,22.69,232.09,28.04,26.541,111.738
+Cotton,17.01,Black,Kharif,Canal,60.55,26.94,206.94,2.23,2.232,37.966
+Cotton,16.26,Loamy,Kharif,Canal,101.94,26.58,88.86,2.47,2.043,33.219
+Tomato,9.39,Black,Zaid,Canal,79.34,25.84,73.62,23.47,25.997,244.112
+Rice,16.17,Alluvial,Kharif,Sprinkler,214.32,35.84,183.66,3.71,3.822,61.802
+Chickpea,14.11,Loamy,Whole Year,Rainfed,61.78,19.55,100.28,1.25,1.066,15.041
+Maize,10.56,Red,Kharif,Canal,99.31,29.18,89.0,3.15,3.538,37.361
+Banana,14.03,Laterite,Whole Year,Rainfed,166.72,34.13,140.68,43.93,39.191,549.85
+Pigeonpea,15.14,Loamy,Kharif,Drip,80.89,26.91,128.47,1.28,1.539,23.3
+Tomato,3.81,Clay,Kharif,Drip,69.35,25.64,236.7,26.89,26.319,100.275
+Banana,11.1,Black,Whole Year,Tubewell,250.52,26.52,256.13,40.37,37.758,419.114
+Cotton,14.97,Black,Kharif,Rainfed,72.24,28.66,233.17,2.38,2.553,38.218
+Potato,14.25,Sandy,Rabi,Sprinkler,93.57,18.88,212.96,23.02,24.826,353.771
+Chickpea,9.85,Black,Rabi,Tubewell,44.22,20.74,84.3,1.39,1.417,13.957
+Pigeonpea,17.45,Sandy,Kharif,Canal,102.48,32.7,259.28,1.08,1.088,18.986
+Pigeonpea,7.86,Sandy,Kharif,Canal,110.33,28.01,180.84,1.19,1.193,9.377
+Cotton,7.44,Clay,Kharif,Tubewell,90.16,25.12,257.9,2.43,2.163,16.093
+Rice,7.95,Red,Kharif,Tubewell,154.2,32.92,173.16,4.13,3.806,30.258
+Soybean,12.19,Laterite,Kharif,Tubewell,117.57,29.36,85.04,1.88,1.634,19.918
+Groundnut,9.04,Alluvial,Kharif,Sprinkler,112.1,26.33,227.35,2.31,1.679,15.178
+Mustard,8.86,Black,Rabi,Canal,51.68,13.2,175.34,1.67,1.616,14.318
+Soybean,14.01,Sandy,Kharif,Canal,85.28,24.77,206.17,1.41,1.484,20.791
+Potato,13.3,Alluvial,Rabi,Canal,54.76,17.19,61.3,23.29,24.0,319.2
+Chickpea,7.21,Alluvial,Rabi,Sprinkler,37.72,22.44,248.22,1.31,1.42,10.238
+Onion,17.01,Clay,Kharif,Sprinkler,58.23,20.4,168.24,19.94,18.054,307.099
+Chickpea,11.47,Sandy,Rabi,Drip,49.49,16.03,85.23,1.53,1.405,16.115
+Maize,17.89,Red,Kharif,Canal,120.24,28.89,181.02,3.58,3.847,68.823
+Banana,17.06,Clay,Zaid,Drip,154.5,24.19,216.97,33.6,29.768,507.842
+Onion,6.45,Laterite,Kharif,Rainfed,59.76,13.43,201.95,24.13,16.808,108.412
+Groundnut,16.81,Black,Kharif,Canal,55.93,30.96,86.61,2.19,1.864,31.334
+Cotton,6.72,Loamy,Kharif,Sprinkler,63.34,28.23,158.49,1.98,2.049,13.769
+Potato,15.0,Laterite,Rabi,Tubewell,87.7,19.05,220.94,26.37,26.682,400.23
+Cotton,16.63,Red,Kharif,Sprinkler,95.24,33.07,57.01,2.15,2.036,33.859
+Onion,16.66,Sandy,Kharif,Tubewell,66.98,21.33,46.07,20.77,20.74,345.528
+Mustard,3.45,Black,Rabi,Drip,75.55,15.29,227.63,1.53,1.461,5.04
+Maize,8.3,Clay,Rabi,Tubewell,111.81,20.49,169.9,4.12,3.586,29.764
+Chickpea,5.65,Clay,Rabi,Sprinkler,59.35,24.25,169.57,1.46,1.373,7.757
+Groundnut,17.57,Loamy,Zaid,Sprinkler,36.1,31.16,129.68,2.24,1.97,34.613
+Groundnut,12.97,Laterite,Kharif,Canal,38.24,29.78,187.6,1.83,1.576,20.441
+Onion,11.75,Alluvial,Kharif,Canal,60.9,24.94,180.27,23.13,24.309,285.631
+Groundnut,14.25,Sandy,Whole Year,Drip,76.46,26.41,92.78,2.07,1.929,27.488
+Cotton,5.59,Clay,Kharif,Canal,45.68,31.49,191.17,1.94,1.619,9.05
+Chickpea,2.07,Sandy,Rabi,Tubewell,33.98,21.71,99.99,1.56,1.246,2.579
+Groundnut,16.51,Alluvial,Zaid,Tubewell,125.05,23.21,67.3,1.85,1.404,23.18
+Tomato,11.9,Clay,Rabi,Canal,91.08,21.49,128.06,29.22,26.707,317.813
+Potato,1.28,Clay,Whole Year,Canal,62.85,22.35,108.33,27.9,21.327,27.299
+Banana,7.62,Red,Whole Year,Tubewell,247.08,29.61,110.87,38.94,32.147,244.96
+Groundnut,4.43,Loamy,Kharif,Tubewell,95.97,26.3,255.59,1.98,2.311,10.238
+Mustard,3.11,Black,Rabi,Drip,52.51,10.0,77.67,1.58,1.442,4.485
+Chickpea,8.32,Laterite,Rabi,Rainfed,61.85,19.16,70.15,1.14,1.038,8.636
+Cotton,1.98,Alluvial,Rabi,Sprinkler,88.57,34.86,42.26,1.92,1.492,2.954
+Tomato,10.75,Red,Zaid,Tubewell,95.78,28.32,95.4,23.36,23.923,257.172
+Maize,8.73,Red,Kharif,Rainfed,75.98,17.88,143.48,3.45,3.221,28.119
+Wheat,16.3,Clay,Rabi,Canal,62.37,23.04,117.31,4.21,4.184,68.199
+Wheat,14.86,Laterite,Rabi,Drip,87.65,17.68,213.85,3.49,3.57,53.05
+Maize,13.35,Red,Kharif,Rainfed,150.99,21.79,190.95,3.05,2.941,39.262
+Maize,13.15,Laterite,Zaid,Sprinkler,93.37,26.93,142.96,3.37,3.318,43.632
+Banana,12.05,Alluvial,Whole Year,Sprinkler,101.92,22.69,98.27,32.42,35.371,426.221
+Soybean,12.64,Alluvial,Kharif,Tubewell,118.63,22.35,190.62,1.46,1.418,17.924
+Cotton,3.01,Loamy,Kharif,Canal,96.73,28.26,66.85,2.54,2.133,6.42
+Onion,3.19,Clay,Rabi,Tubewell,57.33,21.27,257.55,23.22,23.31,74.359
+Chickpea,14.92,Laterite,Rabi,Sprinkler,70.06,17.69,172.58,1.41,1.296,19.336
+Cotton,2.57,Clay,Kharif,Tubewell,106.18,28.97,183.58,2.07,1.9,4.883
+Sugarcane,8.19,Clay,Zaid,Canal,242.24,28.24,137.34,78.35,59.165,484.561
+Sugarcane,14.14,Red,Whole Year,Drip,149.37,31.66,71.54,80.11,75.297,1064.7
+Tomato,9.27,Red,Zaid,Sprinkler,52.85,17.09,259.48,29.43,26.269,243.514
+Wheat,5.67,Sandy,Rabi,Sprinkler,114.19,15.66,222.34,4.05,3.334,18.904
+Mustard,16.99,Black,Rabi,Tubewell,84.49,15.06,145.56,1.41,1.293,21.968
+Sugarcane,4.22,Red,Whole Year,Canal,135.71,28.52,176.39,86.94,81.296,343.069
+Rice,11.26,Sandy,Kharif,Drip,254.3,31.58,157.38,4.64,4.169,46.943
+Banana,7.8,Alluvial,Whole Year,Tubewell,226.84,26.82,252.55,37.39,40.183,313.427
+Wheat,1.72,Red,Rabi,Canal,83.38,26.19,193.82,3.36,3.311,5.695
+Cotton,12.34,Loamy,Kharif,Drip,34.54,29.15,240.64,2.4,2.12,26.161
+Tomato,4.75,Sandy,Kharif,Sprinkler,101.83,23.83,234.03,28.33,28.574,135.727
+Cotton,7.95,Black,Kharif,Drip,102.46,28.87,150.77,2.21,2.546,20.241
+Pigeonpea,8.22,Sandy,Kharif,Sprinkler,111.56,27.56,161.63,1.39,1.04,8.549
+Pigeonpea,1.28,Alluvial,Kharif,Canal,45.74,25.5,235.33,1.36,1.157,1.481
+Cotton,12.98,Clay,Kharif,Rainfed,91.14,26.97,194.5,2.37,2.002,25.986
+Potato,15.25,Clay,Rabi,Drip,92.95,16.8,141.54,25.6,24.042,366.641
+Mustard,17.49,Alluvial,Rabi,Canal,53.2,16.91,43.29,1.75,1.776,31.062
+Banana,8.44,Alluvial,Whole Year,Canal,214.05,29.52,114.41,41.36,41.256,348.201
+Mustard,4.36,Red,Rabi,Sprinkler,59.04,15.71,224.5,1.41,1.383,6.03
+Onion,16.96,Clay,Rabi,Tubewell,35.55,24.19,64.71,21.21,18.074,306.535
+Pigeonpea,3.86,Loamy,Kharif,Rainfed,84.72,30.54,242.69,1.33,1.35,5.211
+Maize,3.54,Sandy,Kharif,Canal,137.51,21.21,76.53,3.88,3.148,11.144
+Onion,13.17,Laterite,Rabi,Tubewell,35.72,23.23,67.37,20.62,18.449,242.973
+Potato,10.16,Loamy,Rabi,Drip,83.19,23.7,231.25,27.24,28.528,289.844
+Rice,5.38,Laterite,Kharif,Rainfed,230.51,24.81,108.45,3.94,3.429,18.448
+Maize,4.51,Loamy,Kharif,Tubewell,110.35,23.81,182.94,4.14,4.223,19.046
+Chickpea,5.18,Alluvial,Rabi,Drip,49.45,13.05,191.09,1.36,1.556,8.06
+Onion,4.37,Laterite,Kharif,Rainfed,30.2,20.14,235.62,23.79,18.116,79.167
+Onion,12.36,Clay,Rabi,Rainfed,60.1,21.98,219.83,22.3,20.134,248.856
+Sugarcane,6.64,Clay,Whole Year,Canal,181.77,32.65,209.09,75.43,67.006,444.92
+Tomato,11.27,Alluvial,Rabi,Rainfed,105.15,25.17,115.76,27.22,27.08,305.192
+Sugarcane,3.25,Sandy,Whole Year,Canal,160.22,28.67,146.58,73.0,77.969,253.399
+Mustard,5.02,Loamy,Rabi,Drip,77.92,12.5,161.09,1.32,1.324,6.646
+Mustard,6.71,Clay,Rabi,Drip,59.73,14.81,96.02,1.66,1.536,10.307
+Cotton,14.64,Clay,Whole Year,Rainfed,117.9,31.07,182.86,1.98,1.43,20.935
+Tomato,13.3,Sandy,Kharif,Tubewell,73.47,26.49,180.52,23.15,24.051,319.878
+Tomato,2.51,Clay,Kharif,Sprinkler,44.8,25.62,214.5,29.54,24.789,62.22
+Tomato,9.72,Black,Kharif,Rainfed,42.54,22.72,130.84,27.0,21.645,210.389
+Cotton,15.45,Laterite,Kharif,Rainfed,103.78,30.89,82.91,2.08,1.705,26.342
+Mustard,7.7,Loamy,Rabi,Rainfed,33.39,15.36,242.27,1.43,1.427,10.988
+Banana,5.04,Loamy,Whole Year,Tubewell,227.88,34.34,178.09,32.96,36.85,185.724
+Wheat,0.56,Laterite,Rabi,Rainfed,101.17,18.62,58.09,4.05,3.289,1.842
+Onion,8.36,Alluvial,Kharif,Tubewell,40.37,24.58,258.22,21.39,20.822,174.072
+Banana,2.43,Black,Whole Year,Rainfed,194.97,24.85,158.19,34.53,30.162,73.294
+Mustard,6.89,Sandy,Rabi,Canal,33.42,17.24,97.46,1.71,1.617,11.141
+Potato,16.83,Red,Rabi,Canal,86.83,13.01,238.24,23.96,22.397,376.942
+Onion,10.45,Black,Rabi,Rainfed,69.83,25.89,156.89,19.61,19.188,200.515
+Tomato,4.95,Clay,Rabi,Tubewell,83.84,27.61,116.91,22.72,22.62,111.969
+Cotton,17.0,Loamy,Kharif,Canal,53.3,38.34,129.81,2.09,1.822,30.974
+Chickpea,2.03,Loamy,Rabi,Drip,48.52,25.19,189.22,1.4,1.507,3.059
+Pigeonpea,1.8,Black,Kharif,Canal,78.85,29.81,71.03,1.18,1.115,2.007
+Onion,8.81,Laterite,Kharif,Tubewell,63.62,20.65,107.41,21.13,18.89,166.421
+Groundnut,3.76,Loamy,Zaid,Rainfed,57.52,40.26,91.82,2.1,1.552,5.836
+Wheat,4.89,Clay,Rabi,Rainfed,82.95,18.12,50.6,3.79,3.739,18.284
+Groundnut,17.61,Alluvial,Kharif,Rainfed,86.53,29.47,107.18,1.9,1.615,28.44
+Sugarcane,14.96,Loamy,Whole Year,Drip,219.61,27.51,213.49,69.96,82.271,1230.774
+Potato,6.79,Sandy,Rabi,Drip,77.89,20.11,174.4,22.26,29.553,200.665
+Chickpea,13.04,Sandy,Rabi,Tubewell,60.07,17.69,158.96,1.23,1.332,17.369
+Chickpea,5.97,Alluvial,Rabi,Drip,74.35,15.42,124.99,1.49,1.321,7.886
+Tomato,8.41,Black,Zaid,Canal,109.39,31.09,149.51,30.35,22.771,191.504
+Rice,1.82,Clay,Kharif,Canal,209.15,28.35,205.91,4.02,4.724,8.598
+Wheat,4.69,Loamy,Rabi,Sprinkler,114.42,19.56,109.64,4.03,3.844,18.028
+Onion,4.23,Loamy,Kharif,Rainfed,64.14,27.97,230.92,23.76,19.947,84.376
+Soybean,8.13,Alluvial,Kharif,Sprinkler,86.53,25.67,97.39,1.54,1.455,11.829
+Onion,10.23,Sandy,Kharif,Sprinkler,75.0,25.3,191.79,18.0,17.656,180.621
+Soybean,11.13,Laterite,Kharif,Sprinkler,119.93,28.4,65.81,1.87,1.607,17.886
+Sugarcane,17.37,Black,Whole Year,Sprinkler,184.51,29.46,58.41,76.31,79.975,1389.166
+Tomato,2.04,Red,Rabi,Rainfed,92.48,26.19,256.14,26.55,29.177,59.521
+Mustard,13.97,Loamy,Rabi,Tubewell,56.29,12.5,160.14,1.39,1.418,19.809
+Chickpea,13.23,Red,Rabi,Sprinkler,49.45,20.02,173.02,1.56,1.504,19.898
+Soybean,9.1,Laterite,Kharif,Drip,121.27,20.91,259.5,1.41,1.519,13.823
+Onion,11.76,Red,Rabi,Tubewell,61.72,23.76,106.45,22.27,20.769,244.243
+Wheat,8.88,Clay,Rabi,Tubewell,55.13,10.74,256.91,3.61,3.743,33.238
+Cotton,10.8,Alluvial,Kharif,Drip,83.86,32.43,194.99,2.12,2.488,26.87
+Wheat,16.01,Clay,Rabi,Canal,90.06,16.85,132.43,4.47,4.339,69.467
+Mustard,13.84,Black,Rabi,Rainfed,60.56,19.03,232.64,1.56,1.492,20.649
+Wheat,4.95,Clay,Rabi,Canal,59.39,18.4,224.17,4.21,4.56,22.572
+Chickpea,2.81,Loamy,Rabi,Sprinkler,40.99,17.91,116.79,1.26,1.592,4.474
+Mustard,17.4,Clay,Rabi,Tubewell,66.61,22.18,76.52,1.53,1.221,21.245
+Chickpea,15.41,Laterite,Rabi,Canal,70.75,14.45,98.08,1.13,0.997,15.364
+Onion,0.72,Alluvial,Rabi,Tubewell,20.0,20.24,178.02,21.25,18.801,13.537
+Groundnut,8.96,Sandy,Zaid,Drip,71.67,27.88,232.72,2.03,2.491,22.319
+Cotton,3.1,Loamy,Kharif,Drip,111.24,33.94,191.51,2.54,2.293,7.108
+Potato,3.94,Black,Rabi,Sprinkler,47.75,23.66,131.44,23.85,20.072,79.084
+Mustard,8.39,Laterite,Rabi,Drip,47.02,21.51,134.28,1.72,1.452,12.182
+Soybean,0.75,Sandy,Rabi,Drip,79.19,27.93,55.75,1.57,1.294,0.971
+Groundnut,2.1,Black,Kharif,Canal,74.64,33.4,46.13,1.7,1.465,3.077
+Soybean,10.6,Loamy,Kharif,Tubewell,122.31,31.73,139.29,1.86,1.743,18.476
+Onion,7.16,Clay,Zaid,Tubewell,60.89,23.67,46.9,23.96,16.817,120.41
+Wheat,4.91,Alluvial,Rabi,Rainfed,87.32,19.41,169.11,3.9,4.207,20.656
+Potato,7.55,Black,Rabi,Drip,97.73,13.26,117.95,27.03,21.892,165.285
+Groundnut,12.03,Red,Zaid,Drip,75.67,29.82,62.16,2.3,2.452,29.498
+Rice,12.7,Clay,Kharif,Sprinkler,271.62,24.63,139.41,3.8,4.193,53.251
+Maize,10.7,Black,Kharif,Rainfed,90.66,21.76,150.08,3.05,2.919,31.233
+Cotton,1.32,Black,Kharif,Sprinkler,93.45,28.52,177.92,1.85,2.349,3.101
+Potato,1.23,Laterite,Rabi,Canal,62.66,16.12,111.29,23.62,23.282,28.637
+Onion,15.83,Alluvial,Kharif,Tubewell,79.69,23.78,64.52,20.86,19.379,306.77
+Chickpea,5.31,Red,Rabi,Tubewell,42.36,19.66,243.44,1.36,1.425,7.567
+Rice,10.6,Laterite,Kharif,Canal,320.0,30.35,218.65,4.12,3.674,38.944
+Tomato,11.14,Laterite,Kharif,Tubewell,187.98,26.9,150.71,26.73,22.454,250.138
+Rice,8.87,Alluvial,Kharif,Rainfed,173.96,27.43,222.44,4.91,4.604,40.837
+Potato,16.68,Black,Rabi,Canal,52.52,18.33,63.88,23.26,21.472,358.153
+Pigeonpea,13.1,Sandy,Kharif,Canal,73.6,31.67,181.55,1.07,1.116,14.62
+Banana,4.15,Laterite,Whole Year,Tubewell,128.05,25.28,240.09,42.61,40.982,170.075
+Tomato,14.09,Black,Zaid,Canal,118.72,22.68,202.14,24.76,23.415,329.917
+Soybean,7.46,Loamy,Kharif,Drip,81.09,20.5,50.98,1.55,1.434,10.698
+Mustard,8.68,Black,Rabi,Drip,43.51,15.8,235.14,1.59,1.563,13.567
+Chickpea,7.52,Alluvial,Rabi,Sprinkler,30.69,17.61,232.78,1.19,1.33,10.002
+Potato,3.51,Laterite,Rabi,Sprinkler,60.89,19.41,175.67,23.27,25.809,90.59
+Mustard,15.9,Alluvial,Whole Year,Sprinkler,20.0,17.51,237.97,1.4,1.371,21.799
+Groundnut,5.05,Loamy,Zaid,Rainfed,79.11,26.98,88.46,1.73,1.972,9.959
+Sugarcane,1.28,Red,Rabi,Canal,102.69,29.67,217.63,88.44,68.597,87.804
+Chickpea,14.16,Alluvial,Rabi,Drip,52.58,11.57,104.4,1.22,1.248,17.672
+Pigeonpea,6.93,Laterite,Kharif,Tubewell,85.83,31.58,46.93,1.23,0.974,6.75
+Pigeonpea,8.98,Black,Kharif,Canal,112.94,27.46,173.43,1.18,1.295,11.629
+Mustard,17.01,Clay,Rabi,Tubewell,37.32,10.0,77.25,1.76,1.356,23.066
+Sugarcane,14.63,Loamy,Whole Year,Canal,161.16,30.56,164.45,89.57,93.058,1361.439
+Pigeonpea,13.68,Laterite,Kharif,Sprinkler,134.73,24.7,179.23,1.34,1.209,16.539
+Cotton,10.36,Black,Kharif,Sprinkler,101.35,26.76,117.86,2.04,2.179,22.574
+Rice,4.43,Alluvial,Kharif,Drip,179.98,25.64,130.72,4.08,4.522,20.032
+Rice,10.99,Alluvial,Kharif,Rainfed,174.92,24.78,197.08,4.83,4.59,50.444
+Cotton,4.11,Black,Kharif,Sprinkler,102.92,29.18,44.4,2.47,2.315,9.515
+Cotton,12.04,Red,Kharif,Rainfed,90.87,41.64,48.69,2.54,1.935,23.297
+Cotton,17.61,Loamy,Kharif,Canal,94.03,29.75,202.66,2.43,2.201,38.76
+Banana,9.95,Red,Whole Year,Canal,108.13,32.58,206.75,43.07,37.593,374.05
+Mustard,1.8,Sandy,Rabi,Rainfed,60.38,19.51,200.53,1.44,1.541,2.774
+Pigeonpea,8.57,Sandy,Kharif,Drip,122.96,23.62,248.13,1.08,1.043,8.939
+Sugarcane,11.82,Loamy,Whole Year,Tubewell,170.88,26.07,214.07,73.63,79.209,936.25
+Mustard,3.48,Laterite,Rabi,Rainfed,37.66,20.87,95.75,1.71,1.248,4.343
+Maize,6.59,Sandy,Kharif,Drip,87.43,24.86,43.66,3.71,3.639,23.981
+Rice,6.78,Red,Rabi,Sprinkler,242.4,30.63,110.66,4.69,4.058,27.513
+Sugarcane,13.77,Loamy,Whole Year,Rainfed,124.83,26.33,224.7,66.55,71.408,983.288
+Pigeonpea,12.58,Black,Kharif,Drip,43.56,28.05,156.5,1.27,1.33,16.731
+Potato,7.41,Black,Rabi,Drip,60.34,13.72,185.99,24.27,23.126,171.364
+Tomato,1.21,Alluvial,Zaid,Sprinkler,81.57,26.14,183.38,27.0,31.482,38.093
+Tomato,13.32,Loamy,Rabi,Canal,92.52,24.46,77.59,27.01,29.645,394.871
+Potato,13.04,Black,Rabi,Sprinkler,66.67,15.11,152.9,22.42,21.57,281.273
+Groundnut,0.63,Sandy,Zaid,Tubewell,54.05,20.89,99.13,2.15,1.916,1.207
+Potato,9.62,Clay,Rabi,Canal,47.33,16.79,187.21,24.87,24.108,231.919
+Rice,4.92,Laterite,Kharif,Tubewell,279.55,32.11,218.06,3.79,3.756,18.48
+Tomato,7.63,Laterite,Kharif,Canal,30.09,26.47,122.29,27.3,22.045,168.203
+Groundnut,15.41,Laterite,Kharif,Drip,72.27,33.29,233.12,2.12,2.049,31.575
+Chickpea,10.33,Laterite,Rabi,Rainfed,45.98,23.53,163.17,1.2,1.102,11.384
+Banana,9.13,Alluvial,Whole Year,Canal,117.44,21.84,63.8,43.72,35.457,323.722
+Sugarcane,0.78,Sandy,Whole Year,Rainfed,107.59,30.14,134.98,76.44,72.75,56.745
+Sugarcane,11.75,Black,Whole Year,Sprinkler,133.09,28.98,135.56,73.89,87.671,1030.134
+Pigeonpea,13.47,Alluvial,Kharif,Sprinkler,98.25,24.54,169.96,1.43,1.249,16.824
+Soybean,1.9,Black,Kharif,Sprinkler,110.33,23.23,226.49,1.61,1.79,3.401
+Tomato,16.11,Red,Rabi,Drip,111.88,22.19,95.69,27.69,29.866,481.141
+Chickpea,10.18,Sandy,Rabi,Canal,47.6,27.01,222.25,1.31,1.149,11.697
+Onion,2.87,Loamy,Rabi,Canal,90.46,14.92,97.62,19.85,17.299,49.648
+Soybean,3.09,Alluvial,Zaid,Canal,54.34,28.3,88.44,1.39,1.166,3.603
+Pigeonpea,1.7,Alluvial,Kharif,Canal,98.05,31.86,200.3,1.19,1.132,1.924
+Mustard,14.08,Loamy,Rabi,Drip,47.31,17.9,93.03,1.55,1.757,24.739
+Wheat,1.76,Red,Zaid,Canal,53.49,15.26,131.28,3.81,2.643,4.652
+Wheat,13.61,Alluvial,Rabi,Sprinkler,69.92,16.43,126.43,3.45,4.042,55.012
+Sugarcane,2.86,Loamy,Whole Year,Drip,131.02,33.47,41.74,85.9,73.401,209.927
+Cotton,17.66,Red,Kharif,Drip,81.59,27.46,121.26,2.13,2.253,39.788
+Mustard,2.08,Sandy,Rabi,Canal,54.27,18.79,140.37,1.62,1.663,3.459
+Pigeonpea,13.33,Clay,Kharif,Canal,49.19,24.64,202.44,1.31,1.189,15.849
+Banana,1.68,Black,Whole Year,Drip,175.46,30.75,207.16,43.81,44.565,74.869
+Mustard,14.77,Alluvial,Rabi,Canal,59.64,18.06,234.32,1.79,1.863,27.517
+Sugarcane,9.13,Clay,Whole Year,Drip,186.84,31.08,250.85,79.4,77.444,707.064
+Rice,15.79,Clay,Kharif,Sprinkler,196.15,25.15,230.71,4.17,4.95,78.16
+Banana,1.48,Red,Whole Year,Tubewell,146.35,28.67,122.38,33.1,32.432,47.999
+Pigeonpea,14.57,Black,Kharif,Canal,100.21,32.53,46.52,1.11,1.148,16.726
+Banana,12.43,Laterite,Whole Year,Tubewell,125.0,35.36,90.16,42.04,38.092,473.484
+Soybean,15.53,Red,Kharif,Tubewell,64.38,20.0,93.48,1.49,1.337,20.764
+Potato,10.63,Sandy,Rabi,Rainfed,89.65,16.68,165.51,28.24,23.875,253.791
+Sugarcane,17.43,Clay,Whole Year,Rainfed,144.29,27.85,230.89,88.01,73.788,1286.125
+Groundnut,15.98,Sandy,Rabi,Drip,92.85,26.24,156.77,1.88,1.893,30.25
+Pigeonpea,14.04,Laterite,Kharif,Rainfed,78.91,30.81,84.26,1.34,1.035,14.531
+Groundnut,13.9,Laterite,Kharif,Canal,76.5,24.19,210.28,1.69,1.659,23.06
+Soybean,16.0,Sandy,Rabi,Sprinkler,105.4,27.93,90.17,1.47,1.163,18.608
+Maize,16.09,Alluvial,Zaid,Drip,115.63,25.32,155.34,3.81,4.293,69.074
+Maize,14.1,Sandy,Zaid,Drip,154.8,24.29,197.5,3.29,3.26,45.966
+Banana,13.04,Laterite,Kharif,Tubewell,188.12,20.18,175.99,38.85,31.699,413.355
+Onion,9.07,Loamy,Kharif,Drip,48.11,25.51,103.74,18.94,21.538,195.35
+Soybean,13.76,Red,Kharif,Canal,74.5,29.93,239.0,1.46,1.402,19.292
+Banana,15.14,Black,Whole Year,Drip,175.84,21.39,48.64,39.59,32.84,497.198
+Maize,2.25,Alluvial,Rabi,Canal,93.58,31.22,80.93,3.23,3.286,7.394
+Sugarcane,13.87,Red,Whole Year,Sprinkler,193.03,29.89,237.89,83.53,78.46,1088.24
+Wheat,5.04,Sandy,Rabi,Drip,67.89,10.23,251.1,3.42,3.463,17.454
+Mustard,17.18,Black,Rabi,Drip,71.93,16.88,60.23,1.78,1.437,24.688
+Pigeonpea,5.48,Black,Kharif,Canal,160.57,32.31,40.7,1.36,1.02,5.59
+Sugarcane,0.72,Loamy,Whole Year,Rainfed,93.42,32.43,155.65,67.44,65.919,47.462
+Mustard,8.13,Black,Rabi,Tubewell,39.14,14.31,59.48,1.69,1.458,11.854
+Banana,10.21,Loamy,Whole Year,Sprinkler,133.81,29.93,181.1,43.93,45.284,462.35
+Soybean,11.69,Red,Kharif,Canal,120.72,31.28,170.8,1.66,1.443,16.869
+Cotton,8.95,Sandy,Rabi,Canal,85.92,29.21,99.31,2.31,1.707,15.278
+Maize,10.32,Laterite,Zaid,Rainfed,88.02,22.73,154.32,3.95,3.441,35.511
+Pigeonpea,16.11,Black,Kharif,Sprinkler,94.22,29.31,249.27,1.08,1.327,21.378
+Potato,8.38,Alluvial,Rabi,Rainfed,109.91,20.45,116.77,25.99,22.564,189.086
+Rice,4.13,Sandy,Kharif,Rainfed,128.73,28.39,77.1,4.55,3.495,14.434
+Pigeonpea,10.61,Loamy,Kharif,Tubewell,82.1,27.52,248.78,1.05,1.346,14.281
+Sugarcane,2.58,Alluvial,Whole Year,Canal,119.64,27.59,65.81,78.42,80.532,207.773
+Maize,1.84,Red,Rabi,Sprinkler,60.0,22.28,169.9,3.56,3.819,7.027
+Wheat,12.67,Clay,Rabi,Canal,31.72,15.04,256.48,4.39,3.884,49.21
+Tomato,10.74,Loamy,Zaid,Canal,71.44,23.14,238.13,31.02,30.981,332.736
+Onion,13.33,Laterite,Rabi,Rainfed,65.95,23.76,92.69,18.23,16.402,218.639
+Onion,12.6,Alluvial,Kharif,Sprinkler,53.46,23.14,65.06,20.36,21.683,273.206
+Wheat,1.9,Clay,Rabi,Tubewell,91.5,17.91,57.57,4.04,4.191,7.963
+Onion,10.7,Loamy,Whole Year,Canal,66.38,22.72,117.73,22.03,19.674,210.512
+Sugarcane,10.15,Red,Whole Year,Drip,150.52,31.14,239.79,67.34,76.37,775.156
+Wheat,17.81,Alluvial,Whole Year,Sprinkler,79.08,20.07,177.25,4.32,3.732,66.467
+Tomato,6.27,Alluvial,Zaid,Tubewell,69.24,24.16,135.71,28.26,27.147,170.212
+Mustard,1.31,Laterite,Rabi,Canal,40.79,15.62,48.4,1.47,1.209,1.584
+Onion,4.46,Red,Rabi,Canal,52.21,19.51,63.11,18.95,18.92,84.383
+Cotton,17.18,Black,Kharif,Drip,92.66,29.88,124.12,2.24,2.807,48.224
+Groundnut,7.29,Alluvial,Zaid,Canal,38.73,24.86,208.03,2.15,1.87,13.632
+Mustard,14.64,Red,Rabi,Drip,29.68,16.79,153.87,1.46,1.311,19.193
+Groundnut,17.48,Alluvial,Kharif,Canal,45.61,29.12,136.23,2.3,1.977,34.558
+Cotton,9.1,Laterite,Kharif,Rainfed,67.89,30.04,90.66,1.96,1.678,15.27
+Chickpea,17.43,Black,Rabi,Tubewell,64.67,15.88,167.94,1.5,1.322,23.042
+Soybean,9.74,Loamy,Kharif,Drip,93.5,30.51,120.41,1.8,1.895,18.457
+Wheat,10.97,Laterite,Rabi,Tubewell,39.4,22.1,234.52,4.27,3.639,39.92
+Potato,3.09,Red,Rabi,Drip,27.38,14.72,112.25,22.37,18.512,57.202
+Banana,5.21,Loamy,Whole Year,Tubewell,230.08,33.65,233.57,38.22,36.965,192.588
+Groundnut,10.16,Black,Kharif,Rainfed,81.4,23.65,74.84,2.23,1.732,17.597
+Soybean,6.73,Sandy,Kharif,Rainfed,129.26,32.19,101.22,1.59,1.349,9.079
+Chickpea,16.7,Clay,Rabi,Drip,74.59,14.71,70.49,1.44,1.267,21.159
+Onion,3.4,Black,Rabi,Canal,65.26,28.89,53.48,18.15,18.237,62.006
+Mustard,9.57,Alluvial,Rabi,Sprinkler,67.05,15.47,174.9,1.49,1.58,15.121
+Chickpea,13.81,Red,Rabi,Drip,45.23,14.9,126.86,1.19,1.24,17.124
+Cotton,14.74,Black,Kharif,Canal,84.66,25.88,184.47,2.43,2.527,37.248
+Chickpea,13.11,Sandy,Rabi,Canal,50.23,21.74,144.77,1.49,1.184,15.522
+Groundnut,17.88,Laterite,Kharif,Drip,78.62,33.8,251.44,2.23,2.106,37.655
+Rice,6.11,Black,Kharif,Drip,305.34,21.14,197.07,4.0,3.823,23.359
+Chickpea,16.35,Laterite,Rabi,Tubewell,53.41,20.0,88.68,1.47,1.357,22.187
+Potato,6.7,Black,Rabi,Rainfed,95.94,19.24,188.47,25.06,23.064,154.529
+Cotton,6.85,Red,Kharif,Sprinkler,84.12,30.85,169.67,2.0,2.11,14.453
+Onion,9.71,Loamy,Whole Year,Sprinkler,54.27,17.69,195.75,21.25,19.049,184.966
+Sugarcane,1.76,Loamy,Whole Year,Drip,216.78,21.53,69.87,73.36,71.454,125.759
+Pigeonpea,2.15,Alluvial,Kharif,Tubewell,46.29,22.62,151.34,1.2,0.994,2.137
+Onion,17.71,Loamy,Rabi,Rainfed,60.85,23.03,251.66,18.07,19.509,345.504
+Soybean,13.3,Sandy,Kharif,Canal,87.81,21.85,224.2,1.78,1.806,24.02
+Chickpea,6.74,Red,Rabi,Drip,41.11,19.62,137.92,1.15,1.243,8.378
+Cotton,16.08,Red,Kharif,Rainfed,67.32,37.49,108.0,2.26,1.741,27.995
+Rice,17.03,Loamy,Kharif,Rainfed,251.4,25.16,240.42,4.16,3.841,65.412
+Rice,10.46,Laterite,Kharif,Rainfed,153.32,23.58,237.11,4.91,4.005,41.892
+Chickpea,1.3,Red,Rabi,Canal,42.56,14.27,197.59,1.2,1.136,1.477
+Maize,8.39,Red,Kharif,Rainfed,145.62,23.4,114.76,3.42,2.887,24.222
+Wheat,10.96,Laterite,Rabi,Canal,84.5,23.43,173.0,3.5,2.987,32.738
+Banana,16.78,Alluvial,Whole Year,Sprinkler,113.81,22.65,199.56,32.1,33.705,565.57
+Maize,8.36,Clay,Rabi,Rainfed,120.09,23.54,157.63,3.61,3.151,26.342
+Tomato,11.56,Loamy,Zaid,Canal,76.53,26.36,175.81,28.01,30.817,356.245
+Mustard,3.19,Clay,Rabi,Rainfed,53.96,15.64,54.99,1.39,1.209,3.857
+Sugarcane,6.01,Laterite,Whole Year,Drip,192.59,25.33,118.4,67.51,71.664,430.701
+Sugarcane,15.8,Sandy,Whole Year,Sprinkler,168.73,31.2,74.11,81.77,80.56,1272.848
+Cotton,2.54,Red,Kharif,Rainfed,117.93,32.67,174.5,2.1,1.829,4.646
+Soybean,3.15,Red,Kharif,Sprinkler,113.78,29.34,168.54,1.82,1.55,4.883
+Chickpea,13.6,Laterite,Whole Year,Rainfed,58.66,17.92,173.36,1.32,1.02,13.872
+Mustard,16.65,Black,Rabi,Rainfed,61.7,17.05,75.37,1.33,1.234,20.546
+Pigeonpea,10.22,Loamy,Kharif,Sprinkler,93.13,25.32,87.73,1.11,1.33,13.593
+Soybean,7.79,Alluvial,Kharif,Drip,82.62,26.51,248.5,1.65,1.726,13.446
+Onion,8.97,Sandy,Rabi,Sprinkler,55.28,23.67,161.74,18.19,20.072,180.046
+Onion,11.33,Alluvial,Kharif,Tubewell,34.2,22.77,76.73,19.9,18.924,214.409
+Chickpea,2.21,Clay,Rabi,Canal,20.33,17.79,181.59,1.36,1.32,2.917
+Groundnut,15.88,Clay,Kharif,Rainfed,68.5,31.78,145.84,1.8,1.561,24.789
+Tomato,14.21,Sandy,Rabi,Sprinkler,86.61,24.14,177.18,24.52,29.566,420.133
+Groundnut,8.31,Sandy,Zaid,Sprinkler,93.22,30.85,183.74,2.12,2.152,17.883
+Potato,5.46,Laterite,Rabi,Rainfed,63.45,24.44,137.04,27.25,20.222,110.412
+Mustard,9.46,Clay,Rabi,Drip,32.24,18.58,186.38,1.79,1.567,14.824
+Mustard,5.74,Clay,Kharif,Drip,39.82,21.95,188.26,1.34,1.174,6.739
+Cotton,4.1,Loamy,Kharif,Sprinkler,114.77,27.02,65.5,2.12,1.982,8.126
+Soybean,17.34,Laterite,Kharif,Tubewell,86.46,27.0,81.32,1.8,1.615,28.004
+Groundnut,14.5,Black,Kharif,Rainfed,59.72,29.94,219.8,1.85,1.806,26.187
+Maize,15.94,Black,Kharif,Sprinkler,85.25,26.72,190.52,4.16,4.001,63.776
+Tomato,4.83,Laterite,Kharif,Sprinkler,34.43,27.5,145.12,25.13,20.877,100.836
+Groundnut,8.12,Red,Zaid,Sprinkler,64.95,29.56,149.7,1.75,2.058,16.711
+Soybean,9.27,Red,Kharif,Drip,145.7,27.43,231.51,1.67,1.678,15.555
+Banana,5.66,Laterite,Whole Year,Rainfed,203.26,32.38,95.1,40.97,35.806,202.662
+Groundnut,14.87,Black,Zaid,Drip,68.76,25.72,120.47,1.86,2.044,30.394
+Chickpea,4.95,Loamy,Rabi,Tubewell,51.15,19.63,167.65,1.51,1.592,7.88
+Wheat,8.58,Laterite,Rabi,Canal,81.6,17.09,147.77,3.61,3.691,31.669
+Soybean,15.51,Red,Kharif,Canal,47.53,23.64,139.35,1.48,1.195,18.534
+Onion,12.98,Alluvial,Kharif,Canal,27.37,25.09,149.28,17.66,16.902,219.388
+Pigeonpea,14.14,Clay,Kharif,Canal,73.04,23.58,187.92,1.39,1.301,18.396
+Sugarcane,10.85,Black,Whole Year,Drip,161.9,30.07,178.99,81.07,97.881,1062.009
+Groundnut,4.97,Black,Kharif,Canal,87.02,31.16,99.61,1.76,1.612,8.012
+Mustard,15.23,Sandy,Rabi,Sprinkler,67.69,20.5,141.94,1.39,1.573,23.957
+Pigeonpea,17.22,Loamy,Kharif,Rainfed,117.38,28.46,50.34,1.16,0.984,16.944
+Potato,4.94,Red,Rabi,Drip,96.13,13.99,255.78,25.33,23.653,116.846
+Tomato,2.66,Loamy,Rabi,Rainfed,105.42,25.49,102.5,23.91,23.003,61.188
+Onion,9.81,Laterite,Rabi,Sprinkler,70.03,26.47,189.14,20.72,20.235,198.505
+Cotton,16.84,Alluvial,Rabi,Canal,59.24,30.67,144.07,2.23,1.924,32.4
+Rice,13.19,Clay,Kharif,Sprinkler,207.62,30.93,82.1,3.65,4.144,54.659
+Wheat,1.39,Clay,Rabi,Canal,46.33,23.8,135.16,4.1,3.831,5.325
+Soybean,8.5,Alluvial,Kharif,Canal,102.77,30.53,93.61,1.68,1.363,11.585
+Onion,6.32,Laterite,Rabi,Rainfed,77.71,22.03,45.09,18.62,14.114,89.2
+Pigeonpea,14.83,Black,Kharif,Sprinkler,79.34,27.32,150.32,1.28,1.383,20.51
+Sugarcane,17.22,Loamy,Whole Year,Canal,165.39,20.74,181.52,80.75,79.846,1374.948
+Potato,17.45,Clay,Rabi,Drip,79.13,15.12,130.75,24.9,23.573,411.349
+Sugarcane,3.08,Alluvial,Whole Year,Tubewell,173.02,26.95,128.2,72.62,78.156,240.72
+Sugarcane,9.11,Red,Whole Year,Sprinkler,215.55,27.33,215.14,84.99,77.234,703.602
+Onion,15.78,Red,Rabi,Tubewell,49.36,23.53,46.39,23.54,20.014,315.821
+Sugarcane,14.35,Alluvial,Whole Year,Tubewell,228.12,29.62,168.5,84.34,85.939,1233.225
+Maize,3.52,Red,Kharif,Rainfed,141.76,26.76,210.65,3.94,3.193,11.239
+Mustard,5.99,Clay,Rabi,Sprinkler,51.53,25.14,255.87,1.34,1.378,8.254
+Chickpea,7.69,Black,Rabi,Sprinkler,46.89,13.2,191.03,1.13,1.417,10.897
+Rice,9.85,Clay,Kharif,Canal,199.97,32.42,191.76,4.23,4.878,48.048
+Maize,12.95,Laterite,Kharif,Rainfed,92.2,28.59,137.26,3.41,3.146,40.741
+Banana,6.36,Loamy,Rabi,Canal,188.52,30.65,129.04,36.25,33.49,212.996
+Potato,1.75,Alluvial,Zaid,Sprinkler,40.61,18.32,209.85,26.67,23.814,41.675
+Banana,6.44,Black,Whole Year,Tubewell,198.43,29.65,151.59,42.53,40.759,262.488
+Wheat,4.43,Clay,Rabi,Sprinkler,87.0,15.42,74.37,4.38,3.944,17.472
+Potato,1.61,Red,Rabi,Sprinkler,101.35,17.54,92.91,24.39,23.328,37.558
+Pigeonpea,8.63,Black,Kharif,Drip,52.12,22.9,227.12,1.37,1.423,12.28
+Onion,5.01,Loamy,Kharif,Canal,69.11,23.92,222.47,23.29,24.065,120.566
+Soybean,3.21,Red,Kharif,Rainfed,128.54,36.88,57.39,1.8,1.187,3.81
+Rice,9.59,Loamy,Kharif,Tubewell,169.38,28.88,124.24,4.07,4.712,45.188
+Onion,9.08,Loamy,Kharif,Sprinkler,53.47,26.45,70.56,22.54,22.578,205.008
+Potato,7.56,Laterite,Rabi,Canal,72.8,22.77,120.34,28.17,24.944,188.577
+Groundnut,8.59,Laterite,Zaid,Canal,79.14,27.02,250.64,1.81,1.995,17.137
+Banana,11.93,Clay,Whole Year,Drip,167.91,23.7,259.37,34.95,36.168,431.484
+Tomato,11.59,Clay,Kharif,Tubewell,118.78,25.3,154.38,28.78,26.236,304.075
+Wheat,5.02,Black,Rabi,Canal,42.27,10.06,231.85,4.02,3.467,17.404
+Cotton,9.82,Alluvial,Kharif,Tubewell,125.55,26.31,55.23,2.5,2.06,20.229
+Tomato,14.56,Loamy,Rabi,Tubewell,77.32,23.55,170.66,30.86,32.275,469.924
+Potato,1.29,Black,Rabi,Canal,79.31,19.73,117.22,27.87,25.399,32.765
+Onion,14.36,Clay,Kharif,Drip,62.96,19.15,113.16,21.49,19.482,279.762
+Sugarcane,4.39,Alluvial,Whole Year,Rainfed,130.37,25.43,108.81,78.74,73.863,324.259
+Soybean,6.78,Sandy,Kharif,Canal,100.94,26.06,216.94,1.41,1.571,10.651
+Cotton,12.28,Alluvial,Kharif,Rainfed,69.32,24.24,195.56,1.87,1.973,24.228
+Maize,13.43,Clay,Zaid,Rainfed,104.16,22.85,238.43,3.2,2.794,37.523
+Pigeonpea,15.76,Sandy,Kharif,Sprinkler,61.68,23.74,180.21,1.15,1.163,18.329
+Rice,13.82,Sandy,Kharif,Sprinkler,140.32,33.54,250.39,4.74,3.998,55.252
+Pigeonpea,4.15,Red,Kharif,Drip,117.29,23.69,161.47,1.19,1.269,5.266
+Soybean,16.86,Black,Kharif,Tubewell,119.86,27.06,142.75,1.39,1.738,29.303
+Maize,1.08,Sandy,Rabi,Sprinkler,84.07,24.44,123.81,4.1,3.788,4.091
+Maize,17.1,Black,Kharif,Tubewell,83.97,32.87,84.09,3.86,3.301,56.447
+Tomato,11.21,Clay,Kharif,Tubewell,94.04,26.68,67.9,25.37,22.706,254.534
+Pigeonpea,15.86,Sandy,Rabi,Sprinkler,20.0,28.25,140.87,1.11,0.791,12.545
+Soybean,15.45,Laterite,Zaid,Canal,75.24,30.63,168.67,1.63,1.251,19.328
+Potato,15.98,Clay,Rabi,Rainfed,49.38,21.89,195.06,21.09,20.632,329.699
+Banana,13.74,Alluvial,Whole Year,Canal,246.58,31.89,92.85,43.0,38.2,524.868
+Onion,11.92,Black,Rabi,Rainfed,72.18,19.76,141.32,18.76,16.952,202.068
+Potato,2.6,Black,Rabi,Drip,63.25,16.47,72.06,21.96,22.054,57.34
+Groundnut,13.59,Alluvial,Zaid,Tubewell,79.87,30.27,90.6,1.76,1.661,22.573
+Maize,3.63,Sandy,Rabi,Tubewell,139.63,26.12,175.88,3.47,3.223,11.699
+Rice,2.12,Black,Rabi,Rainfed,172.71,27.91,234.65,4.32,3.52,7.462
+Potato,3.72,Alluvial,Rabi,Canal,62.01,20.59,223.16,20.64,26.407,98.234
+Rice,5.63,Sandy,Whole Year,Tubewell,312.79,28.39,48.41,4.08,3.153,17.751
+Groundnut,17.0,Loamy,Kharif,Drip,65.93,32.79,53.65,1.79,1.91,32.47
+Tomato,17.71,Clay,Kharif,Canal,78.52,28.49,97.72,22.74,23.665,419.107
+Mustard,6.77,Red,Rabi,Sprinkler,34.2,15.57,146.12,1.75,1.473,9.972
+Mustard,15.22,Clay,Kharif,Rainfed,92.62,19.24,100.91,1.58,0.97,14.763
+Cotton,4.59,Loamy,Kharif,Tubewell,86.2,25.21,138.85,2.28,2.078,9.538
+Wheat,14.1,Sandy,Rabi,Drip,51.76,20.46,139.46,4.51,4.27,60.207
+Soybean,13.04,Loamy,Kharif,Tubewell,109.32,28.69,224.48,1.49,1.799,23.459
+Wheat,11.94,Clay,Rabi,Canal,77.43,16.27,209.95,4.13,4.872,58.172
+Banana,3.99,Loamy,Whole Year,Canal,40.33,34.81,232.62,34.62,29.432,117.434
+Maize,7.52,Red,Rabi,Rainfed,73.3,25.25,213.35,3.07,3.398,25.553
+Potato,5.92,Red,Rabi,Canal,100.29,19.66,203.39,23.69,21.661,128.233
+Banana,15.52,Alluvial,Whole Year,Canal,152.71,27.89,243.06,44.05,44.221,686.31
+Pigeonpea,3.63,Black,Kharif,Tubewell,67.75,29.82,125.02,1.44,1.399,5.078
+Potato,11.89,Clay,Rabi,Rainfed,87.82,24.06,86.43,21.12,16.396,194.948
+Mustard,0.61,Sandy,Rabi,Tubewell,58.97,15.23,188.34,1.67,1.852,1.13
+Onion,2.49,Alluvial,Rabi,Drip,40.86,29.44,220.04,18.52,19.523,48.612
+Mustard,4.61,Loamy,Rabi,Rainfed,71.17,14.52,212.01,1.43,1.303,6.007
+Rice,6.56,Sandy,Rabi,Canal,236.47,31.78,67.5,3.94,3.085,20.238
+Pigeonpea,5.27,Sandy,Kharif,Canal,56.82,30.24,197.58,1.07,0.984,5.186
+Tomato,8.47,Sandy,Rabi,Sprinkler,96.43,29.46,136.8,29.66,26.572,225.065
+Banana,15.21,Red,Whole Year,Canal,134.82,32.5,104.83,38.38,31.772,483.252
+Soybean,10.63,Alluvial,Whole Year,Rainfed,75.27,24.67,210.31,1.87,1.449,15.403
+Sugarcane,1.35,Red,Whole Year,Canal,106.52,32.04,50.48,87.9,75.425,101.824
+Rice,12.07,Alluvial,Kharif,Sprinkler,206.42,25.45,157.84,3.98,4.739,57.2
+Wheat,6.52,Laterite,Rabi,Canal,60.2,18.5,216.14,4.43,4.159,27.117
+Pigeonpea,10.22,Clay,Kharif,Rainfed,59.75,28.22,116.47,1.1,0.972,9.934
+Groundnut,3.66,Sandy,Rabi,Sprinkler,81.83,28.87,183.0,1.85,1.877,6.87
+Onion,2.86,Laterite,Rabi,Canal,58.69,22.11,183.93,17.68,19.347,55.332
+Sugarcane,7.63,Loamy,Whole Year,Canal,132.8,30.42,211.11,67.69,75.847,578.713
+Cotton,17.53,Loamy,Kharif,Canal,124.11,25.32,114.01,2.44,1.98,34.709
+Pigeonpea,6.56,Laterite,Kharif,Sprinkler,86.1,28.96,58.81,1.12,1.083,7.104
+Potato,15.59,Loamy,Rabi,Tubewell,70.35,17.38,246.25,21.9,26.151,407.694
+Cotton,15.07,Clay,Kharif,Sprinkler,86.13,24.8,58.17,1.89,1.897,28.588
+Onion,13.47,Clay,Rabi,Sprinkler,43.92,21.17,151.6,22.24,20.047,270.033
+Soybean,15.49,Clay,Kharif,Rainfed,84.88,29.58,233.67,1.71,1.499,23.22
+Chickpea,8.67,Alluvial,Rabi,Drip,34.95,18.61,64.45,1.49,1.505,13.048
+Groundnut,15.83,Sandy,Kharif,Tubewell,48.23,27.54,161.53,1.95,2.046,32.388
+Cotton,1.58,Black,Kharif,Rainfed,97.55,29.49,230.34,1.91,2.175,3.436
+Rice,9.04,Laterite,Zaid,Tubewell,225.96,29.72,70.32,3.81,3.037,27.454
+Onion,1.29,Laterite,Kharif,Tubewell,57.06,23.76,232.39,21.22,19.45,25.09
+Onion,14.56,Red,Rabi,Rainfed,81.42,26.3,205.53,20.42,16.611,241.856
+Maize,4.61,Laterite,Zaid,Sprinkler,133.42,24.24,191.7,3.83,3.888,17.924
+Soybean,4.3,Sandy,Kharif,Drip,62.25,28.21,200.89,1.9,1.709,7.349
+Tomato,5.01,Red,Rabi,Tubewell,78.84,31.05,155.39,28.01,25.205,126.277
+Banana,17.69,Black,Whole Year,Sprinkler,176.82,27.66,167.86,39.91,40.923,723.928
+Groundnut,10.99,Laterite,Kharif,Canal,107.66,24.47,42.08,2.24,1.762,19.364
+Onion,7.18,Clay,Rabi,Canal,49.07,20.18,68.4,21.69,19.592,140.671
+Soybean,12.58,Red,Kharif,Canal,137.7,31.05,241.18,1.89,1.534,19.298
+Groundnut,7.39,Red,Kharif,Tubewell,57.37,31.0,257.61,1.85,1.943,14.359
+Tomato,6.15,Alluvial,Rabi,Canal,69.41,27.46,174.54,29.9,29.933,184.088
+Mustard,7.73,Black,Rabi,Drip,77.45,23.13,65.01,1.58,1.283,9.918
+Wheat,16.1,Red,Rabi,Sprinkler,75.06,15.62,58.41,3.45,3.426,55.159
+Onion,2.82,Laterite,Kharif,Sprinkler,78.12,20.49,166.99,21.01,20.613,58.129
+Mustard,2.33,Sandy,Rabi,Drip,37.54,11.57,141.68,1.66,1.665,3.879
+Pigeonpea,10.33,Clay,Kharif,Canal,108.83,19.9,124.05,1.32,1.013,10.464
+Sugarcane,7.65,Laterite,Zaid,Rainfed,179.99,36.87,189.94,74.7,54.606,417.736
+Wheat,7.5,Red,Rabi,Drip,35.07,10.68,242.78,3.31,2.938,22.035
+Wheat,10.35,Clay,Rabi,Rainfed,56.26,13.34,218.62,3.72,3.441,35.614
+Potato,17.7,Red,Kharif,Tubewell,98.6,20.39,231.72,23.83,19.795,350.372
+Wheat,1.46,Laterite,Rabi,Canal,47.19,20.13,150.59,3.61,3.275,4.781
+Soybean,3.71,Sandy,Kharif,Sprinkler,79.74,22.37,258.95,1.84,1.655,6.14
+Groundnut,17.91,Loamy,Kharif,Drip,77.48,30.06,185.16,1.8,2.35,42.089
+Mustard,9.65,Black,Rabi,Rainfed,33.03,21.75,175.04,1.74,1.257,12.13
+Maize,16.46,Laterite,Kharif,Tubewell,91.76,35.03,110.01,3.4,3.01,49.545
+Soybean,11.55,Clay,Rabi,Sprinkler,53.34,22.97,52.62,1.58,1.152,13.306
+Potato,4.47,Laterite,Rabi,Sprinkler,73.05,16.04,53.38,26.69,22.042,98.528
+Cotton,9.19,Sandy,Kharif,Drip,93.59,32.18,225.96,2.55,2.44,22.424
+Banana,10.51,Alluvial,Whole Year,Tubewell,182.41,33.53,118.78,37.26,37.801,397.289
+Tomato,8.7,Clay,Kharif,Sprinkler,78.61,34.1,138.29,27.53,22.112,192.374
+Mustard,14.59,Black,Rabi,Rainfed,34.14,14.73,47.52,1.52,1.017,14.838
+Tomato,1.48,Black,Kharif,Drip,57.74,23.4,172.2,29.14,27.65,40.922
+Soybean,5.89,Alluvial,Kharif,Tubewell,118.82,17.96,55.25,1.41,1.186,6.986
+Banana,6.16,Sandy,Whole Year,Canal,100.16,36.42,188.49,33.68,26.265,161.792
+Maize,13.27,Clay,Whole Year,Sprinkler,117.23,33.56,181.65,3.68,2.596,34.449
+Chickpea,7.78,Clay,Rabi,Sprinkler,46.72,23.86,88.86,1.52,1.245,9.686
+Banana,4.48,Sandy,Whole Year,Tubewell,249.61,28.2,71.84,41.79,30.678,137.437
+Mustard,13.22,Black,Rabi,Canal,40.59,18.22,223.89,1.34,1.318,17.424
+Sugarcane,9.14,Sandy,Whole Year,Canal,218.45,30.91,86.48,89.76,68.21,623.439
+Maize,0.95,Alluvial,Kharif,Tubewell,93.64,26.58,55.62,3.92,4.047,3.845
+Mustard,6.16,Sandy,Rabi,Rainfed,63.9,22.79,107.42,1.69,1.503,9.258
+Cotton,13.06,Sandy,Kharif,Canal,89.21,31.01,64.17,2.42,2.069,27.021
+Chickpea,12.69,Laterite,Rabi,Canal,58.06,14.81,217.8,1.51,1.422,18.045
+Banana,9.24,Laterite,Whole Year,Drip,244.57,29.68,78.2,34.56,37.026,342.12
+Cotton,9.15,Laterite,Kharif,Rainfed,42.6,25.48,143.95,1.93,1.581,14.466
+Cotton,10.37,Alluvial,Kharif,Sprinkler,57.15,32.39,41.53,1.88,2.005,20.792
+Soybean,6.21,Black,Kharif,Sprinkler,87.51,23.31,238.51,1.84,1.924,11.948
+Onion,14.52,Clay,Rabi,Sprinkler,60.11,19.42,225.24,22.35,22.048,320.137
+Pigeonpea,2.1,Black,Kharif,Tubewell,93.26,28.24,45.58,1.25,1.268,2.663
+Rice,10.56,Alluvial,Kharif,Drip,207.24,22.68,151.61,3.7,4.727,49.917
+Onion,3.96,Sandy,Rabi,Drip,75.1,17.52,107.24,19.55,19.435,76.963
+Wheat,5.18,Loamy,Rabi,Drip,95.62,21.02,109.35,4.42,4.237,21.948
+Pigeonpea,16.57,Sandy,Kharif,Sprinkler,85.62,26.99,187.49,1.1,1.241,20.563
+Wheat,3.94,Loamy,Kharif,Tubewell,40.2,22.05,194.56,3.56,3.569,14.062
+Rice,15.88,Laterite,Kharif,Sprinkler,227.71,27.03,40.01,4.18,4.002,63.552
+Sugarcane,11.58,Loamy,Rabi,Sprinkler,157.46,30.8,143.86,79.57,72.821,843.267
+Potato,9.49,Sandy,Zaid,Tubewell,65.68,17.33,94.93,22.34,24.104,228.747
+Sugarcane,3.17,Clay,Whole Year,Canal,181.56,32.2,46.11,87.97,70.335,222.962
+Rice,14.68,Clay,Kharif,Rainfed,236.85,30.28,195.95,4.76,4.564,67.0
+Soybean,1.24,Clay,Kharif,Canal,107.72,26.81,233.68,1.81,1.687,2.092
+Chickpea,11.41,Alluvial,Rabi,Canal,44.18,21.74,85.41,1.36,1.325,15.118
+Cotton,13.73,Sandy,Kharif,Drip,89.86,27.72,234.84,2.25,2.335,32.06
+Rice,10.63,Alluvial,Whole Year,Canal,179.61,31.38,163.96,3.75,3.513,37.343
+Pigeonpea,14.93,Loamy,Kharif,Sprinkler,118.64,34.16,88.17,1.42,1.185,17.692
+Maize,9.43,Clay,Kharif,Rainfed,101.64,26.76,228.76,4.15,3.681,34.712
+Soybean,2.91,Laterite,Kharif,Tubewell,79.51,30.16,216.18,1.66,1.459,4.246
+Soybean,7.34,Black,Kharif,Canal,88.0,26.37,177.82,1.84,1.882,13.814
+Sugarcane,4.39,Laterite,Whole Year,Rainfed,195.99,27.54,201.58,70.88,64.597,283.581
+Banana,9.79,Loamy,Whole Year,Rainfed,109.1,26.01,59.29,37.85,34.281,335.611
+Wheat,14.61,Sandy,Rabi,Drip,77.11,18.49,52.25,4.5,4.061,59.331
+Maize,16.5,Laterite,Whole Year,Sprinkler,87.04,25.73,143.91,3.87,3.207,52.915
+Rice,2.54,Laterite,Kharif,Rainfed,217.58,26.22,55.17,3.7,3.582,9.098
+Banana,8.41,Sandy,Whole Year,Sprinkler,274.7,28.7,81.19,36.47,31.676,266.395
+Soybean,9.49,Laterite,Kharif,Sprinkler,79.49,30.49,174.88,1.63,1.547,14.681
+Pigeonpea,5.48,Alluvial,Kharif,Drip,114.3,23.13,117.36,1.07,0.978,5.359
+Rice,6.1,Sandy,Kharif,Drip,173.9,28.09,108.44,4.33,4.678,28.536
+Potato,6.05,Sandy,Rabi,Canal,108.28,18.86,55.42,24.58,23.236,140.578
+Onion,6.18,Black,Rabi,Sprinkler,57.41,20.19,42.39,22.78,23.455,144.952
+Banana,3.38,Alluvial,Rabi,Tubewell,244.83,19.64,86.13,40.33,29.055,98.206
+Wheat,0.51,Alluvial,Rabi,Tubewell,63.35,20.83,124.97,3.6,3.877,1.977
+Mustard,2.61,Sandy,Rabi,Sprinkler,93.13,21.98,140.26,1.73,1.45,3.784
+Soybean,4.48,Sandy,Kharif,Rainfed,114.54,24.39,188.03,1.43,1.411,6.321
+Potato,5.44,Black,Rabi,Canal,82.28,25.75,143.59,25.62,21.068,114.61
+Mustard,12.31,Black,Rabi,Canal,43.48,20.19,93.07,1.55,1.283,15.794
+Onion,7.1,Laterite,Kharif,Sprinkler,64.96,22.91,120.83,18.99,20.702,146.984
+Groundnut,16.31,Sandy,Zaid,Drip,98.44,28.29,66.03,1.74,1.999,32.604
+Maize,3.83,Clay,Rabi,Canal,130.68,21.72,87.71,3.37,2.899,11.103
+Banana,6.63,Clay,Whole Year,Canal,173.06,30.02,199.49,35.48,38.945,258.205
+Mustard,0.86,Alluvial,Rabi,Rainfed,66.16,19.18,231.73,1.47,1.463,1.258
+Sugarcane,5.62,Red,Kharif,Canal,139.17,31.74,122.03,87.11,69.685,391.63
+Chickpea,17.38,Clay,Rabi,Tubewell,39.02,24.17,120.01,1.51,1.358,23.602
+Cotton,7.25,Clay,Kharif,Sprinkler,75.77,28.59,250.84,2.05,2.417,17.523
+Soybean,17.16,Black,Kharif,Drip,122.93,26.04,244.23,1.64,1.931,33.136
+Pigeonpea,11.68,Alluvial,Kharif,Sprinkler,128.0,31.07,156.54,1.25,1.159,13.537
+Groundnut,2.49,Red,Kharif,Drip,72.23,34.98,167.2,2.09,2.197,5.471
+Banana,6.13,Laterite,Whole Year,Drip,239.17,35.62,217.59,39.34,37.92,232.45
+Pigeonpea,9.23,Clay,Kharif,Drip,89.27,26.01,87.23,1.23,1.268,11.704
+Maize,13.76,Laterite,Kharif,Drip,64.32,25.36,208.46,3.94,3.721,51.201
+Mustard,10.47,Red,Rabi,Canal,47.34,21.94,136.75,1.49,1.451,15.192
+Soybean,6.22,Red,Rabi,Rainfed,133.57,25.42,233.08,1.5,1.33,8.273
+Chickpea,5.4,Red,Rabi,Sprinkler,41.68,23.52,190.22,1.43,1.274,6.88
+Soybean,16.86,Black,Kharif,Canal,66.54,21.85,232.87,1.42,1.484,25.02
+Onion,17.98,Black,Kharif,Drip,62.46,16.93,232.61,24.08,24.821,446.282
+Chickpea,6.38,Laterite,Rabi,Rainfed,37.41,22.51,171.4,1.24,1.107,7.063
+Groundnut,5.83,Black,Zaid,Canal,123.54,27.31,40.03,1.7,1.499,8.739
+Onion,3.89,Laterite,Kharif,Canal,57.89,18.14,125.44,21.5,18.345,71.362
+Soybean,15.08,Black,Kharif,Sprinkler,76.02,22.17,71.1,1.49,1.526,23.012
+Chickpea,2.61,Laterite,Rabi,Sprinkler,42.65,21.48,194.47,1.46,1.394,3.638
+Banana,16.47,Laterite,Whole Year,Drip,149.97,33.62,62.55,43.79,40.832,672.503
+Soybean,3.9,Loamy,Kharif,Tubewell,95.19,24.74,244.5,1.85,1.971,7.687
+Onion,12.54,Black,Rabi,Canal,54.45,19.41,129.5,18.47,20.052,251.452
+Maize,13.84,Black,Kharif,Drip,73.29,27.59,238.12,3.4,3.299,45.658
+Mustard,9.98,Laterite,Rabi,Rainfed,43.24,20.45,128.16,1.32,1.175,11.727
+Mustard,8.88,Black,Rabi,Sprinkler,32.79,19.2,168.39,1.52,1.296,11.508
+Banana,16.34,Alluvial,Whole Year,Sprinkler,134.98,34.17,218.43,43.2,39.952,652.816
+Rice,13.92,Laterite,Kharif,Drip,274.67,24.04,196.38,3.73,3.615,50.321
+Rice,2.08,Black,Kharif,Sprinkler,206.7,25.74,230.49,4.31,4.268,8.877
+Mustard,6.81,Clay,Rabi,Drip,37.13,18.25,190.18,1.33,1.544,10.515
+Soybean,9.18,Laterite,Kharif,Tubewell,89.37,24.52,105.35,1.68,1.513,13.889
+Sugarcane,1.59,Sandy,Whole Year,Rainfed,153.91,31.42,211.07,80.77,76.389,121.459
+Soybean,13.12,Black,Kharif,Drip,111.52,30.02,177.39,1.62,1.846,24.22
+Tomato,15.79,Alluvial,Rabi,Canal,85.23,29.88,110.2,28.84,29.756,469.847
+Wheat,8.91,Loamy,Rabi,Sprinkler,58.04,16.72,152.77,3.6,4.246,37.832
+Onion,15.25,Alluvial,Rabi,Sprinkler,46.09,22.79,53.12,24.28,22.865,348.691
+Rice,11.83,Loamy,Kharif,Drip,246.57,24.8,165.65,4.38,5.221,61.764
+Wheat,11.73,Sandy,Rabi,Rainfed,44.04,13.66,113.63,4.39,2.888,33.876
+Rice,8.06,Sandy,Kharif,Sprinkler,225.72,31.51,198.49,4.89,4.293,34.602
+Potato,1.0,Clay,Rabi,Sprinkler,62.31,25.5,218.05,23.79,22.834,22.834
+Soybean,7.14,Red,Kharif,Sprinkler,62.47,27.43,123.99,1.42,1.443,10.303
+Sugarcane,8.14,Sandy,Whole Year,Drip,185.46,32.31,249.35,68.32,76.681,624.183
+Tomato,10.09,Black,Kharif,Sprinkler,87.75,23.17,104.25,27.14,26.01,262.441
+Mustard,3.1,Alluvial,Rabi,Sprinkler,50.2,19.4,89.57,1.62,1.566,4.855
+Tomato,4.65,Alluvial,Zaid,Drip,151.14,23.69,252.65,23.07,27.443,127.61
+Chickpea,9.71,Black,Rabi,Sprinkler,64.32,20.56,191.93,1.56,1.481,14.381
+Sugarcane,11.34,Sandy,Whole Year,Rainfed,141.89,30.85,80.33,76.67,61.339,695.584
+Wheat,12.43,Alluvial,Rabi,Sprinkler,59.62,17.32,253.7,4.49,4.98,61.901
+Potato,1.03,Black,Rabi,Drip,36.25,19.01,51.97,20.58,19.52,20.106
+Cotton,13.19,Laterite,Kharif,Canal,55.16,24.4,162.98,1.99,1.777,23.439
+Potato,17.06,Alluvial,Rabi,Tubewell,54.37,10.36,253.78,23.6,21.562,367.848
+Rice,12.76,Clay,Kharif,Drip,173.54,26.45,239.81,4.99,5.139,65.574
+Chickpea,5.72,Black,Rabi,Rainfed,60.73,19.99,241.01,1.45,1.475,8.437
+Wheat,17.19,Laterite,Rabi,Canal,79.08,18.42,153.87,4.22,4.082,70.17
+Mustard,12.35,Loamy,Rabi,Canal,33.92,17.44,83.46,1.68,1.605,19.822
+Tomato,17.96,Alluvial,Rabi,Canal,100.11,23.44,250.77,31.09,31.684,569.045
+Chickpea,13.69,Laterite,Rabi,Drip,47.37,16.48,243.59,1.19,1.408,19.276
+Wheat,1.99,Red,Rabi,Drip,97.81,16.26,225.86,4.09,3.658,7.279
+Potato,1.23,Clay,Rabi,Sprinkler,52.49,23.92,159.12,21.11,19.198,23.614
+Pigeonpea,2.71,Sandy,Kharif,Sprinkler,84.77,27.18,94.95,1.32,1.297,3.515
+Mustard,7.94,Loamy,Rabi,Drip,53.5,18.26,229.23,1.55,1.942,15.419
+Groundnut,6.09,Clay,Zaid,Drip,62.06,30.44,84.68,1.71,1.839,11.2
+Mustard,15.75,Black,Rabi,Rainfed,64.47,15.26,64.8,1.35,1.003,15.797
+Cotton,13.57,Loamy,Kharif,Canal,58.59,28.19,92.87,2.24,2.078,28.198
+Groundnut,15.64,Sandy,Kharif,Tubewell,98.7,22.13,190.52,1.94,1.936,30.279
+Sugarcane,2.51,Alluvial,Whole Year,Canal,102.91,27.41,75.75,65.85,71.929,180.542
+Maize,4.91,Red,Kharif,Drip,109.98,22.43,70.68,3.84,4.083,20.048
+Mustard,9.19,Red,Rabi,Canal,38.52,20.44,244.84,1.71,1.501,13.794
+Sugarcane,2.72,Red,Whole Year,Rainfed,147.99,28.22,244.84,85.17,83.906,228.224
+Potato,0.82,Red,Rabi,Rainfed,77.88,18.97,41.28,26.19,21.29,17.458
+Tomato,17.92,Alluvial,Rabi,Canal,73.75,17.79,163.01,28.16,27.383,490.703
+Rice,17.17,Loamy,Kharif,Drip,190.77,26.23,90.55,3.88,4.553,78.175
+Maize,12.44,Clay,Rabi,Drip,118.28,27.43,186.43,3.97,3.573,44.448
+Pigeonpea,12.76,Clay,Kharif,Canal,74.67,27.55,65.35,1.06,1.187,15.146
+Maize,14.5,Clay,Zaid,Rainfed,139.8,21.26,244.91,4.02,3.035,44.008
+Pigeonpea,14.31,Loamy,Rabi,Canal,112.26,32.38,122.85,1.14,1.016,14.539
+Potato,12.88,Laterite,Rabi,Tubewell,85.8,22.4,238.22,24.78,21.589,278.066
+Mustard,12.28,Laterite,Rabi,Drip,42.96,10.0,116.26,1.43,1.238,15.203
+Soybean,10.68,Black,Kharif,Tubewell,103.91,28.35,258.69,1.59,1.869,19.961
+Mustard,1.87,Sandy,Rabi,Sprinkler,60.22,23.0,228.16,1.77,1.772,3.314
+Pigeonpea,3.77,Sandy,Kharif,Tubewell,84.51,26.34,123.03,1.12,1.085,4.09
+Rice,7.62,Loamy,Kharif,Rainfed,175.29,30.83,223.63,4.92,4.224,32.187
+Sugarcane,4.54,Loamy,Whole Year,Rainfed,162.77,34.8,213.79,88.92,77.572,352.177
+Tomato,13.71,Black,Kharif,Rainfed,84.01,17.45,245.15,31.07,23.598,323.529
+Banana,4.49,Loamy,Whole Year,Rainfed,149.84,28.75,90.43,37.13,36.219,162.623
+Maize,0.75,Red,Kharif,Drip,59.1,18.19,74.95,3.68,3.392,2.544
+Sugarcane,8.45,Alluvial,Whole Year,Rainfed,72.23,26.54,52.05,84.8,73.98,625.131
+Pigeonpea,10.53,Laterite,Kharif,Sprinkler,78.62,23.88,61.11,1.16,1.094,11.52
+Mustard,17.86,Sandy,Rabi,Rainfed,40.13,14.83,54.19,1.75,1.541,27.522
+Chickpea,13.35,Loamy,Rabi,Canal,60.65,13.68,140.23,1.28,1.281,17.101
+Mustard,3.67,Loamy,Rabi,Tubewell,55.85,21.71,59.67,1.73,1.603,5.883
+Groundnut,7.48,Loamy,Zaid,Rainfed,64.74,23.08,92.21,2.18,2.087,15.611
+Maize,3.16,Loamy,Zaid,Tubewell,117.31,27.4,90.84,4.0,3.675,11.613
+Wheat,5.21,Clay,Rabi,Drip,90.0,20.28,73.74,3.33,3.873,20.178
+Mustard,9.12,Alluvial,Kharif,Drip,37.98,23.42,55.31,1.57,1.373,12.522
+Onion,0.64,Clay,Rabi,Tubewell,61.95,27.29,245.02,24.26,21.32,13.645
+Wheat,6.48,Loamy,Rabi,Drip,97.46,20.14,244.71,4.31,4.049,26.238
+Banana,13.12,Clay,Whole Year,Drip,239.83,24.82,219.4,40.7,41.373,542.814
+Chickpea,3.8,Loamy,Rabi,Canal,45.83,23.62,179.08,1.45,1.424,5.411
+Sugarcane,9.37,Loamy,Kharif,Tubewell,164.78,28.24,257.04,75.77,75.094,703.631
+Tomato,16.15,Red,Kharif,Canal,111.65,29.03,149.2,23.52,25.272,408.143
+Tomato,4.3,Sandy,Kharif,Tubewell,26.54,32.12,130.06,30.64,20.708,89.044
+Rice,8.58,Loamy,Kharif,Rainfed,143.6,27.11,93.91,4.7,4.187,35.924
+Potato,8.16,Laterite,Rabi,Tubewell,84.28,22.22,148.12,27.24,23.596,192.543
+Banana,0.71,Red,Whole Year,Sprinkler,153.23,26.33,225.6,41.06,38.749,27.512
+Groundnut,7.6,Black,Zaid,Sprinkler,135.51,29.55,47.29,1.96,1.448,11.005
+Onion,11.94,Clay,Kharif,Tubewell,108.52,17.34,227.75,19.0,14.11,168.473
+Soybean,13.68,Laterite,Kharif,Tubewell,141.91,26.91,150.09,1.88,1.67,22.846
+Maize,7.76,Black,Kharif,Canal,128.7,22.52,74.45,3.13,2.83,21.961
+Tomato,8.47,Alluvial,Rabi,Rainfed,51.66,23.25,239.54,29.49,26.812,227.098
+Banana,5.59,Red,Zaid,Sprinkler,225.12,29.83,130.34,41.04,34.544,193.101
+Sugarcane,13.65,Red,Whole Year,Tubewell,127.49,26.96,204.42,66.93,71.97,982.39
+Wheat,17.22,Sandy,Rabi,Rainfed,74.6,22.46,245.48,4.44,3.419,58.875
+Rice,3.5,Black,Kharif,Drip,247.35,21.63,170.2,4.48,3.813,13.346
+Pigeonpea,16.02,Loamy,Kharif,Drip,66.93,18.81,196.18,1.05,1.093,17.51
+Maize,6.56,Loamy,Zaid,Sprinkler,37.55,28.39,201.11,3.22,3.552,23.301
+Groundnut,13.37,Red,Kharif,Canal,71.03,30.23,238.75,1.98,2.115,28.278
+Tomato,2.23,Clay,Rabi,Canal,73.66,24.64,90.35,23.32,22.695,50.61
+Potato,12.88,Laterite,Rabi,Sprinkler,96.92,19.25,138.03,21.12,19.914,256.492
+Banana,0.97,Sandy,Whole Year,Rainfed,102.47,33.84,66.0,40.06,29.552,28.665
+Maize,15.26,Clay,Zaid,Drip,103.89,22.46,52.79,3.71,3.498,53.379
+Chickpea,1.56,Alluvial,Rabi,Tubewell,56.76,19.1,61.66,1.51,1.49,2.324
+Wheat,7.61,Red,Rabi,Sprinkler,63.39,17.51,239.3,3.84,4.425,33.674
+Potato,7.64,Laterite,Rabi,Drip,25.82,22.36,178.81,26.89,22.283,170.242
+Pigeonpea,1.73,Alluvial,Kharif,Tubewell,47.86,26.92,79.26,1.19,0.952,1.647
+Wheat,8.82,Laterite,Rabi,Canal,65.27,20.17,55.31,4.33,3.864,34.08
+Banana,14.61,Laterite,Whole Year,Canal,92.75,36.12,101.04,40.67,31.749,463.853
+Mustard,8.33,Loamy,Rabi,Canal,63.7,17.42,122.6,1.32,1.547,12.887
+Chickpea,8.93,Red,Rabi,Tubewell,49.69,14.71,246.36,1.2,1.282,11.448
+Rice,7.82,Alluvial,Kharif,Rainfed,238.52,24.79,138.51,3.63,3.934,30.764
+Sugarcane,5.47,Laterite,Whole Year,Canal,126.09,29.95,47.33,85.59,78.085,427.125
+Onion,12.26,Laterite,Kharif,Canal,77.51,27.08,210.16,18.52,18.234,223.549
+Rice,2.44,Loamy,Kharif,Canal,239.85,25.79,199.46,4.39,5.038,12.293
+Wheat,17.35,Black,Rabi,Canal,49.97,19.02,103.53,3.97,3.357,58.244
+Maize,6.98,Laterite,Rabi,Canal,91.92,27.67,219.99,4.09,3.811,26.601
+Cotton,2.9,Black,Kharif,Canal,94.07,34.42,89.03,2.5,2.212,6.415
+Groundnut,15.33,Clay,Kharif,Drip,87.51,28.72,50.09,2.07,1.97,30.2
+Chickpea,3.3,Clay,Rabi,Tubewell,62.15,18.6,172.41,1.45,1.282,4.231
+Pigeonpea,10.27,Black,Zaid,Canal,125.0,35.87,133.96,1.1,0.91,9.346
+Chickpea,3.83,Clay,Kharif,Sprinkler,23.82,25.7,161.96,1.31,0.96,3.677
+Mustard,13.67,Clay,Rabi,Canal,46.98,17.7,54.57,1.38,1.299,17.757
+Wheat,7.78,Alluvial,Rabi,Tubewell,28.12,21.96,242.71,3.74,3.732,29.035
+Soybean,15.36,Loamy,Kharif,Rainfed,100.93,20.48,173.16,1.52,1.632,25.068
+Wheat,5.33,Laterite,Rabi,Rainfed,54.01,25.83,42.77,3.29,2.474,13.186
+Onion,6.72,Laterite,Kharif,Drip,42.3,18.46,201.34,21.52,19.184,128.916
+Potato,9.25,Alluvial,Rabi,Tubewell,20.6,17.75,179.05,21.74,21.141,195.554
+Groundnut,9.96,Clay,Kharif,Sprinkler,80.64,29.35,126.87,2.26,2.186,21.773
+Banana,9.64,Sandy,Whole Year,Rainfed,214.39,26.62,46.67,41.38,30.662,295.582
+Cotton,15.38,Clay,Zaid,Tubewell,96.17,26.14,74.31,2.15,1.937,29.791
+Mustard,3.85,Red,Rabi,Drip,36.22,20.31,92.75,1.59,1.341,5.163
+Sugarcane,6.42,Laterite,Whole Year,Tubewell,188.48,27.82,41.45,80.88,76.832,493.261
+Cotton,2.67,Clay,Kharif,Tubewell,67.4,30.02,215.84,1.86,2.159,5.765
+Wheat,13.43,Laterite,Rabi,Canal,81.8,12.64,104.72,4.44,3.748,50.336
+Wheat,8.88,Red,Rabi,Canal,82.44,25.44,120.64,3.88,3.437,30.521
+Potato,11.67,Alluvial,Rabi,Rainfed,85.86,18.42,75.6,22.59,23.229,271.082
+Groundnut,6.27,Red,Kharif,Canal,85.95,32.73,204.18,2.29,2.447,15.343
+Onion,4.94,Sandy,Kharif,Canal,58.99,19.64,199.73,17.99,20.34,100.48
+Cotton,10.05,Clay,Kharif,Canal,76.34,34.69,118.41,2.32,2.009,20.19
+Groundnut,11.11,Red,Kharif,Rainfed,47.9,26.04,119.51,2.0,1.844,20.487
+Tomato,12.86,Black,Rabi,Canal,58.41,22.19,203.32,24.42,25.155,323.493
+Rice,5.78,Alluvial,Kharif,Rainfed,153.69,19.3,87.52,3.79,3.16,18.265
+Tomato,7.32,Sandy,Whole Year,Sprinkler,128.59,21.12,231.7,24.76,22.047,161.384
+Maize,15.62,Black,Kharif,Canal,30.87,25.16,172.99,3.92,3.37,52.639
+Wheat,10.28,Loamy,Rabi,Tubewell,85.85,19.03,217.4,3.42,4.311,44.317
+Mustard,1.33,Sandy,Rabi,Rainfed,51.58,15.73,141.46,1.68,1.552,2.064
+Onion,3.56,Red,Rabi,Canal,62.45,25.4,246.43,21.97,21.814,77.658
+Rice,12.05,Alluvial,Kharif,Rainfed,267.48,28.27,129.14,4.96,4.767,57.442
+Groundnut,8.37,Alluvial,Zaid,Drip,114.35,33.97,242.94,2.08,1.85,15.484
+Tomato,16.58,Alluvial,Zaid,Tubewell,103.72,19.58,90.63,24.13,25.994,430.981
+Banana,11.91,Alluvial,Whole Year,Tubewell,199.66,25.88,166.81,35.4,38.673,460.595
+Tomato,1.08,Laterite,Rabi,Sprinkler,97.24,27.02,193.53,30.28,26.361,28.47
+Soybean,11.85,Black,Kharif,Tubewell,70.87,25.61,216.16,1.86,1.87,22.16
+Cotton,2.98,Red,Whole Year,Drip,90.75,18.88,181.13,2.44,1.809,5.391
+Maize,5.77,Clay,Kharif,Sprinkler,111.63,29.66,220.92,3.33,3.276,18.903
+Groundnut,2.34,Red,Kharif,Tubewell,62.85,27.43,197.12,2.24,2.367,5.539
+Pigeonpea,4.77,Black,Kharif,Canal,74.96,31.8,253.5,1.36,1.442,6.878
+Chickpea,12.26,Clay,Rabi,Canal,67.42,10.56,52.65,1.47,1.101,13.498
+Cotton,13.94,Alluvial,Kharif,Canal,80.06,29.83,187.52,2.47,2.416,33.679
+Banana,5.34,Clay,Whole Year,Rainfed,173.85,23.94,141.49,43.72,34.187,182.559
+Wheat,16.99,Clay,Rabi,Rainfed,75.87,10.0,122.13,3.65,2.801,47.589
+Wheat,8.09,Black,Rabi,Rainfed,63.52,12.02,161.88,4.06,3.433,27.773
+Banana,6.14,Red,Whole Year,Rainfed,227.75,24.39,247.03,37.67,31.372,192.624
+Potato,11.05,Red,Rabi,Rainfed,66.23,26.58,107.55,24.18,17.572,194.171
+Potato,5.37,Laterite,Kharif,Canal,59.21,25.41,233.3,25.17,18.162,97.53
+Wheat,7.42,Black,Rabi,Rainfed,99.26,15.36,51.52,3.32,2.816,20.895
+Pigeonpea,11.3,Black,Kharif,Rainfed,20.0,34.14,246.0,1.07,0.879,9.933
+Sugarcane,13.52,Sandy,Rabi,Canal,121.86,22.29,223.25,68.82,56.234,760.284
+Tomato,8.98,Loamy,Rabi,Drip,68.27,26.63,46.74,23.7,25.246,226.709
+Sugarcane,16.68,Alluvial,Whole Year,Canal,191.22,31.95,250.57,67.61,72.009,1201.11
+Maize,11.5,Red,Zaid,Tubewell,62.26,25.17,148.66,3.08,3.596,41.354
+Pigeonpea,14.99,Laterite,Kharif,Canal,104.18,25.54,76.71,1.23,1.114,16.699
+Soybean,8.0,Black,Zaid,Canal,51.76,25.93,258.22,1.62,1.454,11.632
+Chickpea,17.28,Alluvial,Rabi,Sprinkler,79.78,13.96,93.03,1.27,1.177,20.339
+Sugarcane,3.36,Red,Kharif,Tubewell,178.03,28.26,226.06,71.88,64.595,217.039
+Tomato,7.6,Red,Rabi,Sprinkler,59.92,29.57,213.09,29.68,29.116,221.282
+Pigeonpea,9.96,Red,Kharif,Drip,127.69,27.36,254.16,1.24,1.341,13.356
+Mustard,2.67,Sandy,Whole Year,Tubewell,71.79,13.69,162.64,1.63,1.247,3.329
+Tomato,12.77,Sandy,Zaid,Tubewell,59.47,25.78,89.85,28.2,24.803,316.734
+Pigeonpea,12.2,Black,Kharif,Drip,121.6,18.87,206.46,1.14,1.105,13.481
+Sugarcane,16.49,Red,Whole Year,Tubewell,123.82,22.53,146.98,90.01,72.483,1195.245
+Groundnut,1.12,Red,Kharif,Canal,98.57,26.41,181.99,2.17,2.304,2.58
+Rice,3.45,Sandy,Rabi,Sprinkler,187.45,26.65,172.27,4.79,4.166,14.373
+Wheat,8.41,Red,Rabi,Tubewell,69.35,15.92,141.74,4.0,3.817,32.101
+Cotton,3.03,Loamy,Zaid,Canal,56.6,34.13,245.54,2.4,1.692,5.127
+Chickpea,10.71,Clay,Whole Year,Rainfed,74.56,23.02,44.93,1.35,0.916,9.81
+Soybean,2.29,Laterite,Kharif,Sprinkler,66.95,25.02,94.44,1.69,1.402,3.211
+Wheat,13.33,Loamy,Rabi,Drip,94.92,21.64,92.23,4.26,4.042,53.88
+Onion,7.02,Red,Rabi,Tubewell,72.69,29.04,235.81,23.28,18.867,132.446
+Potato,11.01,Red,Rabi,Drip,77.11,20.12,143.98,21.27,20.891,230.01
+Mustard,3.5,Alluvial,Rabi,Rainfed,62.78,22.22,185.26,1.71,1.508,5.278
+Maize,1.52,Red,Zaid,Drip,102.98,29.36,218.84,4.09,4.173,6.343
+Rice,11.37,Alluvial,Kharif,Drip,235.82,25.65,115.65,4.24,4.847,55.11
+Chickpea,15.37,Alluvial,Rabi,Rainfed,55.21,21.95,104.22,1.39,1.3,19.981
+Pigeonpea,14.46,Clay,Kharif,Sprinkler,60.22,28.46,221.78,1.44,1.39,20.099
+Chickpea,13.75,Loamy,Rabi,Tubewell,56.72,18.99,234.25,1.45,1.742,23.953
+Sugarcane,15.56,Sandy,Whole Year,Canal,175.46,28.37,202.24,67.4,82.959,1290.842
+Banana,11.1,Clay,Whole Year,Canal,129.72,27.77,130.89,42.57,38.751,430.136
+Maize,12.27,Loamy,Rabi,Canal,100.61,19.97,227.48,3.73,3.889,47.718
+Banana,15.66,Alluvial,Whole Year,Tubewell,139.51,31.73,110.66,38.64,39.22,614.185
+Chickpea,16.37,Laterite,Rabi,Drip,34.72,10.0,256.93,1.47,1.028,16.828
+Tomato,15.38,Sandy,Rabi,Drip,83.73,30.45,52.92,28.1,25.054,385.331
+Groundnut,13.11,Alluvial,Kharif,Drip,88.7,35.13,259.98,2.18,1.962,25.722
+Mustard,14.09,Black,Rabi,Sprinkler,29.55,16.14,163.92,1.33,1.22,17.19
+Chickpea,11.73,Red,Rabi,Rainfed,50.23,20.36,159.69,1.18,1.228,14.404
+Maize,5.89,Alluvial,Zaid,Tubewell,134.13,27.91,67.89,3.31,3.659,21.552
+Tomato,8.26,Sandy,Zaid,Sprinkler,106.83,25.43,150.11,26.36,25.032,206.764
+Banana,12.95,Loamy,Whole Year,Sprinkler,199.24,29.11,79.95,41.0,39.648,513.442
+Potato,4.16,Sandy,Rabi,Tubewell,68.1,20.58,210.77,21.49,24.358,101.329
+Chickpea,8.28,Loamy,Rabi,Canal,86.29,13.66,191.5,1.52,1.281,10.607
+Groundnut,12.82,Red,Kharif,Rainfed,100.28,33.03,230.8,1.8,1.776,22.768
+Soybean,8.83,Sandy,Kharif,Canal,89.95,26.99,235.16,1.64,1.76,15.541
+Sugarcane,10.95,Loamy,Kharif,Tubewell,133.16,24.91,214.53,82.47,73.551,805.383
+Groundnut,9.03,Clay,Kharif,Rainfed,73.19,31.3,72.02,1.75,1.522,13.744
+Banana,16.0,Sandy,Whole Year,Tubewell,223.07,29.48,66.14,40.3,37.128,594.048
+Banana,5.25,Loamy,Whole Year,Sprinkler,183.12,30.14,93.49,42.01,42.992,225.708
+Cotton,14.13,Clay,Kharif,Rainfed,97.39,24.21,188.37,2.47,1.845,26.07
+Chickpea,10.35,Black,Rabi,Sprinkler,57.06,17.11,204.92,1.53,1.662,17.202
+Maize,14.47,Alluvial,Kharif,Sprinkler,54.64,22.12,95.89,3.83,3.689,53.38
+Tomato,4.74,Laterite,Zaid,Tubewell,61.99,23.49,177.72,28.38,27.014,128.046
+Sugarcane,7.82,Red,Whole Year,Rainfed,152.47,29.2,106.19,77.17,71.734,560.96
+Pigeonpea,13.45,Red,Kharif,Canal,121.23,21.38,127.79,1.27,1.217,16.369
+Chickpea,1.34,Alluvial,Rabi,Canal,32.26,22.43,150.43,1.14,1.229,1.647
+Pigeonpea,13.4,Laterite,Zaid,Drip,57.87,35.7,140.45,1.38,1.117,14.968
+Tomato,11.21,Laterite,Rabi,Rainfed,83.42,25.93,190.69,25.36,24.837,278.423
+Potato,7.53,Alluvial,Rabi,Sprinkler,63.62,19.85,137.83,25.39,28.272,212.888
+Wheat,4.27,Alluvial,Rabi,Canal,108.53,25.46,93.49,3.88,3.659,15.624
+Tomato,16.95,Sandy,Zaid,Tubewell,86.95,23.15,89.74,27.56,27.258,462.023
+Groundnut,8.49,Laterite,Kharif,Sprinkler,92.31,29.97,43.08,1.69,1.63,13.839
+Maize,8.05,Red,Kharif,Sprinkler,115.88,25.82,91.14,3.06,3.524,28.368
+Chickpea,7.22,Laterite,Rabi,Sprinkler,35.56,11.53,208.11,1.32,1.192,8.606
+Soybean,5.74,Alluvial,Kharif,Sprinkler,112.59,23.6,236.47,1.57,1.565,8.983
+Groundnut,15.21,Laterite,Zaid,Rainfed,73.54,28.79,116.99,1.94,1.682,25.583
+Mustard,5.23,Red,Rabi,Drip,53.98,16.97,136.49,1.41,1.603,8.384
+Cotton,16.77,Alluvial,Kharif,Sprinkler,114.86,31.73,162.59,2.44,2.431,40.768
+Soybean,16.4,Loamy,Kharif,Canal,139.58,22.79,173.36,1.52,1.642,26.929
+Soybean,11.69,Red,Kharif,Drip,129.52,26.35,133.03,1.54,1.6,18.704
+Groundnut,4.29,Sandy,Kharif,Tubewell,90.09,25.53,194.02,1.73,2.119,9.091
+Banana,9.68,Loamy,Whole Year,Rainfed,230.86,23.94,136.33,35.5,32.101,310.738
+Soybean,9.99,Loamy,Zaid,Rainfed,103.6,27.13,87.64,1.68,1.429,14.276
+Cotton,10.84,Black,Kharif,Drip,101.52,24.16,164.8,2.06,2.241,24.292
+Pigeonpea,13.85,Black,Kharif,Tubewell,93.33,36.8,100.23,1.11,1.075,14.889
+Banana,8.98,Laterite,Whole Year,Rainfed,86.59,28.34,122.19,39.74,38.484,345.586
+Onion,10.75,Loamy,Kharif,Tubewell,43.86,22.61,107.15,22.41,23.045,247.734
+Mustard,16.14,Sandy,Rabi,Rainfed,44.81,18.18,60.26,1.51,1.417,22.87
+Groundnut,8.77,Alluvial,Kharif,Tubewell,79.28,25.96,57.79,2.11,1.677,14.707
+Chickpea,7.17,Alluvial,Rabi,Sprinkler,53.67,19.35,63.79,1.34,1.52,10.898
+Mustard,1.89,Alluvial,Rabi,Canal,50.2,21.54,148.11,1.63,1.588,3.001
+Groundnut,14.04,Alluvial,Kharif,Sprinkler,120.22,26.33,89.42,1.7,1.385,19.445
+Chickpea,2.93,Laterite,Rabi,Tubewell,55.9,15.02,161.57,1.39,1.294,3.791
+Maize,5.62,Sandy,Rabi,Drip,68.53,23.36,238.46,3.5,3.629,20.395
+Wheat,3.49,Black,Rabi,Sprinkler,59.57,16.89,195.38,3.86,3.4,11.866
+Onion,14.55,Sandy,Rabi,Drip,74.45,22.94,133.06,23.34,23.701,344.85
+Soybean,8.18,Clay,Kharif,Sprinkler,101.79,29.22,59.74,1.88,1.584,12.957
+Sugarcane,5.64,Clay,Whole Year,Tubewell,180.81,25.68,160.64,67.56,63.568,358.524
+Rice,2.8,Clay,Kharif,Drip,145.34,27.87,198.83,4.53,5.005,14.014
+Soybean,9.26,Black,Kharif,Rainfed,72.78,24.85,168.88,1.74,1.592,14.742
+Maize,15.6,Black,Rabi,Rainfed,80.91,23.89,105.13,3.51,3.135,48.906
+Pigeonpea,2.75,Sandy,Kharif,Drip,80.66,26.21,46.42,1.12,1.075,2.956
+Sugarcane,5.68,Loamy,Zaid,Canal,206.51,27.55,246.94,66.1,74.878,425.307
+Soybean,11.68,Red,Kharif,Canal,63.56,27.26,154.17,1.42,1.331,15.546
+Potato,0.57,Sandy,Rabi,Sprinkler,95.79,21.68,77.54,20.75,21.182,12.074
+Potato,7.68,Sandy,Rabi,Canal,75.23,20.38,144.17,23.51,25.579,196.447
+Chickpea,16.72,Black,Rabi,Tubewell,61.53,23.5,228.75,1.44,1.457,24.361
+Groundnut,5.77,Clay,Zaid,Tubewell,43.1,22.32,206.65,1.87,1.729,9.976
+Soybean,12.89,Laterite,Kharif,Canal,83.13,23.8,133.21,1.5,1.364,17.582
+Sugarcane,16.41,Clay,Kharif,Rainfed,104.5,19.92,64.47,71.05,48.522,796.246
+Wheat,17.75,Clay,Rabi,Canal,88.87,16.38,215.88,4.05,4.083,72.473
+Soybean,17.37,Black,Kharif,Rainfed,124.64,21.66,223.76,1.88,1.596,27.723
+Chickpea,8.48,Laterite,Rabi,Drip,23.87,24.07,64.68,1.52,1.212,10.278
+Potato,15.79,Black,Rabi,Drip,74.78,18.16,223.12,23.81,25.81,407.54
+Pigeonpea,5.02,Sandy,Kharif,Sprinkler,74.38,23.69,125.64,1.39,1.238,6.215
+Soybean,9.79,Clay,Kharif,Sprinkler,84.67,29.96,148.16,1.81,1.555,15.223
+Groundnut,4.55,Alluvial,Kharif,Rainfed,67.7,25.77,66.24,2.09,1.803,8.204
+Potato,14.5,Red,Rabi,Drip,68.33,16.76,84.0,23.99,25.334,367.343
+Groundnut,8.42,Clay,Zaid,Drip,59.07,32.21,116.81,2.08,2.036,17.143
+Cotton,7.68,Sandy,Kharif,Drip,74.43,24.67,187.05,2.0,1.928,14.807
+Potato,6.76,Sandy,Rabi,Tubewell,47.61,16.09,215.54,22.4,23.317,157.623
+Groundnut,16.53,Laterite,Zaid,Sprinkler,91.28,28.08,238.3,1.71,1.883,31.126
+Wheat,13.82,Loamy,Whole Year,Sprinkler,38.02,15.15,173.69,3.36,2.799,38.682
+Sugarcane,4.77,Sandy,Kharif,Tubewell,118.89,35.83,87.57,87.1,58.542,279.245
+Groundnut,8.72,Laterite,Kharif,Canal,80.01,30.26,56.81,2.04,1.803,15.722
+Soybean,2.74,Red,Kharif,Rainfed,94.25,32.55,48.44,1.52,1.219,3.34
+Potato,12.57,Black,Rabi,Sprinkler,35.18,19.95,89.31,28.13,23.456,294.842
+Tomato,16.65,Loamy,Kharif,Rainfed,86.59,22.25,82.94,23.75,24.183,402.647
+Chickpea,12.29,Alluvial,Rabi,Tubewell,21.42,17.2,115.18,1.41,1.422,17.476
+Sugarcane,11.7,Red,Zaid,Sprinkler,141.67,34.52,185.19,83.54,63.532,743.324
+Onion,2.56,Loamy,Kharif,Drip,70.0,15.13,166.86,20.1,21.999,56.317
+Banana,14.51,Alluvial,Whole Year,Rainfed,158.04,24.35,76.96,36.88,33.733,489.466
+Rice,4.81,Sandy,Rabi,Rainfed,252.34,31.78,129.93,4.42,3.227,15.522
+Banana,13.58,Red,Whole Year,Drip,243.82,30.71,210.95,35.06,34.745,471.837
+Pigeonpea,10.86,Black,Rabi,Canal,112.54,31.41,179.81,1.11,1.072,11.642
+Tomato,7.47,Black,Zaid,Tubewell,36.09,23.73,123.45,30.97,25.483,190.358
+Banana,3.12,Sandy,Zaid,Rainfed,252.24,32.51,248.26,43.04,30.845,96.236
+Onion,10.98,Laterite,Kharif,Sprinkler,49.68,17.5,112.4,22.91,18.672,205.019
+Sugarcane,2.93,Clay,Whole Year,Rainfed,155.11,27.31,230.14,89.72,78.561,230.184
+Banana,9.53,Black,Whole Year,Rainfed,160.17,34.31,200.84,32.41,27.353,260.674
+Cotton,12.4,Alluvial,Kharif,Tubewell,76.93,38.58,249.65,2.09,1.905,23.622
+Maize,2.48,Red,Zaid,Tubewell,20.13,27.34,143.96,4.0,3.186,7.901
+Rice,0.65,Sandy,Whole Year,Sprinkler,267.99,26.95,82.17,4.6,3.766,2.448
+Potato,17.7,Alluvial,Rabi,Canal,73.65,19.55,151.1,25.89,26.552,469.97
+Banana,2.79,Red,Whole Year,Canal,123.18,27.11,67.16,40.94,34.816,97.137
+Onion,13.2,Sandy,Kharif,Canal,61.62,22.39,85.11,18.64,19.422,256.37
+Sugarcane,2.46,Laterite,Whole Year,Drip,106.71,27.69,171.5,75.88,74.15,182.409
+Sugarcane,9.07,Laterite,Whole Year,Canal,152.61,20.94,259.67,79.31,76.856,697.084
+Wheat,12.44,Sandy,Rabi,Sprinkler,52.47,29.77,163.39,3.58,3.338,41.525
+Rice,2.32,Sandy,Kharif,Sprinkler,320.0,21.1,244.44,3.94,3.56,8.259
+Cotton,6.19,Loamy,Kharif,Drip,91.26,35.94,189.24,2.37,2.205,13.649
+Rice,6.95,Laterite,Kharif,Rainfed,192.8,29.1,154.42,4.64,4.083,28.377
+Tomato,1.46,Loamy,Rabi,Canal,77.92,30.75,86.66,31.19,27.492,40.138
+Wheat,2.48,Red,Rabi,Drip,74.43,14.58,44.91,3.53,3.428,8.501
+Maize,13.51,Clay,Rabi,Drip,132.37,21.99,131.03,4.1,3.617,48.866
+Soybean,13.41,Laterite,Kharif,Drip,47.25,24.54,201.73,1.65,1.512,20.276
+Tomato,13.66,Red,Zaid,Drip,83.28,20.1,194.02,29.83,31.019,423.72
+Wheat,14.78,Sandy,Kharif,Drip,27.11,18.15,125.36,4.41,3.312,48.951
+Rice,16.16,Sandy,Kharif,Sprinkler,198.81,27.68,158.63,4.84,4.717,76.227
+Cotton,17.89,Sandy,Kharif,Canal,101.14,32.75,219.78,2.28,2.1,37.569
+Maize,15.35,Sandy,Kharif,Tubewell,94.74,21.74,197.65,3.88,3.816,58.576
+Soybean,16.41,Sandy,Kharif,Tubewell,115.93,33.91,241.39,1.63,1.471,24.139
+Rice,0.76,Clay,Kharif,Canal,186.39,20.79,215.12,4.72,4.415,3.355
+Mustard,7.4,Loamy,Rabi,Tubewell,48.28,18.65,202.19,1.74,1.957,14.482
+Mustard,0.64,Sandy,Rabi,Drip,55.27,18.93,110.5,1.38,1.623,1.039
+Soybean,2.8,Clay,Kharif,Drip,150.55,28.32,251.19,1.39,1.401,3.923
+Pigeonpea,10.26,Red,Kharif,Drip,100.45,26.25,216.74,1.16,1.384,14.2
+Sugarcane,12.67,Sandy,Whole Year,Canal,146.1,30.5,130.42,82.42,71.191,901.99
+Rice,2.73,Red,Kharif,Sprinkler,205.37,20.95,209.32,4.51,4.364,11.914
+Groundnut,13.17,Clay,Kharif,Drip,53.49,27.51,225.48,2.28,2.162,28.474
+Cotton,3.18,Alluvial,Kharif,Drip,38.08,30.69,173.0,2.21,2.335,7.425
+Tomato,2.49,Alluvial,Kharif,Canal,73.49,22.97,107.05,28.74,31.275,77.875
+Onion,9.32,Black,Rabi,Drip,64.44,23.9,63.22,23.35,24.341,226.858
+Banana,11.24,Loamy,Whole Year,Tubewell,163.95,34.05,165.13,36.8,39.165,440.215
+Banana,4.21,Red,Whole Year,Canal,254.93,27.41,133.46,34.78,32.873,138.395
+Cotton,17.02,Black,Kharif,Rainfed,98.9,25.04,148.74,2.08,1.744,29.683
+Cotton,14.62,Clay,Kharif,Rainfed,96.9,22.04,197.27,2.29,1.985,29.021
+Maize,1.49,Sandy,Zaid,Sprinkler,73.88,26.48,224.7,3.69,3.336,4.971
+Banana,14.65,Laterite,Whole Year,Sprinkler,203.72,29.57,209.08,33.91,42.249,618.948
+Groundnut,10.49,Alluvial,Zaid,Rainfed,85.62,28.3,147.37,1.75,1.7,17.833
+Chickpea,7.91,Red,Rabi,Tubewell,52.3,18.81,44.45,1.25,1.224,9.682
+Groundnut,5.18,Alluvial,Kharif,Tubewell,70.83,29.39,82.91,2.3,1.983,10.272
+Tomato,16.11,Loamy,Zaid,Drip,56.11,18.63,113.96,24.68,24.677,397.546
+Soybean,11.9,Clay,Kharif,Drip,60.87,14.64,162.28,1.45,1.115,13.268
+Groundnut,0.88,Clay,Kharif,Sprinkler,91.16,26.47,99.41,2.21,2.017,1.775
+Banana,12.11,Alluvial,Rabi,Sprinkler,191.89,28.33,119.57,40.83,37.565,454.912
+Pigeonpea,1.68,Laterite,Kharif,Rainfed,71.78,25.09,68.53,1.29,1.043,1.752
+Maize,4.78,Laterite,Kharif,Canal,127.14,27.52,160.43,3.96,3.367,16.094
+Mustard,13.93,Clay,Rabi,Rainfed,73.67,21.26,146.78,1.7,1.333,18.569
+Chickpea,1.1,Loamy,Rabi,Drip,42.25,14.94,106.08,1.23,1.302,1.432
+Potato,10.27,Loamy,Rabi,Tubewell,131.64,12.15,91.51,22.06,17.328,177.959
+Banana,8.0,Red,Whole Year,Sprinkler,142.61,30.86,173.45,41.44,38.156,305.248
+Tomato,7.34,Loamy,Rabi,Rainfed,68.95,21.62,249.46,26.05,27.098,198.899
+Banana,13.3,Black,Whole Year,Canal,61.78,31.59,65.54,37.98,29.219,388.613
+Chickpea,7.66,Laterite,Rabi,Tubewell,38.95,10.76,53.3,1.17,0.953,7.3
+Mustard,5.2,Sandy,Rabi,Tubewell,43.71,20.68,229.06,1.53,1.537,7.992
+Chickpea,12.37,Sandy,Rabi,Canal,40.18,16.98,219.26,1.28,1.312,16.229
+Chickpea,9.72,Loamy,Rabi,Tubewell,42.69,14.8,130.11,1.2,1.34,13.025
+Onion,12.4,Loamy,Kharif,Rainfed,41.17,21.81,125.96,21.3,20.126,249.562
+Soybean,6.34,Alluvial,Kharif,Sprinkler,55.9,26.09,77.43,1.86,1.579,10.011
+Tomato,11.89,Red,Rabi,Drip,71.47,26.09,154.99,25.84,30.105,357.948
+Maize,5.64,Alluvial,Kharif,Sprinkler,159.77,23.83,244.35,3.95,4.211,23.75
+Onion,10.09,Red,Rabi,Tubewell,54.87,14.79,132.62,24.26,18.838,190.075
+Soybean,17.89,Black,Kharif,Tubewell,80.98,23.18,166.17,1.88,1.956,34.993
+Rice,15.44,Clay,Whole Year,Tubewell,98.99,28.05,247.98,4.56,3.805,58.749
+Tomato,15.73,Red,Zaid,Drip,115.97,29.99,173.89,23.41,26.051,409.782
+Chickpea,17.08,Alluvial,Rabi,Canal,31.87,24.16,226.09,1.34,1.324,22.614
+Cotton,4.59,Black,Kharif,Rainfed,53.44,25.34,79.77,2.3,2.06,9.455
+Chickpea,9.11,Black,Rabi,Canal,41.02,17.91,117.47,1.44,1.463,13.328
+Groundnut,7.98,Black,Zaid,Sprinkler,58.83,27.73,210.16,1.95,1.876,14.97
+Soybean,4.47,Laterite,Kharif,Rainfed,75.55,24.28,251.09,1.41,1.334,5.963
+Tomato,12.35,Sandy,Kharif,Canal,40.49,25.55,153.41,30.77,24.0,296.4
+Pigeonpea,4.42,Alluvial,Kharif,Rainfed,55.35,19.54,169.52,1.36,1.019,4.504
+Cotton,12.14,Alluvial,Kharif,Tubewell,80.07,21.63,195.83,2.36,2.323,28.201
+Tomato,6.48,Laterite,Zaid,Drip,97.77,20.89,171.11,29.32,27.526,178.368
+Groundnut,1.05,Red,Kharif,Sprinkler,74.04,23.62,176.7,1.96,2.021,2.122
+Potato,4.28,Alluvial,Rabi,Rainfed,68.96,14.65,94.95,27.02,24.92,106.658
+Soybean,14.34,Clay,Kharif,Canal,98.12,31.8,257.35,1.7,1.565,22.442
+Pigeonpea,7.81,Laterite,Kharif,Drip,144.24,29.82,185.72,1.39,1.102,8.607
+Mustard,11.68,Sandy,Rabi,Rainfed,49.69,18.95,205.81,1.55,1.487,17.368
+Sugarcane,14.44,Alluvial,Whole Year,Tubewell,230.41,27.32,105.39,81.17,83.08,1199.675
+Banana,14.63,Loamy,Whole Year,Rainfed,101.08,21.74,64.09,34.92,29.239,427.767
+Sugarcane,14.31,Red,Whole Year,Drip,212.69,23.59,170.19,80.45,71.541,1023.752
+Banana,13.31,Sandy,Rabi,Drip,185.95,24.49,219.35,42.37,31.917,424.815
+Groundnut,13.5,Black,Zaid,Canal,78.21,28.92,215.18,2.24,2.137,28.849
+Rice,13.62,Loamy,Kharif,Drip,170.42,30.42,172.33,3.69,4.751,64.709
+Wheat,16.83,Sandy,Rabi,Rainfed,75.41,13.36,188.14,4.13,3.45,58.063
+Chickpea,7.65,Alluvial,Rabi,Sprinkler,60.12,21.82,222.44,1.26,1.416,10.832
+Rice,14.48,Loamy,Kharif,Canal,207.02,28.58,173.89,3.78,4.825,69.866
+Rice,4.99,Sandy,Kharif,Sprinkler,138.27,21.14,47.31,3.7,3.276,16.347
+Chickpea,8.15,Loamy,Rabi,Canal,20.78,20.95,135.51,1.14,1.196,9.747
+Rice,1.08,Clay,Kharif,Sprinkler,201.78,21.08,230.09,3.66,4.229,4.567
+Potato,0.65,Loamy,Rabi,Canal,36.96,20.67,65.62,27.13,21.815,14.18
+Pigeonpea,10.42,Loamy,Kharif,Tubewell,67.36,20.84,124.97,1.06,1.123,11.702
+Soybean,2.34,Sandy,Kharif,Tubewell,41.17,26.28,259.75,1.85,1.462,3.421
+Maize,12.7,Sandy,Rabi,Drip,98.84,24.69,221.4,3.88,4.189,53.2
+Onion,7.33,Laterite,Kharif,Rainfed,90.72,19.82,173.58,19.56,17.135,125.6
+Tomato,0.7,Red,Kharif,Canal,107.36,24.18,80.28,28.77,30.358,21.251
+Maize,5.9,Clay,Zaid,Tubewell,101.5,28.48,140.1,3.34,3.33,19.647
+Banana,5.12,Alluvial,Whole Year,Rainfed,236.6,32.99,169.78,43.82,39.855,204.058
+Banana,10.38,Black,Rabi,Sprinkler,153.15,28.61,201.22,38.52,33.435,347.055
+Rice,14.09,Sandy,Kharif,Sprinkler,190.21,37.87,224.79,4.87,4.017,56.6
+Banana,2.46,Sandy,Whole Year,Drip,76.38,29.57,198.65,34.87,35.39,87.059
+Chickpea,11.77,Loamy,Rabi,Canal,52.32,16.18,162.39,1.41,1.521,17.902
+Potato,15.47,Loamy,Rabi,Sprinkler,64.52,13.02,154.8,23.69,25.83,399.59
+Banana,13.15,Clay,Whole Year,Canal,125.42,19.23,110.89,37.09,30.178,396.841
+Groundnut,8.41,Clay,Zaid,Drip,94.13,28.35,246.17,2.17,2.159,18.157
+Banana,16.6,Sandy,Kharif,Rainfed,242.47,21.62,114.18,40.81,27.556,457.43
+Tomato,15.93,Alluvial,Rabi,Drip,63.37,30.26,159.37,29.73,29.162,464.551
+Sugarcane,14.48,Black,Whole Year,Tubewell,163.6,31.77,116.66,87.82,85.6,1239.488
+Tomato,5.06,Red,Kharif,Tubewell,116.05,31.6,148.69,30.2,25.009,126.546
+Soybean,17.79,Sandy,Kharif,Drip,82.51,25.72,79.98,1.62,1.574,28.001
+Pigeonpea,14.13,Black,Rabi,Drip,52.75,26.26,89.02,1.42,1.196,16.899
+Chickpea,9.75,Alluvial,Whole Year,Tubewell,48.39,23.1,224.16,1.31,1.315,12.821
+Banana,14.79,Alluvial,Whole Year,Canal,55.71,25.4,66.12,43.5,33.815,500.124
+Maize,8.72,Laterite,Zaid,Drip,59.64,21.32,185.21,3.57,3.408,29.718
+Maize,3.54,Clay,Zaid,Canal,109.4,26.03,69.64,3.48,3.125,11.062
+Banana,8.27,Alluvial,Whole Year,Drip,248.89,31.1,152.16,32.75,39.526,326.88
+Banana,7.78,Sandy,Whole Year,Canal,166.67,23.87,116.09,39.93,34.778,270.573
+Potato,16.19,Sandy,Rabi,Rainfed,49.45,17.95,187.03,21.35,23.199,375.592
+Tomato,1.81,Black,Kharif,Drip,121.34,29.03,211.97,23.28,24.156,43.722
+Maize,12.9,Clay,Rabi,Tubewell,77.56,20.55,194.79,3.24,3.123,40.287
+Groundnut,11.52,Clay,Kharif,Sprinkler,85.81,29.63,249.46,1.96,1.827,21.047
+Mustard,12.82,Sandy,Rabi,Sprinkler,20.0,16.1,59.47,1.61,1.479,18.961
+Soybean,15.27,Clay,Kharif,Drip,71.46,24.61,50.36,1.86,1.673,25.547
+Mustard,1.54,Red,Rabi,Tubewell,57.43,17.34,93.18,1.7,1.563,2.407
+Tomato,7.2,Alluvial,Zaid,Rainfed,107.62,18.45,195.59,23.8,20.934,150.725
+Banana,6.51,Loamy,Whole Year,Tubewell,230.29,27.7,239.48,38.32,41.694,271.428
+Chickpea,10.94,Black,Rabi,Sprinkler,20.0,24.67,233.56,1.37,1.188,12.997
+Pigeonpea,8.46,Loamy,Kharif,Sprinkler,137.94,29.25,204.13,1.17,1.303,11.023
+Cotton,2.61,Loamy,Kharif,Tubewell,75.58,25.24,172.15,2.44,2.239,5.844
+Soybean,13.27,Clay,Kharif,Canal,55.1,28.09,179.73,1.79,1.521,20.184
+Maize,15.74,Clay,Rabi,Rainfed,108.09,22.46,48.46,3.46,2.775,43.678
+Pigeonpea,8.89,Black,Zaid,Canal,89.57,27.34,90.77,1.13,1.082,9.619
+Soybean,5.16,Sandy,Kharif,Tubewell,90.23,29.23,120.62,1.56,1.459,7.528
+Banana,17.2,Clay,Whole Year,Sprinkler,139.27,30.77,234.77,33.17,37.447,644.088
+Soybean,12.22,Black,Kharif,Sprinkler,96.02,28.24,85.93,1.56,1.692,20.676
+Maize,3.39,Clay,Kharif,Drip,130.52,31.88,183.07,3.29,2.625,8.899
+Maize,5.13,Laterite,Zaid,Sprinkler,128.43,30.13,65.53,3.52,2.988,15.328
+Tomato,17.25,Loamy,Rabi,Canal,72.99,20.41,203.58,30.01,29.606,510.704
+Soybean,10.55,Clay,Kharif,Rainfed,106.44,22.54,87.37,1.75,1.408,14.854
+Sugarcane,12.43,Black,Whole Year,Drip,131.71,22.36,129.15,79.52,83.62,1039.397
+Banana,17.66,Sandy,Zaid,Drip,157.69,32.07,134.68,32.67,29.514,521.217
+Cotton,12.14,Sandy,Kharif,Rainfed,69.93,23.06,159.02,1.88,1.669,20.262
+Banana,5.94,Red,Whole Year,Sprinkler,123.29,25.7,248.15,38.83,35.434,210.478
+Groundnut,14.71,Sandy,Kharif,Tubewell,72.58,34.72,48.23,2.02,1.796,26.419
+Soybean,12.82,Laterite,Rabi,Canal,122.46,21.54,159.06,1.71,1.356,17.384
+Soybean,5.08,Alluvial,Whole Year,Rainfed,81.22,24.4,170.96,1.83,1.373,6.975
+Onion,14.52,Alluvial,Kharif,Drip,73.69,23.31,61.11,17.71,21.274,308.898
+Mustard,3.52,Laterite,Rabi,Drip,32.44,18.84,106.53,1.64,1.598,5.625
+Pigeonpea,13.87,Red,Whole Year,Drip,123.11,25.34,69.97,1.23,1.115,15.465
+Tomato,14.78,Sandy,Zaid,Drip,47.74,24.76,250.51,29.04,26.026,384.664
+Tomato,9.03,Loamy,Rabi,Drip,55.6,23.69,162.1,27.64,30.202,272.724
+Tomato,13.03,Sandy,Whole Year,Canal,50.39,25.67,198.25,25.98,21.699,282.738
+Maize,0.76,Laterite,Rabi,Canal,105.97,27.85,81.66,3.27,2.913,2.214
+Sugarcane,3.17,Alluvial,Whole Year,Tubewell,118.0,25.1,248.38,78.52,78.086,247.533
+Mustard,15.92,Loamy,Rabi,Canal,29.95,24.24,235.58,1.74,1.507,23.991
+Cotton,11.5,Black,Kharif,Canal,60.42,28.6,90.83,2.46,2.553,29.36
+Chickpea,12.52,Alluvial,Rabi,Sprinkler,73.99,17.75,223.54,1.38,1.319,16.514
+Tomato,17.23,Loamy,Rabi,Canal,57.98,21.49,131.22,25.81,26.948,464.314
+Chickpea,3.11,Loamy,Rabi,Drip,38.78,16.67,52.58,1.28,1.274,3.962
+Pigeonpea,7.6,Black,Kharif,Tubewell,51.75,25.87,175.07,1.34,1.352,10.275
+Soybean,13.61,Loamy,Kharif,Rainfed,75.57,29.36,222.1,1.84,1.648,22.429
+Banana,2.88,Sandy,Whole Year,Tubewell,151.53,24.2,211.17,34.53,32.868,94.66
+Cotton,6.77,Sandy,Kharif,Sprinkler,67.12,40.01,58.47,2.28,1.643,11.123
+Groundnut,15.13,Laterite,Kharif,Canal,72.18,26.72,150.61,1.8,1.774,26.841
+Chickpea,13.23,Sandy,Rabi,Sprinkler,57.03,17.84,51.39,1.31,1.248,16.511
+Tomato,14.55,Laterite,Zaid,Tubewell,50.4,27.55,233.25,26.73,25.748,374.633
+Potato,7.19,Black,Rabi,Tubewell,48.89,19.01,94.92,23.82,23.398,168.232
+Wheat,13.46,Loamy,Rabi,Drip,87.35,18.42,70.98,3.51,4.2,56.532
+Banana,9.61,Sandy,Whole Year,Rainfed,109.28,16.39,78.99,41.8,28.205,271.05
+Soybean,1.98,Alluvial,Kharif,Canal,82.35,26.9,159.43,1.43,1.46,2.891
+Banana,12.77,Loamy,Whole Year,Rainfed,221.24,28.27,46.91,39.55,31.829,406.456
+Tomato,10.77,Black,Zaid,Sprinkler,117.06,27.35,204.03,28.92,26.42,284.543
+Sugarcane,17.97,Red,Whole Year,Tubewell,164.11,23.22,88.77,78.28,71.025,1276.319
+Tomato,8.18,Alluvial,Zaid,Rainfed,82.09,21.11,56.31,26.24,25.453,208.206
+Cotton,8.3,Loamy,Kharif,Drip,124.49,26.9,105.55,2.41,2.052,17.032
+Potato,14.95,Red,Rabi,Tubewell,81.02,18.23,45.96,22.95,20.711,309.629
+Rice,15.31,Red,Whole Year,Canal,197.95,25.58,146.79,4.78,3.996,61.179
+Groundnut,14.3,Clay,Zaid,Tubewell,68.31,20.21,187.33,2.08,1.714,24.51
+Sugarcane,0.67,Sandy,Whole Year,Sprinkler,130.64,22.0,155.58,68.71,65.192,43.679
+Tomato,15.84,Laterite,Whole Year,Sprinkler,25.37,20.52,56.47,30.97,21.4,338.976
+Banana,10.66,Clay,Whole Year,Canal,235.74,23.25,209.4,42.59,35.989,383.643
+Cotton,15.65,Laterite,Kharif,Sprinkler,78.36,28.95,181.34,2.08,2.332,36.496
+Onion,13.38,Sandy,Kharif,Rainfed,87.8,26.6,68.11,24.14,16.396,219.378
+Onion,11.35,Laterite,Kharif,Sprinkler,62.55,22.18,107.69,18.87,19.343,219.543
+Soybean,8.69,Sandy,Kharif,Drip,104.99,25.91,239.68,1.72,1.853,16.103
+Banana,10.86,Loamy,Whole Year,Tubewell,76.68,31.22,83.41,38.49,33.399,362.713
+Potato,16.05,Alluvial,Rabi,Drip,88.26,23.2,127.58,26.49,24.993,401.138
+Sugarcane,3.05,Sandy,Whole Year,Tubewell,137.54,24.45,258.78,82.25,71.359,217.645
+Groundnut,15.8,Loamy,Kharif,Rainfed,129.83,31.23,100.88,1.76,1.582,24.996
+Potato,15.0,Alluvial,Rabi,Drip,41.21,17.38,239.88,23.37,25.45,381.75
+Sugarcane,9.76,Alluvial,Whole Year,Tubewell,265.93,24.79,216.38,80.76,74.683,728.906
+Mustard,15.67,Alluvial,Rabi,Drip,62.48,12.88,106.75,1.7,1.54,24.132
+Potato,17.82,Loamy,Rabi,Canal,75.37,14.23,58.23,25.34,24.739,440.849
+Maize,14.72,Sandy,Kharif,Tubewell,97.06,26.73,164.66,3.7,3.653,53.772
+Rice,12.38,Sandy,Kharif,Canal,289.53,28.87,126.35,3.94,3.644,45.113
+Soybean,10.82,Clay,Whole Year,Tubewell,106.48,25.43,199.2,1.52,1.358,14.694
+Sugarcane,13.0,Red,Zaid,Tubewell,133.9,28.71,157.22,74.79,62.849,817.037
+Cotton,10.61,Laterite,Kharif,Drip,87.25,24.95,213.8,2.42,2.331,24.732
+Maize,15.22,Sandy,Zaid,Sprinkler,81.91,26.01,171.55,3.53,3.432,52.235
+Cotton,7.13,Laterite,Kharif,Tubewell,87.93,31.72,198.39,2.41,2.141,15.265
+Cotton,2.59,Alluvial,Kharif,Tubewell,127.59,26.46,141.91,2.49,2.252,5.833
+Sugarcane,1.38,Black,Whole Year,Drip,232.03,27.87,196.07,82.28,86.147,118.883
+Sugarcane,1.86,Clay,Whole Year,Drip,156.36,29.4,87.28,74.53,72.802,135.412
+Banana,15.17,Laterite,Whole Year,Sprinkler,151.96,30.05,159.46,37.91,42.093,638.551
+Rice,14.16,Clay,Kharif,Drip,166.34,22.56,97.74,4.5,4.292,60.775
+Wheat,16.03,Red,Rabi,Canal,64.93,15.39,50.52,3.97,3.678,58.958
+Groundnut,3.77,Loamy,Zaid,Tubewell,79.15,27.58,154.41,1.79,2.209,8.328
+Maize,7.58,Clay,Rabi,Canal,132.38,23.56,189.06,3.53,3.445,26.113
+Maize,13.16,Clay,Rabi,Canal,116.94,20.43,154.02,3.03,3.265,42.967
+Soybean,7.88,Red,Kharif,Rainfed,89.93,26.23,173.58,1.91,1.646,12.97
+Onion,15.78,Laterite,Rabi,Tubewell,89.76,26.34,144.36,19.35,17.899,282.446
+Banana,14.17,Sandy,Zaid,Sprinkler,110.23,27.61,153.46,33.51,29.807,422.365
+Pigeonpea,7.14,Alluvial,Kharif,Sprinkler,70.45,26.3,175.83,1.25,1.288,9.196
+Maize,13.34,Black,Rabi,Tubewell,124.3,20.86,180.29,3.1,2.912,38.846
+Tomato,8.96,Clay,Rabi,Canal,89.96,29.76,107.26,25.72,23.003,206.107
+Banana,7.88,Red,Whole Year,Rainfed,178.54,24.76,69.04,37.69,32.441,255.635
+Pigeonpea,15.31,Alluvial,Kharif,Tubewell,86.7,24.46,245.5,1.23,1.315,20.133
+Chickpea,10.41,Laterite,Rabi,Tubewell,36.79,17.56,111.64,1.33,1.135,11.815
+Banana,12.28,Red,Whole Year,Canal,202.19,22.36,162.76,38.93,33.902,416.317
+Onion,13.66,Sandy,Kharif,Tubewell,45.57,21.91,219.28,23.01,22.635,309.194
+Cotton,11.78,Red,Kharif,Drip,114.84,24.71,164.68,2.3,2.236,26.34
+Soybean,2.41,Red,Kharif,Tubewell,135.13,19.4,144.71,1.81,1.384,3.335
+Sugarcane,6.49,Alluvial,Whole Year,Rainfed,274.68,21.85,178.07,77.92,64.514,418.696
+Onion,16.99,Laterite,Rabi,Rainfed,82.88,18.5,76.54,21.59,16.3,276.937
+Wheat,7.53,Sandy,Rabi,Canal,70.09,18.01,239.43,3.37,3.598,27.093
+Tomato,4.74,Loamy,Zaid,Tubewell,100.75,18.57,187.84,29.77,26.456,125.401
+Pigeonpea,8.66,Alluvial,Kharif,Drip,54.13,23.41,238.15,1.25,1.119,9.691
+Pigeonpea,8.12,Clay,Kharif,Drip,98.46,26.31,180.69,1.3,1.248,10.134
+Tomato,6.36,Clay,Rabi,Drip,93.58,29.44,186.31,28.42,27.092,172.305
+Sugarcane,5.67,Red,Whole Year,Drip,228.18,33.47,238.4,84.09,68.762,389.881
+Banana,16.68,Alluvial,Whole Year,Tubewell,180.0,30.96,137.02,42.27,45.359,756.588
+Cotton,2.83,Alluvial,Kharif,Drip,86.19,15.58,52.86,1.87,1.796,5.083
+Soybean,10.07,Red,Kharif,Rainfed,109.72,22.9,199.9,1.71,1.386,13.957
+Groundnut,14.7,Alluvial,Kharif,Drip,40.82,28.71,242.54,2.24,1.768,25.99
+Chickpea,2.22,Laterite,Zaid,Tubewell,30.62,15.75,242.28,1.23,1.034,2.295
+Maize,16.34,Sandy,Kharif,Drip,83.44,21.04,254.64,4.08,3.595,58.742
+Potato,13.38,Alluvial,Rabi,Canal,68.15,19.52,154.59,22.49,27.885,373.101
+Cotton,9.6,Black,Rabi,Sprinkler,78.46,29.11,240.98,2.07,2.136,20.506
+Pigeonpea,12.97,Black,Kharif,Rainfed,97.59,34.84,75.02,1.09,0.922,11.958
+Wheat,11.76,Laterite,Rabi,Rainfed,88.27,14.85,254.13,4.0,3.624,42.618
+Potato,0.97,Loamy,Rabi,Canal,40.23,18.77,178.03,23.73,24.508,23.773
+Mustard,7.64,Laterite,Rabi,Sprinkler,39.29,19.22,166.75,1.79,1.59,12.148
+Mustard,8.82,Black,Rabi,Drip,36.71,22.09,70.27,1.43,1.124,9.914
+Maize,8.05,Sandy,Zaid,Rainfed,139.72,24.84,224.72,3.2,2.424,19.513
+Soybean,9.34,Red,Kharif,Rainfed,131.59,25.73,254.54,1.41,1.387,12.955
+Cotton,13.59,Sandy,Kharif,Sprinkler,69.78,29.62,75.36,1.9,1.836,24.951
+Rice,8.58,Sandy,Kharif,Canal,241.13,30.97,131.28,4.6,4.084,35.041
+Sugarcane,11.03,Clay,Whole Year,Sprinkler,124.05,33.5,196.18,83.24,67.901,748.948
+Onion,13.44,Red,Kharif,Tubewell,39.55,23.64,258.01,19.62,18.683,251.1
+Onion,16.44,Clay,Kharif,Rainfed,95.78,16.43,116.72,23.74,17.585,289.097
+Mustard,7.21,Loamy,Rabi,Tubewell,53.57,18.02,170.8,1.53,1.755,12.654
+Cotton,10.08,Black,Kharif,Tubewell,63.51,25.15,180.35,2.0,2.209,22.267
+Rice,2.71,Loamy,Kharif,Canal,299.69,34.99,229.35,4.67,4.055,10.989
+Maize,15.0,Sandy,Rabi,Tubewell,143.99,28.82,158.48,3.73,3.145,47.175
+Banana,9.14,Laterite,Whole Year,Drip,216.42,32.01,102.22,35.95,39.742,363.242
+Maize,5.21,Loamy,Zaid,Drip,100.26,31.17,236.65,3.98,4.138,21.559
+Maize,12.03,Laterite,Kharif,Drip,51.24,27.2,175.85,3.43,3.52,42.346
+Cotton,17.02,Laterite,Kharif,Sprinkler,78.15,29.39,134.89,1.95,2.12,36.082
+Onion,15.72,Red,Rabi,Canal,56.59,19.46,157.79,17.65,18.62,292.706
+Pigeonpea,15.4,Sandy,Kharif,Tubewell,55.18,23.89,56.38,1.13,0.931,14.337
+Groundnut,5.25,Laterite,Zaid,Sprinkler,52.36,25.69,57.54,2.17,1.922,10.091
+Sugarcane,17.33,Black,Whole Year,Sprinkler,146.14,35.58,85.83,73.15,68.376,1184.956
+Sugarcane,3.33,Black,Whole Year,Drip,163.24,26.99,161.1,73.48,88.058,293.233
+Sugarcane,11.18,Clay,Whole Year,Rainfed,169.02,26.13,181.04,86.58,73.412,820.746
+Pigeonpea,11.42,Black,Kharif,Canal,56.09,33.85,200.38,1.4,1.249,14.264
+Onion,2.12,Red,Rabi,Drip,58.44,19.88,55.72,19.16,19.994,42.387
+Mustard,17.84,Laterite,Rabi,Sprinkler,48.73,15.27,179.36,1.63,1.6,28.544
+Cotton,10.05,Alluvial,Kharif,Tubewell,62.89,25.36,98.94,1.99,1.882,18.914
+Groundnut,8.46,Sandy,Kharif,Sprinkler,28.58,34.78,190.88,2.12,1.752,14.822
+Pigeonpea,7.34,Red,Kharif,Sprinkler,90.99,28.73,193.52,1.25,1.423,10.445
+Tomato,10.56,Alluvial,Rabi,Rainfed,121.94,23.91,125.98,24.82,21.95,231.792
+Chickpea,4.73,Red,Rabi,Rainfed,27.69,20.47,212.53,1.39,1.148,5.43
+Mustard,7.37,Black,Rabi,Drip,33.9,17.55,216.92,1.69,1.584,11.674
+Maize,17.73,Clay,Rabi,Rainfed,125.62,30.03,82.73,3.65,2.352,41.701
+Maize,9.8,Red,Zaid,Drip,90.11,32.7,81.68,4.06,3.608,35.358
+Pigeonpea,1.98,Alluvial,Kharif,Sprinkler,77.35,28.63,127.15,1.27,1.228,2.431
+Mustard,12.32,Red,Rabi,Drip,27.16,18.34,165.33,1.69,1.51,18.603
+Mustard,12.07,Laterite,Rabi,Tubewell,37.44,14.67,181.65,1.38,1.337,16.138
+Cotton,13.32,Alluvial,Kharif,Canal,39.49,28.7,84.19,2.06,1.992,26.533
+Groundnut,9.17,Clay,Kharif,Rainfed,105.78,26.06,163.15,2.05,1.793,16.442
+Wheat,0.83,Loamy,Rabi,Sprinkler,71.16,17.24,198.02,4.18,5.148,4.273
+Soybean,16.37,Loamy,Kharif,Sprinkler,147.05,21.11,249.34,1.59,1.566,25.635
+Wheat,8.46,Loamy,Kharif,Tubewell,81.29,18.33,159.15,4.41,4.083,34.542
+Pigeonpea,14.43,Loamy,Kharif,Canal,116.62,28.38,130.82,1.41,1.329,19.177
+Potato,9.59,Laterite,Rabi,Drip,72.27,11.36,47.97,21.01,20.245,194.15
+Wheat,16.28,Red,Rabi,Drip,80.36,17.44,249.67,3.73,4.095,66.667
+Tomato,4.23,Sandy,Kharif,Tubewell,76.83,26.17,171.15,24.49,25.699,108.707
+Potato,13.95,Laterite,Rabi,Tubewell,44.1,28.33,240.38,21.59,20.298,283.157
+Pigeonpea,17.78,Loamy,Kharif,Canal,74.72,28.54,159.95,1.45,1.573,27.968
+Onion,7.04,Clay,Kharif,Sprinkler,75.07,25.29,230.51,23.99,21.585,151.958
+Tomato,12.67,Clay,Kharif,Canal,106.07,20.08,177.92,26.59,23.589,298.873
+Pigeonpea,7.71,Sandy,Kharif,Rainfed,104.24,30.81,131.28,1.39,1.082,8.342
+Potato,15.09,Alluvial,Rabi,Rainfed,41.59,15.18,189.61,21.74,20.138,303.882
+Potato,7.71,Red,Rabi,Rainfed,84.42,15.91,58.28,21.28,19.461,150.044
+Tomato,11.33,Clay,Zaid,Rainfed,70.84,23.77,82.26,29.4,21.282,241.125
+Onion,14.93,Loamy,Rabi,Drip,61.3,21.35,214.05,20.4,24.472,365.367
+Rice,17.43,Sandy,Kharif,Drip,254.15,23.7,207.96,4.26,3.902,68.012
+Onion,4.32,Clay,Rabi,Sprinkler,45.59,19.93,163.73,19.94,19.878,85.873
+Wheat,14.29,Alluvial,Rabi,Drip,57.71,20.82,237.0,3.83,4.792,68.478
+Tomato,16.72,Loamy,Kharif,Drip,98.29,25.47,212.95,29.43,31.066,519.424
+Onion,8.27,Red,Kharif,Drip,73.34,28.16,240.34,22.84,19.137,158.263
+Maize,12.43,Black,Zaid,Sprinkler,69.65,20.25,259.25,3.59,3.234,40.199
+Banana,14.71,Black,Rabi,Drip,247.98,31.1,147.78,32.81,28.642,421.324
+Onion,10.32,Clay,Kharif,Sprinkler,94.3,16.78,69.08,20.63,17.072,176.183
+Maize,17.92,Loamy,Rabi,Sprinkler,90.06,21.86,177.09,3.31,3.83,68.634
+Soybean,5.73,Alluvial,Kharif,Rainfed,88.42,27.28,51.56,1.78,1.413,8.096
+Sugarcane,14.17,Black,Whole Year,Drip,242.47,21.99,128.3,74.16,63.868,905.01
+Groundnut,1.43,Clay,Zaid,Sprinkler,95.28,23.07,120.02,1.83,1.645,2.352
+Tomato,6.38,Sandy,Kharif,Tubewell,99.45,19.85,84.34,24.81,20.509,130.847
+Wheat,9.49,Clay,Whole Year,Sprinkler,50.34,27.79,117.3,3.3,2.831,26.866
+Banana,9.79,Black,Whole Year,Drip,156.19,29.38,253.03,36.88,38.237,374.34
+Banana,14.38,Red,Whole Year,Drip,228.8,27.01,250.48,39.72,39.383,566.328
+Onion,12.36,Loamy,Whole Year,Rainfed,45.44,26.37,229.39,23.62,18.788,232.22
+Mustard,7.67,Loamy,Rabi,Tubewell,46.31,16.46,252.94,1.33,1.587,12.172
+Mustard,4.03,Red,Rabi,Sprinkler,74.59,18.42,233.75,1.76,1.597,6.436
+Maize,13.58,Red,Rabi,Drip,111.4,28.48,225.17,3.43,4.125,56.017
+Pigeonpea,8.15,Red,Kharif,Canal,50.3,29.14,240.98,1.34,1.384,11.28
+Pigeonpea,6.28,Alluvial,Kharif,Rainfed,101.86,27.43,216.56,1.14,1.153,7.241
+Potato,16.95,Alluvial,Rabi,Drip,78.05,20.12,234.1,25.02,28.204,478.058
+Onion,17.19,Loamy,Kharif,Rainfed,70.65,24.49,43.21,18.7,20.198,347.204
+Cotton,5.47,Sandy,Kharif,Drip,99.11,30.88,144.7,1.9,1.956,10.699
+Wheat,1.86,Black,Rabi,Tubewell,59.8,26.14,181.21,4.19,3.554,6.61
+Chickpea,16.5,Loamy,Rabi,Drip,20.23,17.22,53.52,1.25,1.231,20.312
+Sugarcane,4.29,Red,Whole Year,Sprinkler,214.93,27.26,207.45,73.58,76.106,326.495
+Cotton,13.4,Loamy,Kharif,Drip,50.36,28.58,55.6,2.3,1.93,25.862
+Mustard,15.42,Black,Rabi,Drip,37.09,18.11,45.0,1.7,1.448,22.328
+Soybean,15.12,Loamy,Kharif,Canal,130.41,29.17,75.16,1.44,1.544,23.345
+Pigeonpea,11.02,Loamy,Zaid,Drip,75.65,26.43,256.84,1.41,1.386,15.274
+Maize,8.65,Alluvial,Rabi,Rainfed,90.67,28.75,40.03,3.06,3.42,29.583
+Maize,13.47,Laterite,Kharif,Tubewell,66.88,26.72,128.49,3.62,3.017,40.639
+Wheat,13.95,Alluvial,Rabi,Tubewell,43.74,25.12,48.53,4.11,3.191,44.514
+Cotton,14.93,Black,Rabi,Sprinkler,121.36,40.35,83.52,1.91,1.478,22.067
+Rice,12.14,Loamy,Kharif,Canal,205.62,27.62,159.88,3.91,4.956,60.166
+Sugarcane,3.47,Loamy,Whole Year,Rainfed,150.25,28.45,112.97,69.48,75.094,260.576
+Wheat,11.51,Black,Rabi,Tubewell,72.26,20.83,239.47,4.15,3.918,45.096
+Sugarcane,11.29,Laterite,Whole Year,Canal,218.35,35.39,94.86,78.85,65.983,744.948
+Sugarcane,4.45,Loamy,Whole Year,Rainfed,156.12,25.46,148.17,68.62,68.511,304.874
+Groundnut,15.07,Black,Zaid,Sprinkler,78.02,33.2,227.68,1.7,1.682,25.348
+Banana,10.02,Red,Whole Year,Drip,112.35,22.97,136.48,33.35,31.64,317.033
+Potato,13.04,Alluvial,Rabi,Drip,87.52,23.75,131.59,22.52,24.083,314.042
+Onion,17.38,Sandy,Rabi,Drip,65.16,16.6,206.25,23.19,21.091,366.562
+Banana,5.0,Black,Whole Year,Sprinkler,168.47,24.22,128.84,38.69,38.013,190.065
+Potato,5.19,Black,Rabi,Sprinkler,41.31,18.73,147.48,22.36,21.648,112.353
+Wheat,16.72,Sandy,Rabi,Drip,50.51,15.81,156.47,4.29,3.64,60.861
+Groundnut,2.7,Laterite,Kharif,Tubewell,86.91,27.89,208.79,1.87,1.968,5.314
+Banana,8.18,Black,Whole Year,Tubewell,220.67,31.89,217.15,33.16,27.815,227.527
+Banana,6.81,Clay,Whole Year,Drip,228.53,29.8,232.48,33.26,36.974,251.793
+Onion,11.92,Red,Zaid,Tubewell,87.83,21.35,157.48,18.44,14.363,171.207
+Maize,14.36,Red,Zaid,Tubewell,60.42,25.29,110.71,4.04,3.92,56.291
+Cotton,5.2,Alluvial,Kharif,Drip,46.31,33.17,190.33,1.95,2.142,11.138
+Wheat,14.72,Alluvial,Rabi,Tubewell,75.18,23.12,228.74,4.23,4.248,62.531
+Tomato,6.69,Alluvial,Rabi,Tubewell,118.94,21.61,106.47,24.25,24.262,162.313
+Wheat,5.9,Black,Rabi,Rainfed,49.31,28.3,198.21,4.24,3.29,19.411
+Onion,9.59,Alluvial,Kharif,Drip,35.67,16.8,94.93,22.04,20.104,192.797
+Soybean,9.18,Laterite,Kharif,Drip,174.91,20.98,62.18,1.58,1.186,10.887
+Onion,1.69,Red,Rabi,Rainfed,52.43,19.54,125.15,23.62,19.302,32.62
+Pigeonpea,3.67,Red,Whole Year,Canal,91.01,27.67,166.65,1.27,1.244,4.565
+Chickpea,12.89,Laterite,Rabi,Rainfed,45.22,10.0,149.93,1.36,1.044,13.457
+Pigeonpea,2.08,Sandy,Kharif,Rainfed,81.1,19.97,163.08,1.35,1.09,2.267
+Cotton,6.94,Loamy,Kharif,Drip,108.0,28.58,171.53,2.4,2.346,16.281
+Rice,1.03,Black,Kharif,Canal,199.38,27.05,173.88,3.92,4.509,4.644
+Cotton,2.89,Loamy,Kharif,Sprinkler,54.75,29.46,43.89,1.97,1.812,5.237
+Sugarcane,13.1,Black,Whole Year,Drip,174.15,34.08,212.22,77.86,83.775,1097.453
+Soybean,0.75,Alluvial,Kharif,Sprinkler,97.25,30.35,137.26,1.51,1.471,1.103
+Pigeonpea,2.79,Clay,Kharif,Rainfed,70.61,24.16,133.51,1.33,1.084,3.024
+Potato,14.0,Alluvial,Rabi,Canal,52.18,13.51,191.97,26.46,24.809,347.326
+Rice,9.86,Loamy,Kharif,Drip,235.03,32.07,245.67,4.78,5.012,49.418
+Chickpea,16.82,Laterite,Rabi,Rainfed,49.7,20.42,88.51,1.55,1.326,22.303
+Tomato,0.63,Clay,Zaid,Rainfed,65.96,30.21,48.51,27.83,19.108,12.038
+Onion,16.33,Laterite,Kharif,Tubewell,70.08,18.58,42.22,19.49,16.96,276.957
+Banana,13.65,Black,Whole Year,Drip,119.55,29.82,235.23,32.52,36.177,493.816
+Potato,10.88,Clay,Zaid,Rainfed,80.44,14.93,43.98,25.98,19.649,213.781
+Onion,3.34,Alluvial,Rabi,Tubewell,45.63,15.72,212.45,17.67,18.528,61.884
+Pigeonpea,2.23,Sandy,Kharif,Sprinkler,100.22,27.55,65.58,1.1,1.024,2.284
+Sugarcane,7.06,Loamy,Whole Year,Tubewell,185.63,28.01,211.73,85.64,92.24,651.214
+Rice,12.99,Alluvial,Kharif,Sprinkler,198.72,32.19,105.69,4.58,4.799,62.339
+Onion,5.15,Loamy,Rabi,Tubewell,51.07,25.5,112.95,20.47,19.881,102.387
+Potato,14.13,Laterite,Rabi,Canal,40.53,15.37,135.29,27.42,22.907,323.676
+Mustard,15.24,Alluvial,Rabi,Rainfed,54.04,21.01,193.2,1.36,1.472,22.433
+Maize,4.94,Black,Zaid,Tubewell,69.47,16.79,197.15,3.41,2.923,14.44
+Chickpea,5.48,Loamy,Rabi,Tubewell,51.02,20.1,92.63,1.51,1.513,8.291
+Maize,11.26,Loamy,Rabi,Canal,116.11,24.51,141.53,3.98,4.185,47.123
+Wheat,9.56,Loamy,Rabi,Tubewell,53.08,16.91,43.3,3.74,3.478,33.25
+Onion,11.05,Sandy,Kharif,Sprinkler,75.32,24.74,150.74,18.66,17.898,197.773
+Sugarcane,16.87,Clay,Whole Year,Tubewell,163.67,21.91,118.88,87.69,70.851,1195.256
+Onion,1.73,Black,Rabi,Drip,56.08,26.86,150.94,19.58,22.139,38.3
+Mustard,7.45,Red,Rabi,Drip,67.39,17.36,246.89,1.5,1.519,11.317
+Mustard,11.61,Red,Rabi,Rainfed,57.66,18.7,189.18,1.63,1.396,16.208
+Onion,0.94,Loamy,Rabi,Sprinkler,67.7,21.42,68.89,23.93,26.389,24.806
+Potato,4.07,Red,Rabi,Sprinkler,48.86,21.81,192.79,24.1,22.762,92.641
+Sugarcane,0.79,Red,Kharif,Drip,53.82,32.31,154.7,68.23,53.984,42.647
+Maize,10.02,Clay,Kharif,Drip,135.62,24.24,183.31,3.37,3.577,35.842
+Banana,16.75,Loamy,Whole Year,Rainfed,140.06,25.78,177.32,33.95,36.47,610.872
+Wheat,11.01,Clay,Rabi,Sprinkler,56.6,15.96,212.03,3.89,4.285,47.178
+Maize,16.99,Sandy,Kharif,Sprinkler,67.71,27.28,151.91,4.09,3.631,61.691
+Groundnut,1.05,Sandy,Kharif,Canal,85.64,32.52,231.93,1.91,2.084,2.188
+Wheat,5.12,Loamy,Rabi,Tubewell,104.17,16.7,192.95,3.65,3.889,19.912
+Chickpea,10.53,Black,Rabi,Sprinkler,59.97,17.97,123.34,1.53,1.638,17.248
+Banana,9.82,Alluvial,Whole Year,Tubewell,194.65,29.13,73.57,39.56,41.793,410.407
+Cotton,15.06,Alluvial,Kharif,Drip,103.65,27.54,160.23,2.02,2.346,35.331
+Wheat,10.7,Red,Rabi,Rainfed,55.04,22.33,98.41,4.31,3.426,36.658
+Wheat,9.29,Black,Kharif,Sprinkler,70.93,24.72,44.75,3.91,2.687,24.962
+Cotton,6.49,Red,Kharif,Sprinkler,62.36,25.74,68.52,2.37,2.105,13.661
+Pigeonpea,5.06,Alluvial,Kharif,Drip,88.78,27.89,215.95,1.34,1.441,7.291
+Sugarcane,8.9,Laterite,Whole Year,Canal,183.15,27.96,102.66,86.07,79.756,709.828
+Soybean,16.94,Clay,Kharif,Drip,70.98,25.58,205.67,1.62,1.685,28.544
+Groundnut,11.96,Alluvial,Zaid,Sprinkler,32.34,24.86,240.07,2.17,1.916,22.915
+Pigeonpea,9.36,Sandy,Kharif,Canal,75.79,31.17,98.87,1.28,1.085,10.156
+Soybean,5.84,Red,Rabi,Drip,60.72,29.5,147.51,1.87,1.363,7.96
+Maize,16.6,Laterite,Zaid,Drip,52.74,28.82,90.83,3.11,2.843,47.194
+Potato,16.88,Alluvial,Rabi,Tubewell,21.42,25.91,64.69,26.61,20.46,345.365
+Banana,6.21,Alluvial,Whole Year,Drip,182.41,30.96,149.64,37.0,44.878,278.692
+Sugarcane,8.74,Black,Whole Year,Drip,207.18,31.24,223.42,73.19,82.685,722.667
+Sugarcane,0.56,Black,Whole Year,Canal,155.56,24.12,146.43,86.83,89.357,50.04
+Mustard,8.09,Clay,Rabi,Tubewell,52.9,23.86,119.8,1.5,1.369,11.075
+Potato,12.76,Alluvial,Rabi,Rainfed,52.71,24.86,167.81,24.12,22.079,281.728
+Onion,14.37,Loamy,Whole Year,Drip,52.13,17.31,128.15,20.69,19.333,277.815
+Soybean,11.12,Alluvial,Rabi,Drip,113.59,23.23,66.76,1.43,1.288,14.323
+Groundnut,10.15,Laterite,Zaid,Sprinkler,83.99,28.23,239.78,1.98,2.023,20.533
+Maize,17.55,Black,Rabi,Canal,71.93,28.16,191.65,3.67,3.453,60.6
+Cotton,4.16,Black,Kharif,Canal,106.25,32.32,130.58,2.07,2.121,8.823
+Potato,7.43,Sandy,Rabi,Tubewell,100.19,20.78,110.57,21.87,24.622,182.941
+Rice,16.17,Red,Kharif,Tubewell,150.52,29.33,104.13,3.64,3.608,58.341
+Maize,6.59,Sandy,Whole Year,Drip,129.98,19.5,112.68,4.06,2.949,19.434
+Groundnut,8.53,Alluvial,Rabi,Canal,78.18,24.23,157.16,1.75,1.391,11.865
+Banana,15.2,Loamy,Whole Year,Sprinkler,257.22,29.93,245.68,36.2,39.748,604.17
+Cotton,12.69,Sandy,Kharif,Tubewell,70.52,30.05,226.94,2.17,2.34,29.695
+Rice,14.32,Clay,Kharif,Drip,262.08,22.45,136.09,4.33,4.212,60.316
+Wheat,16.94,Black,Rabi,Rainfed,52.19,24.32,61.25,3.35,2.747,46.534
+Banana,11.08,Laterite,Whole Year,Sprinkler,212.63,32.74,85.04,37.81,36.838,408.165
+Sugarcane,2.81,Black,Whole Year,Canal,229.99,27.84,161.02,89.3,88.36,248.292
+Maize,14.14,Alluvial,Kharif,Tubewell,99.62,32.93,162.43,4.16,3.736,52.827
+Rice,4.88,Sandy,Kharif,Drip,307.93,31.31,207.7,3.93,3.769,18.393
+Banana,14.46,Alluvial,Whole Year,Sprinkler,152.87,25.65,211.51,39.82,44.739,646.926
+Chickpea,13.2,Sandy,Rabi,Sprinkler,44.32,12.06,119.77,1.5,1.27,16.764
+Mustard,17.37,Loamy,Rabi,Tubewell,73.15,14.19,54.75,1.59,1.525,26.489
+Onion,8.83,Sandy,Kharif,Canal,54.84,14.33,229.84,23.93,20.374,179.902
+Potato,8.96,Clay,Rabi,Rainfed,40.3,21.3,146.99,28.31,23.612,211.564
+Wheat,15.95,Clay,Rabi,Canal,73.97,25.11,231.29,3.45,3.894,62.109
+Wheat,16.31,Sandy,Rabi,Drip,51.31,19.29,90.54,3.5,3.634,59.271
+Tomato,16.02,Loamy,Zaid,Tubewell,62.47,25.68,152.46,30.13,30.486,488.386
+Potato,9.84,Clay,Rabi,Drip,65.54,19.0,234.85,23.86,27.71,272.666
+Tomato,6.09,Alluvial,Rabi,Tubewell,76.38,24.3,226.52,29.88,33.486,203.93
+Rice,9.94,Red,Kharif,Sprinkler,231.78,26.35,190.69,4.63,4.462,44.352
+Maize,8.79,Loamy,Kharif,Tubewell,59.63,17.64,184.43,3.83,3.341,29.367
+Maize,15.83,Sandy,Rabi,Drip,117.54,25.64,234.5,3.68,3.95,62.529
+Cotton,13.08,Loamy,Kharif,Sprinkler,94.59,33.18,99.64,2.19,1.905,24.917
+Rice,9.18,Clay,Rabi,Tubewell,176.94,29.59,130.63,4.43,4.096,37.601
+Chickpea,13.01,Loamy,Rabi,Drip,75.77,22.52,204.6,1.43,1.447,18.825
+Cotton,10.61,Red,Kharif,Tubewell,97.08,31.23,234.91,2.48,2.38,25.252
+Pigeonpea,16.11,Clay,Zaid,Tubewell,88.99,26.11,115.76,1.38,1.032,16.626
+Mustard,10.86,Laterite,Rabi,Drip,62.7,20.41,62.87,1.52,1.384,15.03
+Wheat,9.84,Laterite,Rabi,Drip,84.63,15.44,77.27,3.86,3.51,34.538
+Rice,7.51,Red,Kharif,Rainfed,178.31,19.64,242.24,3.96,3.173,23.829
+Rice,2.24,Loamy,Zaid,Canal,167.3,29.04,198.2,4.13,3.922,8.785
+Sugarcane,8.08,Clay,Rabi,Rainfed,96.04,22.17,185.77,79.84,51.413,415.417
+Chickpea,16.48,Black,Rabi,Drip,59.49,26.01,50.26,1.21,1.222,20.139
+Wheat,1.55,Red,Rabi,Sprinkler,59.05,19.36,200.54,4.1,4.156,6.442
+Pigeonpea,9.85,Clay,Kharif,Canal,74.39,31.08,172.84,1.31,1.201,11.83
+Rice,5.47,Laterite,Kharif,Drip,302.08,26.71,66.37,4.14,4.108,22.471
+Groundnut,13.29,Black,Zaid,Canal,64.9,28.71,248.69,1.96,2.02,26.846
+Onion,2.26,Laterite,Kharif,Tubewell,86.15,11.91,92.62,24.27,16.943,38.291
+Tomato,4.16,Alluvial,Kharif,Drip,86.15,23.47,41.41,26.81,30.652,127.512
+Mustard,16.61,Loamy,Rabi,Tubewell,33.46,17.49,59.35,1.33,1.381,22.938
+Rice,15.81,Black,Kharif,Rainfed,190.23,21.6,56.87,3.78,3.13,49.485
+Mustard,6.79,Clay,Rabi,Canal,59.98,17.98,72.71,1.48,1.278,8.678
+Onion,5.94,Red,Kharif,Canal,72.2,31.09,186.96,19.08,16.645,98.871
+Tomato,0.51,Laterite,Zaid,Canal,30.67,27.49,67.07,25.76,20.015,10.208
+Mustard,9.43,Alluvial,Rabi,Sprinkler,42.71,19.6,175.73,1.41,1.592,15.013
+Rice,0.83,Sandy,Kharif,Tubewell,157.29,29.03,64.48,4.0,3.582,2.973
+Banana,10.74,Alluvial,Kharif,Drip,99.75,30.01,241.12,32.6,33.497,359.758
+Groundnut,5.89,Red,Zaid,Sprinkler,61.85,30.9,257.85,1.98,2.079,12.245
+Potato,0.61,Red,Kharif,Tubewell,61.01,22.4,74.17,24.92,17.691,10.792
+Groundnut,9.53,Laterite,Kharif,Drip,105.38,30.55,40.45,2.25,1.87,17.821
+Onion,6.49,Loamy,Kharif,Drip,43.49,16.41,170.36,22.9,20.92,135.771
+Maize,15.93,Alluvial,Rabi,Drip,121.66,26.11,175.7,3.58,3.899,62.111
+Cotton,13.47,Black,Kharif,Rainfed,74.89,23.37,45.89,2.51,2.073,27.923
+Groundnut,7.44,Clay,Kharif,Rainfed,66.51,26.77,79.26,2.16,1.767,13.146
+Onion,16.67,Black,Whole Year,Drip,97.97,17.45,87.54,22.02,17.42,290.391
+Onion,16.85,Alluvial,Kharif,Tubewell,56.31,23.76,145.04,24.14,24.486,412.589
+Cotton,3.93,Clay,Kharif,Drip,143.02,31.01,108.25,2.43,1.98,7.781
+Groundnut,17.29,Red,Zaid,Rainfed,99.6,30.3,100.53,2.15,2.088,36.102
+Tomato,15.88,Black,Rabi,Canal,107.8,29.76,155.53,23.23,19.338,307.087
+Rice,11.76,Alluvial,Kharif,Drip,225.91,25.6,137.3,4.42,5.518,64.892
+Mustard,0.69,Loamy,Rabi,Drip,45.24,18.25,121.6,1.42,1.851,1.277
+Soybean,14.06,Laterite,Kharif,Tubewell,106.49,25.43,132.17,1.57,1.572,22.102
+Onion,7.68,Laterite,Rabi,Sprinkler,68.23,25.98,100.15,18.39,16.545,127.066
+Wheat,17.04,Loamy,Rabi,Canal,39.95,11.82,157.77,3.36,3.052,52.006
+Banana,13.45,Sandy,Whole Year,Tubewell,98.05,29.29,176.55,37.52,34.227,460.353
+Maize,9.17,Black,Zaid,Canal,95.64,19.33,119.76,3.31,3.087,28.308
+Tomato,5.43,Loamy,Kharif,Rainfed,99.43,22.53,88.56,25.94,24.152,131.145
+Soybean,6.35,Loamy,Kharif,Tubewell,75.92,24.94,236.1,1.5,1.706,10.833
+Onion,1.43,Laterite,Whole Year,Drip,60.48,21.65,92.06,23.77,18.916,27.05
+Soybean,16.94,Black,Kharif,Canal,131.62,22.13,259.26,1.73,1.772,30.018
+Maize,12.69,Alluvial,Kharif,Canal,72.75,28.76,165.43,3.84,3.858,48.958
+Banana,3.21,Black,Whole Year,Drip,189.67,29.27,180.74,37.45,39.912,128.118
+Groundnut,7.2,Alluvial,Zaid,Canal,54.94,27.58,141.74,2.15,2.023,14.566
+Tomato,9.74,Alluvial,Zaid,Rainfed,50.05,22.83,70.27,25.89,21.718,211.533
+Tomato,3.82,Laterite,Kharif,Sprinkler,55.69,24.24,135.38,26.35,25.529,97.521
+Wheat,0.87,Sandy,Rabi,Canal,60.24,19.01,66.13,3.37,3.209,2.792
+Groundnut,8.15,Red,Kharif,Tubewell,89.82,24.83,139.73,1.85,2.105,17.156
+Cotton,15.09,Red,Kharif,Canal,98.6,30.67,146.93,2.34,2.108,31.81
+Chickpea,12.71,Alluvial,Rabi,Drip,56.88,19.01,67.33,1.29,1.515,19.256
+Banana,1.19,Red,Whole Year,Tubewell,246.96,21.84,180.78,43.39,34.802,41.414
+Mustard,6.2,Alluvial,Rabi,Sprinkler,41.97,15.89,178.32,1.62,1.779,11.03
+Maize,4.95,Laterite,Whole Year,Sprinkler,133.11,28.39,185.12,3.06,2.494,12.345
+Maize,17.57,Black,Zaid,Drip,101.92,20.81,105.72,3.98,3.351,58.877
+Onion,14.81,Black,Rabi,Canal,50.38,21.11,89.06,23.29,22.208,328.9
+Onion,2.11,Laterite,Rabi,Sprinkler,43.33,27.24,253.44,19.19,18.25,38.508
+Banana,17.07,Alluvial,Whole Year,Drip,175.41,37.7,215.16,33.08,40.079,684.149
+Potato,10.13,Black,Rabi,Sprinkler,69.24,22.56,121.63,24.61,23.596,239.027
+Mustard,7.61,Sandy,Rabi,Canal,30.98,15.68,61.51,1.62,1.393,10.601
+Maize,4.6,Alluvial,Kharif,Drip,137.39,27.9,124.38,4.04,4.031,18.543
+Groundnut,5.28,Laterite,Zaid,Sprinkler,65.59,29.97,214.58,1.88,1.719,9.076
+Rice,11.95,Sandy,Kharif,Rainfed,252.9,28.01,67.81,3.98,3.46,41.347
+Onion,16.45,Sandy,Kharif,Canal,53.49,15.67,176.21,19.14,16.225,266.901
+Groundnut,17.76,Laterite,Zaid,Sprinkler,84.42,24.89,182.94,2.28,2.243,39.836
+Banana,9.13,Clay,Zaid,Drip,98.98,34.97,169.8,39.35,30.848,281.642
+Maize,4.94,Alluvial,Kharif,Sprinkler,97.21,26.61,125.53,4.14,4.259,21.039
+Sugarcane,17.12,Black,Whole Year,Sprinkler,188.92,31.91,227.74,85.11,90.887,1555.985
+Soybean,8.27,Loamy,Kharif,Canal,87.82,24.26,96.27,1.65,1.629,13.472
+Maize,1.8,Red,Rabi,Canal,117.04,19.93,236.97,3.72,3.74,6.732
+Onion,16.59,Red,Rabi,Sprinkler,76.33,22.37,47.78,22.43,19.407,321.962
+Onion,14.11,Alluvial,Kharif,Rainfed,81.33,11.21,157.69,22.15,17.151,242.001
+Soybean,15.4,Laterite,Kharif,Sprinkler,197.44,27.25,202.74,1.68,1.42,21.868
+Mustard,12.4,Black,Rabi,Tubewell,65.62,14.22,132.85,1.68,1.45,17.98
+Cotton,4.27,Black,Kharif,Tubewell,94.27,20.94,183.24,2.54,2.228,9.514
+Banana,13.27,Laterite,Whole Year,Rainfed,109.25,24.02,236.69,39.89,34.491,457.696
+Groundnut,8.61,Clay,Zaid,Drip,97.13,25.93,149.27,2.18,2.147,18.486
+Banana,14.81,Laterite,Whole Year,Rainfed,188.53,30.11,110.91,33.47,37.394,553.805
+Wheat,0.7,Clay,Rabi,Sprinkler,73.33,24.6,130.26,3.58,3.813,2.669
+Cotton,3.51,Clay,Kharif,Rainfed,91.97,32.05,219.08,2.23,2.087,7.325
+Mustard,16.2,Laterite,Whole Year,Rainfed,68.26,12.72,43.57,1.49,1.017,16.475
+Soybean,13.42,Alluvial,Kharif,Drip,182.22,27.15,82.55,1.83,1.49,19.996
+Soybean,3.51,Black,Kharif,Drip,105.34,27.84,132.85,1.58,1.976,6.936
+Cotton,13.91,Clay,Kharif,Drip,101.7,34.38,148.88,2.3,1.976,27.486
+Rice,15.73,Loamy,Kharif,Sprinkler,216.79,35.72,63.73,4.73,4.058,63.832
+Wheat,17.26,Red,Rabi,Tubewell,57.83,19.16,206.04,3.5,3.552,61.308
+Chickpea,9.57,Alluvial,Rabi,Drip,60.44,18.68,157.7,1.16,1.471,14.077
+Maize,1.37,Red,Rabi,Tubewell,128.08,27.88,124.11,4.11,3.799,5.205
+Pigeonpea,4.8,Red,Kharif,Rainfed,111.43,32.96,134.42,1.13,1.024,4.915
+Banana,8.44,Clay,Whole Year,Canal,196.66,24.5,41.89,32.82,29.633,250.103
+Rice,14.69,Alluvial,Kharif,Tubewell,172.9,27.86,189.28,4.33,4.934,72.48
+Groundnut,8.69,Red,Zaid,Rainfed,61.13,19.98,145.38,1.87,1.574,13.678
+Wheat,12.36,Sandy,Rabi,Tubewell,45.34,19.76,184.17,3.43,3.151,38.946
+Pigeonpea,12.24,Clay,Kharif,Rainfed,100.57,29.97,211.17,1.28,1.059,12.962
+Groundnut,9.58,Alluvial,Kharif,Canal,72.94,32.49,213.5,1.84,1.744,16.708
+Rice,13.29,Laterite,Kharif,Tubewell,244.8,25.47,223.93,4.2,4.441,59.021
+Soybean,12.44,Alluvial,Kharif,Rainfed,97.39,21.7,240.27,1.45,1.361,16.931
+Sugarcane,15.35,Sandy,Whole Year,Drip,132.62,31.08,103.55,71.08,71.423,1096.343
+Banana,8.0,Alluvial,Whole Year,Rainfed,142.17,26.93,200.46,33.95,37.157,297.256
+Wheat,12.63,Sandy,Rabi,Canal,40.89,17.92,69.54,4.3,3.765,47.552
+Sugarcane,7.91,Sandy,Whole Year,Drip,116.74,32.23,164.21,74.24,69.652,550.947
+Mustard,12.01,Red,Rabi,Canal,58.19,19.31,223.62,1.5,1.474,17.703
+Chickpea,16.24,Laterite,Rabi,Canal,45.64,11.47,89.73,1.19,1.072,17.409
+Onion,13.55,Sandy,Kharif,Sprinkler,30.39,22.78,235.57,18.72,17.195,232.992
+Mustard,1.13,Clay,Rabi,Tubewell,33.35,11.39,63.74,1.45,1.194,1.349
+Groundnut,3.19,Clay,Kharif,Tubewell,75.36,28.74,136.21,1.87,1.975,6.3
+Groundnut,1.27,Clay,Zaid,Rainfed,45.96,28.9,65.11,2.21,1.652,2.098
+Chickpea,5.24,Black,Rabi,Sprinkler,43.81,19.41,128.09,1.46,1.59,8.332
+Chickpea,11.85,Laterite,Rabi,Drip,51.17,14.93,49.73,1.43,1.186,14.054
+Mustard,9.53,Alluvial,Rabi,Rainfed,51.72,13.94,164.95,1.64,1.514,14.428
+Wheat,8.68,Red,Rabi,Sprinkler,99.22,17.59,130.99,4.29,4.065,35.284
+Wheat,0.91,Clay,Zaid,Rainfed,81.87,13.02,240.43,4.41,3.327,3.028
+Mustard,14.63,Loamy,Rabi,Canal,61.51,22.44,145.79,1.72,1.657,24.242
+Tomato,11.73,Laterite,Kharif,Canal,119.19,27.27,240.07,23.07,23.209,272.242
+Onion,11.37,Red,Kharif,Canal,30.91,26.98,138.17,19.63,19.016,216.212
+Banana,3.8,Laterite,Whole Year,Canal,106.12,22.16,220.29,32.85,33.577,127.593
+Wheat,6.23,Loamy,Rabi,Rainfed,61.97,20.07,128.39,4.5,4.074,25.381
+Groundnut,17.47,Sandy,Zaid,Tubewell,118.66,25.56,146.79,1.9,1.917,33.49
+Groundnut,8.35,Clay,Kharif,Drip,54.0,30.38,231.77,2.01,1.857,15.506
+Tomato,6.68,Loamy,Zaid,Tubewell,112.57,24.81,212.88,28.33,28.622,191.195
+Tomato,9.39,Black,Zaid,Sprinkler,105.14,26.01,68.74,24.82,23.943,224.825
+Potato,2.61,Sandy,Rabi,Drip,58.92,19.96,179.81,27.84,29.157,76.1
+Mustard,11.77,Loamy,Rabi,Canal,40.43,13.16,101.62,1.63,1.6,18.832
+Maize,16.79,Clay,Zaid,Drip,70.59,24.88,117.26,4.15,4.15,69.678
+Chickpea,9.16,Clay,Rabi,Drip,60.74,16.87,140.6,1.42,1.389,12.723
+Sugarcane,8.36,Alluvial,Whole Year,Tubewell,184.07,28.5,90.37,85.2,88.215,737.477
+Rice,8.44,Laterite,Kharif,Rainfed,179.34,23.55,97.34,4.47,3.585,30.257
+Wheat,13.16,Black,Rabi,Drip,65.24,18.11,64.14,4.2,4.145,54.548
+Sugarcane,13.4,Clay,Whole Year,Sprinkler,115.72,33.03,56.72,88.46,68.583,919.012
+Rice,7.63,Alluvial,Kharif,Tubewell,178.8,35.08,210.59,4.15,4.399,33.564
+Mustard,17.8,Red,Whole Year,Canal,54.49,14.88,175.36,1.77,1.411,25.116
+Cotton,4.19,Laterite,Kharif,Tubewell,49.2,28.89,48.72,2.02,1.897,7.948
+Mustard,13.58,Clay,Rabi,Tubewell,45.94,10.34,86.79,1.77,1.424,19.338
+Wheat,4.69,Red,Rabi,Rainfed,87.29,21.67,143.05,3.9,3.348,15.702
+Groundnut,12.36,Alluvial,Zaid,Tubewell,72.19,34.68,202.09,1.91,1.787,22.087
+Tomato,14.98,Sandy,Kharif,Rainfed,106.92,25.42,203.58,29.57,23.343,349.678
+Onion,16.69,Black,Rabi,Rainfed,115.89,25.87,202.1,17.87,15.916,265.638
+Onion,17.67,Laterite,Kharif,Sprinkler,43.86,25.66,96.2,18.26,17.053,301.327
+Pigeonpea,16.6,Loamy,Kharif,Drip,116.76,28.66,109.35,1.32,1.319,21.895
+Wheat,10.24,Alluvial,Rabi,Sprinkler,83.15,12.25,93.26,3.42,3.898,39.916
+Potato,13.47,Red,Rabi,Tubewell,99.67,14.39,151.43,28.19,21.59,290.817
+Wheat,1.35,Red,Rabi,Tubewell,74.57,19.82,49.43,4.04,3.536,4.774
+Pigeonpea,14.14,Red,Kharif,Tubewell,61.48,30.78,42.1,1.29,1.177,16.643
+Wheat,1.47,Loamy,Rabi,Sprinkler,73.66,21.08,111.98,3.52,3.951,5.808
+Potato,8.41,Laterite,Whole Year,Canal,44.87,22.4,75.23,25.31,19.597,164.811
+Banana,12.1,Sandy,Whole Year,Rainfed,141.44,31.13,175.58,33.81,29.615,358.341
+Rice,5.33,Clay,Kharif,Drip,291.21,27.9,166.58,4.69,5.011,26.709
+Mustard,5.77,Black,Rabi,Drip,69.18,13.47,96.52,1.56,1.411,8.141
+Wheat,13.03,Laterite,Rabi,Sprinkler,74.7,23.62,189.66,4.02,3.701,48.224
+Maize,7.82,Laterite,Whole Year,Tubewell,159.27,21.35,103.8,3.08,2.291,17.916
+Soybean,14.13,Sandy,Kharif,Rainfed,65.77,30.35,243.97,1.76,1.561,22.057
+Soybean,16.27,Loamy,Kharif,Tubewell,92.7,27.99,252.58,1.64,2.007,32.654
+Tomato,2.57,Loamy,Rabi,Sprinkler,80.5,21.53,196.89,25.76,28.021,72.014
+Banana,11.3,Sandy,Whole Year,Rainfed,186.8,26.68,133.83,40.62,34.85,393.805
+Wheat,13.21,Alluvial,Rabi,Rainfed,92.37,26.08,139.35,4.24,3.65,48.217
+Chickpea,7.43,Sandy,Rabi,Tubewell,52.68,15.89,41.65,1.48,1.229,9.131
+Banana,8.43,Red,Whole Year,Rainfed,179.46,30.33,155.9,41.35,36.838,310.544
+Potato,4.51,Black,Rabi,Sprinkler,50.23,23.41,165.69,27.14,25.962,117.089
+Potato,1.16,Laterite,Rabi,Tubewell,54.56,16.41,83.19,22.39,19.889,23.071
+Rice,16.23,Clay,Kharif,Tubewell,320.0,31.93,51.27,4.01,3.67,59.564
+Groundnut,15.27,Laterite,Zaid,Tubewell,51.17,28.57,91.34,1.89,1.844,28.158
+Groundnut,6.81,Alluvial,Zaid,Canal,109.31,21.79,115.95,2.2,1.972,13.429
+Rice,11.06,Laterite,Kharif,Canal,214.85,27.5,224.66,4.23,4.262,47.138
+Sugarcane,16.38,Black,Whole Year,Drip,156.66,23.6,117.75,75.71,84.156,1378.475
+Tomato,4.82,Sandy,Kharif,Canal,52.03,19.03,225.5,24.37,21.1,101.702
+Cotton,4.35,Laterite,Kharif,Drip,84.74,27.58,112.34,2.24,2.307,10.035
+Onion,14.13,Sandy,Rabi,Canal,68.18,25.21,192.68,19.33,19.999,282.586
+Tomato,12.42,Clay,Rabi,Sprinkler,88.11,26.75,136.78,26.58,25.774,320.113
+Rice,15.88,Alluvial,Kharif,Canal,178.79,28.74,253.02,3.69,4.766,75.684
+Sugarcane,3.11,Alluvial,Whole Year,Sprinkler,122.23,34.08,254.27,82.82,80.421,250.109
+Wheat,1.96,Loamy,Rabi,Sprinkler,93.26,15.19,92.19,3.52,3.576,7.009
+Cotton,14.28,Red,Kharif,Sprinkler,76.97,28.23,206.4,1.89,2.13,30.416
+Pigeonpea,9.35,Red,Kharif,Drip,53.46,29.62,118.64,1.08,1.19,11.126
+Sugarcane,4.61,Alluvial,Whole Year,Drip,148.86,21.29,153.3,67.23,73.272,337.784
+Maize,17.56,Black,Kharif,Tubewell,100.99,23.95,257.39,4.12,4.081,71.662
+Wheat,16.86,Alluvial,Rabi,Tubewell,75.02,16.53,244.44,3.57,4.239,71.47
+Groundnut,2.9,Black,Kharif,Rainfed,104.92,30.64,196.86,2.08,1.862,5.4
+Tomato,12.61,Red,Kharif,Sprinkler,112.12,26.94,42.0,24.95,21.603,272.414
+Rice,16.42,Sandy,Kharif,Drip,172.66,26.94,133.78,4.92,4.369,71.739
+Chickpea,15.5,Laterite,Rabi,Canal,46.83,21.0,178.55,1.47,1.424,22.072
+Rice,3.06,Alluvial,Kharif,Sprinkler,190.81,29.45,122.6,4.41,4.7,14.382
+Pigeonpea,7.95,Black,Kharif,Tubewell,59.7,25.54,237.18,1.36,1.448,11.512
+Tomato,14.06,Clay,Rabi,Drip,107.86,28.2,56.26,26.19,24.609,346.003
+Soybean,10.74,Clay,Kharif,Rainfed,98.7,22.46,110.93,1.54,1.248,13.404
+Soybean,9.58,Loamy,Kharif,Canal,89.64,23.14,258.62,1.79,1.828,17.512
+Groundnut,17.17,Black,Zaid,Rainfed,47.73,28.51,177.3,2.11,1.753,30.099
+Wheat,5.75,Black,Rabi,Canal,59.17,12.17,257.91,3.89,3.569,20.522
+Soybean,11.62,Loamy,Kharif,Canal,91.62,26.1,190.2,1.7,1.863,21.648
+Cotton,13.6,Clay,Kharif,Canal,101.04,27.51,73.43,2.43,2.056,27.962
+Soybean,11.75,Sandy,Kharif,Canal,67.76,23.52,80.45,1.64,1.409,16.556
+Rice,1.82,Red,Kharif,Drip,169.73,27.4,50.03,4.02,3.953,7.194
+Banana,15.6,Laterite,Whole Year,Rainfed,125.01,32.52,104.33,39.35,35.422,552.583
+Potato,7.13,Black,Zaid,Drip,58.77,16.39,195.08,20.58,22.983,163.869
+Sugarcane,9.4,Sandy,Whole Year,Sprinkler,100.33,31.15,232.27,67.55,67.189,631.577
+Pigeonpea,16.27,Red,Kharif,Sprinkler,127.59,22.94,62.65,1.07,1.013,16.482
+Wheat,9.96,Alluvial,Rabi,Drip,79.0,12.54,48.35,3.63,3.605,35.906
+Groundnut,14.7,Loamy,Kharif,Sprinkler,75.98,29.62,154.54,2.19,2.354,34.604
+Rice,9.72,Laterite,Kharif,Sprinkler,118.38,30.97,120.91,4.76,4.135,40.192
+Chickpea,2.63,Sandy,Rabi,Sprinkler,28.58,18.9,145.4,1.19,1.253,3.295
+Onion,8.0,Clay,Kharif,Tubewell,87.02,19.63,147.65,18.45,17.341,138.728
+Groundnut,8.87,Sandy,Zaid,Sprinkler,58.31,22.41,167.92,1.77,2.013,17.855
+Tomato,1.97,Alluvial,Rabi,Canal,65.23,29.0,144.99,29.6,28.689,56.517
+Soybean,2.47,Sandy,Kharif,Drip,101.44,29.84,180.36,1.5,1.652,4.08
+Chickpea,12.64,Alluvial,Rabi,Canal,20.0,19.37,212.52,1.4,1.345,17.001
+Tomato,7.55,Alluvial,Zaid,Canal,60.77,20.18,87.06,29.23,27.385,206.757
+Chickpea,6.0,Alluvial,Rabi,Canal,42.51,19.21,95.91,1.15,1.264,7.584
+Maize,4.72,Laterite,Zaid,Sprinkler,129.48,21.43,206.23,3.4,3.24,15.293
+Cotton,5.46,Black,Rabi,Rainfed,31.71,23.64,183.04,2.5,1.776,9.697
+Banana,7.37,Red,Whole Year,Drip,241.85,30.36,217.24,32.37,33.517,247.02
+Chickpea,8.15,Laterite,Rabi,Tubewell,35.64,16.4,231.46,1.54,1.418,11.557
+Maize,10.0,Clay,Whole Year,Canal,133.04,24.82,202.01,4.08,3.438,34.38
+Tomato,16.21,Clay,Kharif,Sprinkler,52.08,20.33,230.9,24.16,23.627,382.994
+Pigeonpea,0.88,Loamy,Zaid,Tubewell,111.48,26.69,99.84,1.31,1.082,0.952
+Rice,2.38,Clay,Zaid,Rainfed,72.41,30.13,155.97,4.54,3.675,8.746
+Rice,8.3,Alluvial,Kharif,Drip,175.28,34.35,199.26,4.91,5.034,41.782
+Rice,4.46,Alluvial,Kharif,Sprinkler,217.49,27.16,137.56,4.43,5.285,23.571
+Wheat,15.16,Loamy,Rabi,Canal,62.17,18.57,216.78,3.64,4.329,65.628
+Onion,8.55,Red,Rabi,Drip,63.23,16.93,146.93,20.73,19.278,164.827
+Rice,7.54,Alluvial,Kharif,Rainfed,313.66,23.28,168.29,4.2,3.74,28.2
+Rice,6.51,Red,Kharif,Drip,203.74,22.09,191.18,3.94,3.796,24.712
+Maize,7.46,Clay,Zaid,Sprinkler,161.33,20.78,116.85,4.09,3.356,25.036
+Potato,6.51,Laterite,Rabi,Canal,46.25,20.8,70.31,21.94,20.191,131.443
+Tomato,14.48,Loamy,Rabi,Tubewell,65.39,25.33,68.09,25.7,24.77,358.67
+Groundnut,3.4,Black,Zaid,Canal,81.02,28.12,176.39,1.76,1.878,6.385
+Banana,9.55,Black,Whole Year,Sprinkler,226.4,23.02,241.59,43.54,34.685,331.242
+Tomato,11.98,Black,Rabi,Rainfed,93.79,25.66,64.84,29.25,22.147,265.321
+Groundnut,6.4,Black,Zaid,Sprinkler,93.65,25.53,106.76,1.76,1.772,11.341
+Rice,3.2,Loamy,Kharif,Sprinkler,244.35,26.32,232.27,4.56,5.034,16.109
+Pigeonpea,15.6,Red,Kharif,Rainfed,70.38,26.61,59.46,1.06,1.07,16.692
+Wheat,13.36,Alluvial,Rabi,Sprinkler,86.73,19.41,243.66,3.81,4.308,57.555
+Potato,6.14,Clay,Rabi,Canal,59.28,15.78,165.31,25.13,23.139,142.073
+Soybean,3.84,Clay,Zaid,Tubewell,100.84,23.03,122.12,1.47,1.28,4.915
+Onion,7.02,Sandy,Kharif,Tubewell,46.47,23.72,256.26,20.32,20.106,141.144
+Wheat,5.55,Laterite,Rabi,Sprinkler,103.06,18.81,179.1,4.5,3.77,20.924
+Rice,8.3,Black,Kharif,Sprinkler,169.59,37.34,219.76,3.94,3.474,28.834
+Sugarcane,13.77,Alluvial,Zaid,Canal,166.98,23.02,185.61,84.13,76.038,1047.043
+Groundnut,0.93,Red,Zaid,Drip,78.18,24.76,239.2,2.16,2.542,2.364
+Groundnut,9.28,Clay,Kharif,Canal,84.91,32.15,196.68,1.9,1.89,17.539
+Onion,10.24,Black,Kharif,Tubewell,46.1,19.31,88.83,22.38,21.603,221.215
+Chickpea,9.04,Alluvial,Whole Year,Canal,41.37,21.58,66.26,1.13,1.145,10.351
+Groundnut,8.87,Black,Zaid,Canal,37.18,29.15,109.07,2.0,1.825,16.188
+Pigeonpea,1.81,Red,Kharif,Canal,75.04,28.92,157.43,1.24,1.358,2.458
+Potato,3.43,Black,Rabi,Rainfed,64.69,22.56,58.1,28.03,21.015,72.081
+Groundnut,3.51,Sandy,Kharif,Sprinkler,114.4,27.04,238.07,2.0,2.145,7.529
+Pigeonpea,2.96,Clay,Kharif,Drip,118.83,22.35,113.2,1.22,1.104,3.268
+Rice,17.22,Sandy,Kharif,Canal,253.91,28.3,60.81,4.73,4.014,69.121
+Mustard,9.57,Red,Rabi,Sprinkler,39.23,12.03,45.02,1.71,1.489,14.25
+Pigeonpea,16.12,Laterite,Kharif,Canal,101.09,22.04,224.7,1.37,1.242,20.021
+Pigeonpea,11.66,Sandy,Kharif,Drip,67.42,23.91,153.58,1.42,1.254,14.622
+Pigeonpea,16.98,Black,Kharif,Sprinkler,68.25,29.92,60.42,1.15,1.261,21.412
+Tomato,16.19,Alluvial,Zaid,Rainfed,87.14,21.0,139.58,28.17,24.864,402.548
+Potato,9.44,Clay,Rabi,Sprinkler,26.28,10.0,123.89,21.46,16.932,159.838
+Sugarcane,13.73,Loamy,Whole Year,Canal,170.04,36.32,133.24,79.4,71.392,980.212
+Potato,4.0,Red,Rabi,Tubewell,88.5,13.49,49.32,26.03,20.058,80.232
+Rice,3.04,Alluvial,Kharif,Drip,242.26,32.88,149.63,3.96,4.336,13.181
+Pigeonpea,9.21,Black,Kharif,Tubewell,117.83,27.14,159.95,1.2,1.197,11.024
+Wheat,16.88,Alluvial,Rabi,Rainfed,54.83,18.66,103.33,3.57,3.493,58.962
+Wheat,16.49,Clay,Rabi,Tubewell,59.25,20.47,53.99,3.51,3.964,65.366
+Rice,2.97,Black,Kharif,Sprinkler,212.91,28.13,102.29,4.91,4.627,13.742
+Mustard,0.63,Clay,Rabi,Sprinkler,37.88,11.37,93.74,1.49,1.322,0.833
+Maize,1.39,Red,Kharif,Tubewell,140.36,25.44,197.63,3.92,3.827,5.32
+Potato,11.11,Alluvial,Rabi,Sprinkler,44.59,17.94,69.38,26.23,28.163,312.891
+Soybean,12.54,Loamy,Kharif,Tubewell,83.07,17.15,209.66,1.81,1.53,19.186
+Rice,12.81,Loamy,Kharif,Drip,190.78,23.55,88.84,4.8,4.604,58.977
+Onion,6.92,Alluvial,Rabi,Drip,75.82,18.96,149.58,20.97,24.235,167.706
+Mustard,0.7,Red,Rabi,Tubewell,53.51,15.58,154.74,1.35,1.482,1.037
+Groundnut,16.89,Red,Kharif,Sprinkler,105.32,32.87,226.09,2.1,2.006,33.881
+Rice,0.98,Sandy,Zaid,Tubewell,271.79,26.12,153.97,4.27,3.563,3.492
+Wheat,6.72,Clay,Rabi,Sprinkler,57.15,14.24,232.29,4.47,4.568,30.697
+Rice,16.81,Loamy,Kharif,Sprinkler,223.03,27.7,224.52,4.13,4.923,82.756
+Soybean,14.77,Red,Kharif,Rainfed,103.29,24.91,258.28,1.67,1.524,22.509
+Banana,14.76,Red,Whole Year,Drip,197.09,30.93,88.81,36.81,37.464,552.969
+Mustard,10.18,Loamy,Rabi,Canal,56.08,25.25,164.59,1.76,1.657,16.868
+Groundnut,3.91,Sandy,Zaid,Tubewell,99.63,28.87,76.38,1.73,1.908,7.46
+Maize,16.87,Sandy,Zaid,Canal,142.09,13.92,95.82,3.93,3.161,53.326
+Potato,16.97,Alluvial,Rabi,Rainfed,77.93,25.64,243.02,27.32,23.137,392.635
+Soybean,16.71,Red,Kharif,Canal,132.83,29.12,90.54,1.65,1.327,22.174
+Mustard,2.83,Red,Kharif,Drip,55.73,17.33,110.47,1.57,1.363,3.857
+Chickpea,4.59,Alluvial,Rabi,Sprinkler,36.29,28.2,208.93,1.44,1.341,6.155
+Cotton,7.15,Sandy,Kharif,Rainfed,113.67,31.59,245.07,2.43,1.961,14.021
+Maize,13.84,Black,Rabi,Sprinkler,104.29,19.78,131.03,4.14,3.436,47.554
+Cotton,11.1,Clay,Kharif,Tubewell,104.64,30.34,110.37,2.27,2.015,22.367
+Wheat,10.51,Black,Rabi,Canal,60.26,17.37,220.52,3.36,3.458,36.344
+Mustard,11.49,Laterite,Rabi,Canal,48.3,18.5,175.74,1.38,1.469,16.879
+Potato,1.51,Loamy,Kharif,Canal,73.44,20.1,174.27,21.18,21.434,32.365
+Mustard,2.27,Laterite,Rabi,Sprinkler,52.13,18.72,49.15,1.4,1.443,3.276
+Potato,9.42,Sandy,Rabi,Rainfed,60.25,18.2,72.8,26.56,25.391,239.183
+Soybean,8.9,Black,Kharif,Canal,156.46,25.52,104.57,1.53,1.554,13.831
+Sugarcane,14.13,Sandy,Whole Year,Rainfed,108.25,28.99,74.83,88.29,72.383,1022.772
+Maize,5.42,Red,Rabi,Rainfed,148.2,27.36,69.27,4.16,3.255,17.642
+Rice,14.47,Red,Kharif,Tubewell,274.33,28.34,56.01,4.24,3.451,49.936
+Cotton,15.78,Black,Kharif,Drip,84.88,26.76,66.32,1.99,2.378,37.525
+Maize,10.66,Alluvial,Rabi,Tubewell,121.49,20.57,154.61,3.07,3.61,38.483
+Soybean,11.95,Alluvial,Kharif,Canal,47.95,27.32,209.04,1.84,1.596,19.072
+Chickpea,13.72,Laterite,Rabi,Drip,50.63,14.26,51.52,1.32,1.279,17.548
+Tomato,2.36,Sandy,Kharif,Drip,112.12,28.37,63.8,31.19,27.12,64.003
+Sugarcane,14.21,Laterite,Whole Year,Sprinkler,135.86,27.92,196.0,86.57,84.847,1205.676
+Tomato,17.52,Red,Rabi,Sprinkler,94.62,31.84,126.84,26.31,26.693,467.661
+Rice,3.32,Black,Kharif,Tubewell,213.02,24.7,139.22,4.44,4.36,14.475
+Cotton,5.77,Clay,Kharif,Canal,110.96,28.02,216.49,2.53,2.127,12.273
+Tomato,1.68,Alluvial,Rabi,Rainfed,58.17,26.74,85.65,29.31,25.771,43.295
+Cotton,1.91,Red,Kharif,Tubewell,108.48,30.74,214.49,1.93,1.99,3.801
+Rice,15.49,Red,Kharif,Drip,248.73,24.93,173.81,3.89,3.847,59.59
+Cotton,6.49,Sandy,Kharif,Sprinkler,126.37,31.61,213.05,1.91,1.893,12.286
+Potato,16.67,Alluvial,Rabi,Tubewell,62.32,19.26,214.33,23.52,26.278,438.054
+Onion,7.31,Black,Zaid,Tubewell,57.13,23.68,241.05,23.14,20.653,150.973
+Potato,7.71,Loamy,Rabi,Tubewell,80.81,15.19,75.73,28.25,28.619,220.652
+Sugarcane,15.4,Alluvial,Whole Year,Drip,206.09,31.17,197.81,85.62,88.432,1361.853
+Onion,5.09,Sandy,Kharif,Canal,48.13,18.49,108.28,20.17,16.331,83.125
+Pigeonpea,17.36,Laterite,Kharif,Drip,58.8,23.84,230.94,1.38,1.371,23.801
+Banana,1.86,Clay,Whole Year,Rainfed,140.68,36.81,83.73,41.32,25.63,47.672
+Sugarcane,17.65,Laterite,Whole Year,Rainfed,152.05,23.04,179.73,67.85,63.148,1114.562
+Onion,6.55,Alluvial,Rabi,Canal,30.01,23.3,145.92,19.52,20.754,135.939
+Cotton,8.5,Red,Kharif,Sprinkler,101.09,33.03,211.63,2.37,2.277,19.355
+Cotton,17.48,Sandy,Kharif,Rainfed,115.55,26.49,90.53,2.03,1.669,29.174
+Tomato,13.95,Alluvial,Rabi,Drip,83.51,23.08,233.19,23.95,30.35,423.382
+Maize,4.78,Loamy,Rabi,Canal,139.25,25.01,115.77,3.85,4.039,19.306
+Tomato,13.11,Loamy,Zaid,Sprinkler,110.08,26.23,164.57,25.51,28.875,378.551
+Maize,1.69,Alluvial,Zaid,Sprinkler,89.33,27.74,200.48,3.19,3.868,6.537
+Mustard,15.43,Red,Rabi,Sprinkler,42.52,16.24,90.39,1.47,1.439,22.204
+Maize,5.7,Red,Rabi,Sprinkler,76.01,23.9,169.81,3.32,4.004,22.823
+Chickpea,12.8,Alluvial,Rabi,Tubewell,56.8,22.76,75.52,1.22,1.357,17.37
+Wheat,14.25,Laterite,Rabi,Rainfed,70.33,18.26,64.93,4.26,3.736,53.238
+Mustard,2.61,Red,Rabi,Rainfed,60.29,19.45,194.76,1.54,1.347,3.516
+Pigeonpea,10.25,Black,Kharif,Canal,112.38,34.35,165.91,1.09,1.068,10.947
+Cotton,12.84,Alluvial,Kharif,Drip,111.67,30.76,57.36,2.11,2.286,29.352
+Maize,15.53,Clay,Kharif,Sprinkler,108.99,24.9,224.68,4.11,4.037,62.695
+Tomato,12.61,Laterite,Zaid,Canal,99.85,30.91,246.69,23.86,22.264,280.749
+Mustard,1.98,Black,Rabi,Rainfed,49.94,14.63,83.4,1.56,1.373,2.719
+Sugarcane,2.83,Red,Whole Year,Tubewell,119.91,23.77,155.94,89.71,77.025,217.981
+Chickpea,17.24,Alluvial,Rabi,Canal,49.86,19.35,117.57,1.47,1.697,29.256
+Banana,14.73,Laterite,Whole Year,Canal,90.21,22.96,192.63,38.92,38.282,563.894
+Potato,16.73,Laterite,Rabi,Tubewell,38.36,15.57,92.21,25.62,20.03,335.102
+Wheat,11.2,Loamy,Rabi,Canal,65.2,20.63,213.37,3.43,4.136,46.323
+Groundnut,6.71,Clay,Zaid,Sprinkler,73.08,31.25,204.21,1.81,1.949,13.078
+Potato,14.75,Laterite,Rabi,Rainfed,71.24,16.12,257.24,27.99,24.486,361.168
+Onion,15.87,Alluvial,Rabi,Drip,20.0,24.54,84.03,17.75,17.457,277.043
+Mustard,10.86,Black,Kharif,Sprinkler,33.84,14.13,233.33,1.52,1.224,13.293
+Potato,4.0,Sandy,Rabi,Rainfed,63.9,18.09,244.36,26.76,27.994,111.976
+Soybean,10.38,Laterite,Zaid,Sprinkler,110.62,25.0,175.0,1.75,1.602,16.629
+Tomato,10.08,Black,Rabi,Canal,91.28,23.14,211.93,22.75,26.867,270.819
+Banana,4.53,Red,Whole Year,Sprinkler,163.49,25.22,101.64,33.93,34.777,157.54
+Maize,10.68,Laterite,Kharif,Tubewell,63.37,23.7,165.59,3.68,3.35,35.778
+Potato,16.03,Loamy,Rabi,Canal,87.71,16.46,41.07,22.2,21.816,349.71
+Pigeonpea,15.16,Laterite,Kharif,Canal,97.64,29.36,191.1,1.08,1.048,15.888
+Sugarcane,11.52,Black,Whole Year,Canal,164.37,25.84,92.65,83.68,82.922,955.261
+Pigeonpea,2.93,Laterite,Kharif,Canal,89.51,24.92,250.51,1.15,1.192,3.493
+Sugarcane,0.77,Loamy,Kharif,Sprinkler,180.09,29.47,202.92,66.32,64.18,49.419
+Chickpea,9.35,Black,Rabi,Sprinkler,36.67,23.44,64.06,1.18,1.098,10.266
+Sugarcane,3.48,Clay,Whole Year,Rainfed,120.59,29.78,77.69,89.75,71.747,249.68
+Wheat,16.97,Alluvial,Rabi,Drip,62.12,17.21,53.8,3.61,3.994,67.778
+Groundnut,12.89,Red,Kharif,Rainfed,63.84,28.72,155.92,1.95,1.839,23.705
+Wheat,6.23,Alluvial,Kharif,Sprinkler,82.28,18.23,165.35,4.0,4.061,25.3
+Pigeonpea,1.21,Sandy,Kharif,Tubewell,83.74,32.52,57.18,1.15,1.05,1.27
+Tomato,10.97,Laterite,Kharif,Sprinkler,143.89,21.89,146.4,29.68,23.303,255.634
+Sugarcane,13.25,Clay,Whole Year,Sprinkler,114.38,24.63,149.45,85.24,69.931,926.586
+Groundnut,3.88,Alluvial,Zaid,Sprinkler,100.57,30.06,225.58,1.81,1.812,7.031
+Potato,7.87,Clay,Rabi,Canal,103.69,18.31,141.85,21.65,20.406,160.595
+Pigeonpea,2.2,Clay,Kharif,Rainfed,118.12,30.16,126.64,1.43,1.125,2.475
+Soybean,3.37,Alluvial,Rabi,Rainfed,154.95,23.2,86.61,1.61,1.039,3.501
+Groundnut,2.49,Red,Zaid,Canal,74.28,37.11,142.12,2.12,1.981,4.933
+Chickpea,7.56,Black,Rabi,Rainfed,35.87,19.56,144.35,1.31,1.409,10.652
+Soybean,15.31,Alluvial,Kharif,Canal,50.63,28.29,179.25,1.75,1.499,22.95
+Mustard,9.47,Laterite,Rabi,Sprinkler,61.1,20.79,166.98,1.49,1.394,13.201
+Sugarcane,10.91,Sandy,Whole Year,Sprinkler,202.97,27.08,70.25,68.96,65.867,718.609
+Onion,10.1,Loamy,Rabi,Drip,94.47,24.35,41.15,19.12,18.917,191.062
+Cotton,13.78,Black,Kharif,Rainfed,75.19,28.77,213.16,2.4,2.265,31.212
+Maize,11.14,Loamy,Zaid,Canal,73.48,25.27,175.85,3.69,3.862,43.023
+Tomato,5.25,Loamy,Rabi,Tubewell,48.09,30.06,108.45,26.56,24.389,128.042
+Banana,2.0,Black,Whole Year,Canal,217.88,22.76,107.77,34.84,30.09,60.18
+Cotton,8.92,Clay,Kharif,Canal,104.23,26.81,141.7,2.2,1.995,17.795
+Onion,0.86,Clay,Rabi,Rainfed,79.46,28.65,233.13,19.14,16.036,13.791
+Tomato,9.74,Black,Zaid,Sprinkler,53.24,20.01,120.31,28.27,22.299,217.192
+Mustard,17.08,Red,Rabi,Tubewell,56.28,15.92,42.22,1.73,1.527,26.081
+Onion,11.43,Black,Rabi,Canal,59.55,20.47,95.02,24.34,24.058,274.983
+Wheat,0.65,Loamy,Rabi,Rainfed,82.2,21.87,180.8,3.41,3.724,2.421
+Potato,8.23,Laterite,Rabi,Sprinkler,80.63,18.62,76.84,23.82,21.923,180.426
+Wheat,15.14,Clay,Rabi,Sprinkler,92.71,17.65,53.97,4.11,4.107,62.18
+Maize,4.17,Sandy,Kharif,Drip,118.48,22.24,156.01,3.46,3.477,14.499
+Rice,8.78,Loamy,Kharif,Sprinkler,228.44,29.35,94.45,4.19,4.691,41.187
+Banana,17.47,Laterite,Whole Year,Canal,317.97,28.02,132.4,37.83,30.807,538.198
+Sugarcane,12.69,Clay,Kharif,Rainfed,245.51,26.84,183.15,84.32,59.886,759.953
+Potato,3.29,Laterite,Rabi,Canal,49.53,24.7,51.02,25.35,20.296,66.774
+Chickpea,15.59,Loamy,Rabi,Sprinkler,49.39,23.92,202.93,1.22,1.414,22.044
+Onion,11.34,Alluvial,Whole Year,Canal,83.59,21.62,245.98,20.62,16.581,188.029
+Cotton,12.96,Loamy,Kharif,Rainfed,153.91,29.18,92.71,1.98,1.675,21.708
+Tomato,12.41,Laterite,Zaid,Tubewell,27.31,25.02,100.06,29.83,23.621,293.137
+Rice,8.88,Laterite,Kharif,Sprinkler,290.29,20.98,135.02,4.47,3.865,34.321
+Onion,6.89,Red,Kharif,Tubewell,75.8,27.29,123.67,23.99,18.885,130.118
+Onion,9.41,Black,Rabi,Drip,77.54,16.4,153.09,19.34,21.745,204.62
+Pigeonpea,5.74,Loamy,Rabi,Drip,102.08,30.89,117.33,1.26,1.2,6.888
+Maize,12.51,Red,Kharif,Sprinkler,85.93,26.75,242.16,4.04,4.482,56.07
