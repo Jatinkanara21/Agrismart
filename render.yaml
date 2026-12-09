@@ -3,7 +3,7 @@ services:
     name: agrismart-app
     runtime: node
     plan: free
-    buildCommand: npm run install:all && npm run build
+    buildCommand: npm --prefix backend install --include=dev && npm --prefix frontend install --include=dev && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
@@ -12,18 +12,18 @@ services:
       - key: PORT
         value: 10000
       - key: FRONTEND_ORIGIN
-        sync: false
+        value: https://jatinkanara21.github.io
       - key: FIREBASE_PROJECT_ID
-        sync: false
+        value: agrismart-cf98f
       - key: FIREBASE_SERVICE_ACCOUNT_JSON
         sync: false
       - key: ADMIN_EMAILS
-        sync: false
+        value: jatinkanara2006@gmail.com
       - key: DATA_GOV_IN_API_KEY
         sync: false
       - key: OLLAMA_API_KEY
         sync: false
       - key: OLLAMA_TEXT_MODEL
-        value: llama3.2
+        value: gemma4:31b
       - key: OLLAMA_VISION_MODEL
-        value: llama3.2-vision
+        value: gemma4:31b
